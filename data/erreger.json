@@ -3717,7 +3717,25 @@
    "k. oxytoca",
    "klebsiella oxytoca"
   ],
-  "lk": "gn"
+  "lk": "gn",
+  "lines": {
+   "SA": {
+    "src": "Extrapolation aus Lehrbuch Tab. 16.8 (K. pneumoniae, nach PIF SA v2, 2021) – K. oxytoca steht dort nicht eigens; nur bei Ceftriaxon-Sensibilität. i.v. 1–2 Wochen, danach oral.",
+    "f": [
+     [
+      "Ceftriaxon",
+      "1×2 g i.v. – nur wenn sensibel"
+     ]
+    ],
+    "o": [
+     [
+      "Ciprofloxacin",
+      "2×750 mg p.o. – nach Antibiogramm"
+     ]
+    ],
+    "note": "Enterobacterales; Gesamtdauer 4 Wochen. Cave K1/OXY-Hyperproduktion und ESBL: Piperacillin/Tazobactam hier nicht als Alternative; bei Ceftriaxon-Resistenz Carbapenem nach Antibiogramm."
+   }
+  }
  },
  {
   "n": "Enterobacter cloacae (Komplex)",
