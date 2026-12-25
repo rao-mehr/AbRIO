@@ -457,3 +457,7 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .synchip{min-height:44px;padding:0 16px;border:1px solid var(--qa-bd);border-radius:999px;background:var(--card);color:var(--teal);font:600 14.5px var(--sans);cursor:pointer}
 .synchip:active{background:var(--fill)}
 .synchip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.dxchk{box-sizing:border-box;max-width:100%}
+.kl-main{overflow-x:hidden}
+@media (max-width:360px){.kl{grid-template-columns:96px minmax(0,1fr)}.kl-c{font-size:12.5px}}
+.qa-k,.qa-h,.kl-g,.cmp-k{font-size:11px}
