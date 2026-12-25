@@ -18371,8 +18371,16 @@
   ],
   "a": [
    [
-    "Mykobakteriologen/Infektiologie",
-    "für M. flavescens, M. lentiflavum und M. celatum keine Therapieangaben in der ATS/IDSA-Stellungnahme 2007 (hier nicht belegt)"
+    "M. celatum",
+    "Clarithromycin-haltige Kombination (Fallberichte: Clarithromycin + Ethambutol + Ciprofloxacin; ein Fall rifabutinresistent) – Antibiogramm; wird als M. tuberculosis-Komplex oder M. xenopi fehlidentifiziert"
+   ],
+   [
+    "M. lentiflavum",
+    "Clarithromycin + Ethambutol ± Amikacin nach Antibiogramm; in 4 getesteten Isolaten Rifampicin-resistent (empfindlich für Isoniazid, Ethambutol, Clarithromycin, Amikacin); Lymphadenitis bei Kindern: chirurgische Exzision"
+   ],
+   [
+    "M. flavescens",
+    "nur Einzelfallberichte (u. a. Prothesen-/Gelenkinfektion 2024), keine belegte Therapie – Antibiogramm"
    ]
   ],
   "o": [
@@ -18382,8 +18390,8 @@
    ]
   ],
   "olabel": "Echte Infektion selten; Antibiogramm zwingend",
-  "dur": "Nicht etabliert (keine Leitlinienangabe); bei gesicherter Infektion individuell",
-  "note": "M. gordonae ist die häufigste Leitungswasser-Kontamination; echte Knochen-/Gelenkinfektion extrem selten (Immunsuppression, Fremdmaterial). Vor Therapie klinische Relevanz klären (mehrere Proben, histologisches Korrelat). Zu M. flavescens, M. lentiflavum, M. celatum fehlen Angaben in der geprüften Quelle.",
+  "dur": "Nicht etabliert (keine Leitlinienangabe); bei gesicherter Infektion individuell, Lungenfälle M. celatum: Behandlung über ≥12 Monate in Fallberichten",
+  "note": "M. gordonae ist die häufigste Leitungswasser-Kontamination; echte Knochen-/Gelenkinfektion extrem selten (Immunsuppression, Fremdmaterial). Vor Therapie klinische Relevanz klären (mehrere Proben, histologisches Korrelat). M. celatum (AIDS, selten Immunkompetente; Lungenfälle sprechen auf Clarithromycin an), M. lentiflavum (Lymphadenitis bei Kindern, Immunsupprimierte) und M. flavescens: nur Fallberichte/kleine Serien, keine Leitlinie; Rifampicin bei M. lentiflavum unzuverlässig.",
   "pi": "",
   "pig": {
    "head": "Seltene NTM – meist Kontaminanten",

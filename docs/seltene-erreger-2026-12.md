@@ -34,3 +34,6 @@ Quelle: ATS/IDSA-Stellungnahme 2007 (Griffith et al., AJRCCM 175:367; Volltext a
 - **M. haemophilum:** Label Fallserien, Quellenhinweis ergänzt (Ethambutol unwirksam; Lymphadenitis: Exzision).
 - M. fortuitum, M. chelonae: bestehende Einträge stimmen mit der Quelle überein (Knochen 6 Monate, ≥2 Wirkstoffe, erm(39)-Makrolidwarnung bei fortuitum, Fremdkörperentfernung) – keine Änderung.
 Nicht geprüft: Abschnitt M. celatum (nicht im gelesenen Text), ATS-Volltext Seiten ab 300.000 Zeichen.
+
+## Nachtrag (v2026.12.25.14): M. celatum / lentiflavum / flavescens
+Gezielte Literatursuche (nur Fallberichte/kleine Serien, keine Leitlinie): M. celatum – Clarithromycin-haltige Regime in Fallberichten wirksam (u. a. Piersimoni, EID 2003; Clarithromycin + Ethambutol + Ciprofloxacin), ein rifabutinresistenter Fall; Fehlidentifikation als MTBC/M. xenopi. M. lentiflavum – 4 getestete Isolate empfindlich für Isoniazid, Ethambutol, Clarithromycin, Amikacin, resistent gegen Rifampicin (Serie bei Krebspatienten, Eur J Clin Microbiol Infect Dis 2005); Lymphadenitis bei Kindern. M. flavescens – Einzelfallberichte (u. a. PJI 2024). Therapiedauer nicht belegt. Eintrag bleibt Entwurf.
