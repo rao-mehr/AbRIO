@@ -110,7 +110,29 @@
    "staphylococcus aureus"
   ],
   "wu": "Bei Bakteriämie obligat: TEE (Endokarditis-Ausschluss, IE-Rate ~25%), Fokus-/Metastasensuche (Spondylodiszitis, Abszesse, septische Embolien), Kontroll-Blutkulturen alle 48–72 h bis Negativierung, Katheter entfernen, Infektiologie-Konsil. Persistenz >72 h → intensivierte Fokussuche.",
-  "lk": "staph"
+  "lk": "staph",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Flucloxacillin",
+      "4×2 g i.v. ± Fosfomycin 3×5 g i.v."
+     ]
+    ],
+    "o": [
+     [
+      "Cotrimoxazol",
+      "3×960 mg p.o."
+     ],
+     [
+      "Levofloxacin + Rifampicin",
+      "Levofloxacin p.o. + Rifampicin – Einschränkung siehe Hinweis"
+     ]
+    ],
+    "note": "Rifampicin im nativen Gelenk nur an großen, lasttragenden Gelenken und nur wenn in den nächsten 12 Monaten keine Prothese geplant ist (Rationale: Selektion rifampicinresistenter Stämme). Gesamtdauer 4 Wochen."
+   }
+  }
  },
  {
   "n": "Staphylococcus aureus (MRSA)",
@@ -229,7 +251,29 @@
    "staphylococcus aureus"
   ],
   "wu": "Bei Bakteriämie obligat: TEE (Endokarditis-Ausschluss, IE-Rate ~25%), Fokus-/Metastasensuche (Spondylodiszitis, Abszesse, septische Embolien), Kontroll-Blutkulturen alle 48–72 h bis Negativierung, Katheter entfernen, Infektiologie-Konsil. Persistenz >72 h → intensivierte Fokussuche.",
-  "lk": "mrs"
+  "lk": "mrs",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Daptomycin",
+      "1×8 mg/kg i.v. (off-label)"
+     ],
+     [
+      "Vancomycin",
+      "2×15 mg/kg i.v."
+     ]
+    ],
+    "o": [
+     [
+      "Orale Fortsetzung analog",
+      "biofilmwirksam bei Fremdmaterial (Substanzwahl nach Antibiogramm)"
+     ]
+    ],
+    "note": "Rifampicin im nativen Gelenk nur an großen, lasttragenden Gelenken und nur wenn in den nächsten 12 Monaten keine Prothese geplant ist (Rationale: Selektion rifampicinresistenter Stämme). Gesamtdauer 4 Wochen."
+   }
+  }
  },
  {
   "n": "Staphylococcus lugdunensis",
@@ -1516,6 +1560,32 @@
   "mp": {
    "s": "bedingt",
    "t": "Scharlach bzw. invasive bakterielle Erkrankung (Meningitis/Sepsis) · EpiG 1950 §1 Abs. 1 Z 2, 24 h"
+  },
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Penicillin G",
+      "4×5 Mio. IE i.v."
+     ],
+     [
+      "Ceftriaxon",
+      "1×2 g i.v."
+     ]
+    ],
+    "o": [
+     [
+      "Amoxicillin",
+      "3×1 g p.o."
+     ],
+     [
+      "Levofloxacin",
+      "p.o. (Alternative)"
+     ]
+    ],
+    "note": "Gesamtdauer 1–2 Wochen; 3–4 Wochen bei Komorbidität oder langsamem Ansprechen."
+   }
   }
  },
  {
@@ -1610,7 +1680,33 @@
   ],
   "wu": "GBS-Bakteriämie beim Erwachsenen: Diabetes/Malignom/Immunsuppression abklären; bei Bakteriämie Endokarditis erwägen, Haut-/Weichteil-/Knochenfokus.",
   "ev": "PIF",
-  "lk": "strep"
+  "lk": "strep",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Penicillin G",
+      "4×5 Mio. IE i.v."
+     ],
+     [
+      "Ceftriaxon",
+      "1×2 g i.v."
+     ]
+    ],
+    "o": [
+     [
+      "Amoxicillin",
+      "3×1 g p.o."
+     ],
+     [
+      "Levofloxacin",
+      "p.o. (Alternative)"
+     ]
+    ],
+    "note": "Gesamtdauer 1–2 Wochen; 3–4 Wochen bei Komorbidität oder langsamem Ansprechen."
+   }
+  }
  },
  {
   "n": "Streptococcus dysgalactiae (Gruppe C / G)",
@@ -1708,7 +1804,33 @@
    "streptokokken der gruppe g"
   ],
   "wu": "Ähnlich invasiv wie GAS: nekrotisierende Weichteilinfektion und Endokarditis erwägen, Fokussuche.",
-  "lk": "strep"
+  "lk": "strep",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Penicillin G",
+      "4×5 Mio. IE i.v."
+     ],
+     [
+      "Ceftriaxon",
+      "1×2 g i.v."
+     ]
+    ],
+    "o": [
+     [
+      "Amoxicillin",
+      "3×1 g p.o."
+     ],
+     [
+      "Levofloxacin",
+      "p.o. (Alternative)"
+     ]
+    ],
+    "note": "Gesamtdauer 1–2 Wochen; 3–4 Wochen bei Komorbidität oder langsamem Ansprechen."
+   }
+  }
  },
  {
   "n": "Streptococcus pneumoniae",
@@ -2190,7 +2312,29 @@
   ],
   "wu": "Bei Bakteriämie unklarer Quelle: TEE (E. faecalis = häufigster Enterokokken-Endokarditis-Erreger), v.a. bei Klappenprothese/ambulant erworben. Kolorektale Quelle erwägen. Kontroll-Blutkulturen.",
   "ev": "PIF",
-  "lk": "ente"
+  "lk": "ente",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Ampicillin/Amoxicillin + Gentamicin",
+      "4×2 g i.v. + Gentamicin (nur penicillinempfindlich)"
+     ],
+     [
+      "Ampicillin/Amoxicillin + Ceftriaxon",
+      "4×2 g i.v. + Ceftriaxon 2×2 g i.v. (bei High-Level-Gentamicinresistenz)"
+     ]
+    ],
+    "o": [
+     [
+      "Amoxicillin",
+      "3×1 g p.o."
+     ]
+    ],
+    "note": "Gesamtdauer 4 Wochen. Bei Endokarditis 4–6 Wochen i.v."
+   }
+  }
  },
  {
   "n": "Enterococcus faecium (VRE)",
@@ -3146,7 +3290,29 @@
    "e. coli",
    "escherichia coli"
   ],
-  "lk": "gn"
+  "lk": "gn",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Ceftriaxon",
+      "1×2 g i.v."
+     ],
+     [
+      "Piperacillin/Tazobactam",
+      "i.v. (Alternative)"
+     ]
+    ],
+    "o": [
+     [
+      "Ciprofloxacin",
+      "2×750 mg p.o."
+     ]
+    ],
+    "note": "Enterobacterales; Gesamtdauer 4 Wochen."
+   }
+  }
  },
  {
   "n": "E. coli / Klebsiella ESBL",
@@ -3346,7 +3512,29 @@
    "klebsiella pneumoniae"
   ],
   "wu": "Bei invasivem Syndrom (v.a. hypervirulente Stämme): Leberabszess suchen (Abdomen-Sono/CT), metastatische Herde (Endophthalmitis, Meningitis) ausschließen.",
-  "lk": "gn"
+  "lk": "gn",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Ceftriaxon",
+      "1×2 g i.v."
+     ],
+     [
+      "Piperacillin/Tazobactam",
+      "i.v. (Alternative)"
+     ]
+    ],
+    "o": [
+     [
+      "Ciprofloxacin",
+      "2×750 mg p.o."
+     ]
+    ],
+    "note": "Enterobacterales; Gesamtdauer 4 Wochen."
+   }
+  }
  },
  {
   "n": "Klebsiella pneumoniae (KPC / Carbapenem-R)",
@@ -3829,7 +4017,29 @@
    "p. mirabilis",
    "proteus mirabilis"
   ],
-  "lk": "gn"
+  "lk": "gn",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Ceftriaxon",
+      "1×2 g i.v."
+     ],
+     [
+      "Piperacillin/Tazobactam",
+      "i.v. (Alternative)"
+     ]
+    ],
+    "o": [
+     [
+      "Ciprofloxacin",
+      "2×750 mg p.o."
+     ]
+    ],
+    "note": "Enterobacterales; Gesamtdauer 4 Wochen."
+   }
+  }
  },
  {
   "n": "Proteus vulgaris / penneri / hauseri (indol-positiver Proteus)",
@@ -4596,7 +4806,39 @@
    "pseudomonas aeruginosa"
   ],
   "wu": "Bei Bakteriämie Quelle suchen (Katheter, Harnwege, Pneumonie, Weichteile). Bei i.v.-Drogenkonsum Rechtsherz-Endokarditis → Echo. Endovaskulär bei Persistenz.",
-  "lk": "pae"
+  "lk": "pae",
+  "lines": {
+   "SA": {
+    "src": "Lehrbuch Tab. 16.8 (nach PIF SA v2, 2021); i.v. 1–2 Wochen, danach oral. Nierenfunktion beachten.",
+    "f": [
+     [
+      "Piperacillin/Tazobactam",
+      "4×4,5 g i.v."
+     ],
+     [
+      "Meropenem",
+      "3×2 g i.v."
+     ],
+     [
+      "Ceftazidim / Cefepim",
+      "3×2 g i.v. (2 Wochen)"
+     ]
+    ],
+    "a": [
+     [
+      "+ Tobramycin",
+      "nur bei Multiresistenz"
+     ]
+    ],
+    "o": [
+     [
+      "Ciprofloxacin",
+      "2×750 mg p.o."
+     ]
+    ],
+    "note": "Gesamtdauer 4 Wochen."
+   }
+  }
  },
  {
   "n": "Stenotrophomonas maltophilia",

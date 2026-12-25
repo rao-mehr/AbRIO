@@ -152,6 +152,7 @@ function validateDB(db){
     checkStrArr(label,'syns',e.syns);
     if(e.w!==undefined&&typeof e.w!=='number')bad(label,'"w" sollte eine Zahl sein');
     if(e.pig&&typeof e.pig==='object'){['iv','oral','bio','surg','dur','cave'].forEach(function(k){checkStrArr(label,'pig.'+k,e.pig[k]);});}
+    if(e.lines&&typeof e.lines==='object'){Object.keys(e.lines).forEach(function(k){if(['FRI','SA','SI'].indexOf(k)===-1){bad(label,'unbekannter Syndrom-Schlüssel in "lines": '+k);return;}var L=e.lines[k]||{};['f','a','o'].forEach(function(t){if(L[t]!==undefined)checkPairs(label,'lines.'+k+'.'+t,L[t]);});});}
     if(e.syn&&typeof e.syn==='object'){Object.keys(e.syn).forEach(function(k){if(['PJI','FRI','SA','SI'].indexOf(k)===-1)bad(label,'unbekannter Syndrom-Schlüssel in "syn": '+k);});}
   });
   return issues;
@@ -237,7 +238,8 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
   if(e.mp){h+='<div class="mpbar mp-'+e.mp.s+'"><span class="mpm mpm-'+e.mp.s+'">!</span><div><b>'+(e.mp.s==='ja'?'Meldepflichtig (Österreich)':'Meldepflicht bedingt – Zuordnung prüfen')+'</b><span class="mpt">'+esc(e.mp.t)+'</span></div></div>';}
   h+='<div class="syn">'+['PJI','FRI','SA','SI'].map(function(k){return '<button class="stab'+(k===CSYN?' on':'')+'" data-syn="'+k+'">'+SYND[k].label+'</button>';}).join('')+'</div>';
   var qa='';
-  if(e.f&&e.f.length){var d0=e.f[0],o0=(e.o&&e.o.length)?e.o[0]:null;
+  var SL=(e.lines&&e.lines[CSYN])||null;var LF=(SL&&SL.f)||e.f,LA=(SL&&SL.a)||e.a,LO=(SL&&SL.o)||e.o;
+  if(LF&&LF.length){var d0=LF[0],o0=(LO&&LO.length)?LO[0]:null;
     var drugC='<span class="qa-v">'+fmtName(d0[0])+'</span>'+(d0[1]?'<span class="qa-dose">'+esc(d0[1])+'</span>':'');
     var oralC=o0?'<span class="qa-v">'+fmtName(o0[0])+'</span>'+(o0[1]?'<span class="qa-dose">'+esc(o0[1])+'</span>':''):'';
     var rifC='';if(e.impl.pji!=='nein'&&e.impl.rif&&e.impl.rif!=='—'){var rvv=e.impl.rif;
@@ -245,7 +247,8 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
     var opC=(e.impl.pji!=='nein'&&e.impl.dair&&e.impl.dair!=='—')?'<span class="qa-v" style="color:'+dc+'">DAIR '+esc(e.impl.dair)+'</span>':'';
     var durC=e.syn[CSYN]?'<span class="qa-v">'+esc(e.syn[CSYN])+'</span>':(e.dur?(bulletList(e.dur)||'<span class="qa-v">'+esc(e.dur)+'</span>'):'');
     qa='<div class="qa"><div class="qa-h">Auf einen Blick</div>'+qaRow('1. WAHL',drugC)+qaRow('ORAL',oralC)+qaRow('RIFAMPICIN',rifC)+qaRow('OP',opC)+qaRow('DAUER',durC)+'</div>';}
-  h+='<div class="body">'+qa+piPanel(e,CSYN)+'<div class="cols">'+col('1. LINIE · '+((e.route||'ERSTLINIE I.V.').replace(/^ERSTLINIE\s*/i,'')||'I.V.'),'var(--teal)',e.f,'')+col('2. LINIE · ALTERNATIVEN','var(--alt)',e.a,'')+col('ORAL · STEP-DOWN','var(--oral)',e.o,e.olabel)+'</div>';
+  var slNote=SL?'<div class="pi-flag"><b>'+esc(SYND[CSYN].label)+'-spezifische Wirkstoffe:</b> '+esc(SL.src||'')+(SL.note?'<br>'+esc(SL.note):'')+'</div>':'';
+  h+='<div class="body">'+qa+piPanel(e,CSYN)+slNote+'<div class="cols">'+col('1. LINIE · '+((e.route||'ERSTLINIE I.V.').replace(/^ERSTLINIE\s*/i,'')||'I.V.'),'var(--teal)',LF,'')+col('2. LINIE · ALTERNATIVEN','var(--alt)',LA,'')+col('ORAL · STEP-DOWN','var(--oral)',LO,SL?(SL.olabel||''):e.olabel)+'</div>';
   if(anyRenal(e))h+='<div class="renal-note"><span class="tag tag-ren">Niere</span> Dosis/Intervall nach GFR anpassen (v.a. Vancomycin – '+(SET.vanco==='tal'?'Talspiegel 15–20 µg/ml':'AUC 400–600 mg·h/l')+', Aminoglykoside, Carbapeneme, Azole).</div>';
   if(e.dur){var db=bulletList(e.dur);
     h+='<details class="fold"><summary>Therapiedauer</summary><div class="fold-b">'+(e.syn[CSYN]?'<span class="dur-cur">'+esc(e.syn[CSYN])+'</span>':'')+(db||'<span class="dur-txt">'+esc(e.dur)+'</span>')+'</div></details>';}
