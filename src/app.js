@@ -327,7 +327,7 @@ function browse(){LAST=browse;go('#/filter');
     if(grouped)items.forEach(function(e){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);cnt[k]=(cnt[k]||0)+1;});
     h+='<div class="lst">';
     items.forEach(function(e){var pc={'ja':'var(--pji-ja)','selten':'var(--mid)'}[e.impl.pji]||'var(--off)';
-      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
+      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" aria-expanded="'+(!shut)+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
       h+='<div class="li'+(grouped&&(((tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))!=='Häufige Erreger')&&!anyFilt&&COLL[tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g)]!==false)?' gh-hide':'')+'" data-gk="'+esc(tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))+'" data-i="'+e._i+'"><span><span class="gdot" style="background:'+(GC[e.g]||'var(--tx2)')+'"></span>'+esc(e.n)+mpMark(e)+'</span><span class="pj" style="color:'+pc+'">PJI '+esc(e.impl.pji)+'</span></div>';});
     h+='</div>';}
   var v=document.getElementById('view');v.innerHTML=h;
@@ -341,7 +341,7 @@ function browse(){LAST=browse;go('#/filter');
     browse();});});
   v.querySelectorAll('.freset').forEach(function(rst){rst.addEventListener('click',function(){FILT={g:null,pji:null,dair:null,rif:false,pif:false,wu:false,mp:false};browse();});});
   v.querySelectorAll('.li').forEach(function(li){li.addEventListener('click',function(){detail(DB[+li.dataset.i],SET.syn);});});
-  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');COLL[k]=!shut;
+  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');hd.setAttribute('aria-expanded',String(!shut));COLL[k]=!shut;
     v.querySelectorAll('.li').forEach(function(li){if(li.dataset.gk===k)li.classList.toggle('gh-hide',shut);});});});
 }
 /*@TOOLS*/

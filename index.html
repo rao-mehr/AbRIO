@@ -133,7 +133,7 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 
 /* segmented control (syndrome tabs) */
 .syn{display:flex;background:var(--fill);border-radius:9px;padding:2px;margin:13px 16px 2px;gap:2px;border:0}
-.stab{flex:1;border:0;background:transparent;border-radius:7px;padding:7px 2px;font:600 13px var(--sans);color:var(--tx);cursor:pointer;transition:.12s;white-space:normal;line-height:1.15;letter-spacing:-.2px}
+.stab{flex:1;min-height:44px;border:0;background:transparent;border-radius:7px;padding:7px 2px;font:600 13px var(--sans);color:var(--tx);cursor:pointer;transition:.12s;white-space:normal;line-height:1.15;letter-spacing:-.2px}
 .stab.on{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 1px rgba(0,0,0,.04);color:var(--tx)}
 .stab:not(.on):active{opacity:.5}
 
@@ -281,7 +281,7 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 .upd button{border:0;border-radius:10px;background:var(--teal);color:#fff;font:600 15px var(--sans);padding:10px 14px;min-height:44px;cursor:pointer}
 .upd button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .cls-search{width:calc(100% - 32px - env(safe-area-inset-left) - env(safe-area-inset-right));margin-left:calc(16px + env(safe-area-inset-left));display:block;box-sizing:border-box}
-.navbar{display:flex;align-items:center;justify-content:space-between;margin:2px 8px 2px}
+.navbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:2px 8px 2px}
 .backBtn,.favBtn{background:none;border:0;cursor:pointer;font:400 17px var(--sans);color:var(--teal);padding:8px 8px;min-height:44px;display:inline-flex;align-items:center;gap:4px;-webkit-tap-highlight-color:transparent}
 .backBtn svg{width:12px;height:20px}
 .favBtn svg{width:24px;height:24px}
@@ -435,7 +435,7 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .lgh span:first-child{flex:1}
 .li.gh-hide{display:none}
 
-.fopen{font:600 14px var(--sans);color:var(--teal);background:var(--card);border:1px solid var(--qa-bd);border-radius:999px;padding:6px 14px;margin-left:8px;cursor:pointer}
+.fopen{font:600 14px var(--sans);color:var(--teal);background:var(--card);border:1px solid var(--qa-bd);border-radius:999px;padding:0 14px;min-height:44px;margin-left:8px;cursor:pointer}
 .qsrc{margin:8px 16px 0;background:var(--card);border:1px solid var(--qa-bd);border-radius:12px;padding:0 14px}
 .qsrc summary{cursor:pointer;list-style:none;padding:11px 0;font:500 13.5px var(--sans);color:var(--tx2)}
 .qsrc summary::-webkit-details-marker{display:none}
@@ -445,16 +445,20 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .qsrc-b{padding:0 0 12px;font:400 13.5px var(--sans);line-height:1.5;color:var(--tx)}
 
 .dseg{display:flex;gap:2px;margin:10px 16px 6px;padding:2px;background:var(--fill);border-radius:10px}
-.dseg button{flex:1;border:0;background:transparent;color:var(--tx);font:600 14px var(--sans);padding:8px 6px;border-radius:8px;cursor:pointer}
+.dseg button{flex:1;border:0;background:transparent;color:var(--tx);font:600 14px var(--sans);min-height:44px;padding:0 6px;border-radius:8px;cursor:pointer}
 .dseg button.on{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12);color:var(--head)}
 .dstand{margin:22px 16px 8px;text-align:center;font:400 12px var(--sans);color:var(--tx2);line-height:1.4}
 
 .navr{display:flex;align-items:center;gap:6px}
-.cmpBtn{border:1px solid var(--qa-bd);background:var(--card);color:var(--teal);font:600 13.5px var(--sans);border-radius:999px;padding:7px 12px;cursor:pointer}
+.cmpBtn{border:1px solid var(--qa-bd);background:var(--card);color:var(--teal);font:600 13.5px var(--sans);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer}
 .cmpBtn.on{background:var(--teal);color:var(--on-tx);border-color:var(--teal)}
 
 .dxlinks{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
 .dxlinks .fopen{margin-left:0}
+
+.lgh{min-height:44px}
+.cmpBtn:focus-visible,.fopen:focus-visible,.dseg button:focus-visible,.lgh:focus-visible,.qsrc summary:focus-visible,.stab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.iconBtn{position:relative}.iconBtn::after{content:'';position:absolute;inset:-5px}
 </style>
 </head>
 <body>
@@ -478,7 +482,7 @@ details.fold .col .drug{padding-left:0;padding-right:0}
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.30 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.32 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -817,7 +821,7 @@ function browse(){LAST=browse;go('#/filter');
     if(grouped)items.forEach(function(e){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);cnt[k]=(cnt[k]||0)+1;});
     h+='<div class="lst">';
     items.forEach(function(e){var pc={'ja':'var(--pji-ja)','selten':'var(--mid)'}[e.impl.pji]||'var(--off)';
-      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
+      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" aria-expanded="'+(!shut)+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
       h+='<div class="li'+(grouped&&(((tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))!=='Häufige Erreger')&&!anyFilt&&COLL[tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g)]!==false)?' gh-hide':'')+'" data-gk="'+esc(tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))+'" data-i="'+e._i+'"><span><span class="gdot" style="background:'+(GC[e.g]||'var(--tx2)')+'"></span>'+esc(e.n)+mpMark(e)+'</span><span class="pj" style="color:'+pc+'">PJI '+esc(e.impl.pji)+'</span></div>';});
     h+='</div>';}
   var v=document.getElementById('view');v.innerHTML=h;
@@ -831,7 +835,7 @@ function browse(){LAST=browse;go('#/filter');
     browse();});});
   v.querySelectorAll('.freset').forEach(function(rst){rst.addEventListener('click',function(){FILT={g:null,pji:null,dair:null,rif:false,pif:false,wu:false,mp:false};browse();});});
   v.querySelectorAll('.li').forEach(function(li){li.addEventListener('click',function(){detail(DB[+li.dataset.i],SET.syn);});});
-  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');COLL[k]=!shut;
+  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');hd.setAttribute('aria-expanded',String(!shut));COLL[k]=!shut;
     v.querySelectorAll('.li').forEach(function(li){if(li.dataset.gk===k)li.classList.toggle('gh-hide',shut);});});});
 }
 /* ---------- Tools-Tab: Register, Übersicht, Werkzeugseiten, Info-Seite ---------- */
@@ -877,7 +881,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.30</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.32</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1467,7 +1471,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn" data-clr="fav">Favoriten löschen <span>'+FAV.length+'</span></button>'
     +'<button class="set-btn" data-clr="rec">Verlauf löschen <span>'+RECENT.length+'</span></button>'
     +'<button class="set-btn" data-clr="all">Alle Einstellungen zurücksetzen</button></div>'
-    +'<div class="tl-foot">Version 2026.12.25.30 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.32 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1624,7 +1628,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.30';
+var APP_VERSION='2026.12.25.32';
 (function(){
   function checkUpdate(){
     if(!navigator.onLine||location.protocol==='file:')return;
