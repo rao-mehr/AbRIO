@@ -1,0 +1,18 @@
+# Seltene Erreger – Erweiterung 2026-12-25 (v2026.12.25.9)
+
+191 -> 219 Einträge (28 neu, rund 45 Spezies, einzelne Einträge gruppieren Arten mit identischer Therapie). Alle neuen Einträge tragen das Label **Entwurf**, außer M. ulcerans (WHO-Empfehlung, Label Leitlinie). Keine erregerspezifische Evidenz aus dem PIF: Therapie nach Leitlinien, Fallberichten, Extrapolation aus verwandten Erregern – bei jedem Eintrag im Notiztext genannt.
+
+## Neue Einträge
+**Mykobakterien (4):** M. ulcerans (WHO: Rifampicin + Clarithromycin 8 Wo.); M. malmoense/szulgai/simiae (Konsens 2020, 12 Mo. nach Kulturkonversion, Extrapolation auf Skelett); M. scrofulaceum/genavense; M. mucogenicum/peregrinum.
+**Pilze (6):** C. dubliniensis; C. lusitaniae (Amphotericin-B-Resistenz); C. guilliermondii/kefyr; Aspergillus flavus/niger/terreus (terreus: AmB intrinsisch resistent); Emergomyces; Prototheca (Echinocandine unwirksam).
+**Gram-negativ (9):** Hafnia alvei (AmpC); Edwardsiella/Plesiomonas; seltene Enterobacterales; Acinetobacter non-baumannii; Pseudomonas stutzeri/mendocina/oryzihabitans; Alcaligenes/Delftia/Cupriavidus; Shewanella; Legionella non-pneumophila; Burkholderia gladioli/Pandoraea.
+**Gram-positiv (5):** Lawsonella clevelandensis; Schaalia/Actinomyces non-israelii; Cutibacterium granulosum; Bacillus spp./Paenibacillus; Enterococcus faecium (Ampicillin-R, Vanco-S).
+**Atypisch (4):** Yaws (Azithromycin 30 mg/kg einmalig); Rückfallfieber (Doxycyclin); Actinomyzetom (Welsh-Schema); Orientia tsutsugamushi (Doxycyclin).
+
+## Meldepflicht (Österreich, RIS/BMASGPK-Liste 2026)
+- Rückfallfieber: **ja** (EpiG §1, Erkrankungs- und Todesfälle).
+- Legionella non-pneumophila: **bedingt** (Legionärskrankheit gelistet, Zuordnung der Arten klären).
+- Alle übrigen neuen Einträge: nicht gelistet bzw. nicht zugeordnet (Fleckfieber betrifft nur R. prowazekii, nicht Orientia).
+
+## Was nicht geprüft wurde
+Dosen der Gram-negativ-, Gram-positiv-, Pilz- und NTM-Zeilen außer M. ulcerans (WHO) und der Candida-/Aspergillus-Standardregime (IDSA 2016) stammen aus Standardschemata und wurden nicht am Primärtext je Erreger geprüft. Vor klinischer Nutzung am Original verifizieren.
