@@ -9021,7 +9021,7 @@
   "ev": "Leitlinie"
  },
  {
-  "n": "Mycobacterium fortuitum / chelonae complex (RGM)",
+  "n": "Mycobacterium fortuitum",
   "g": "Mykobakterien",
   "impl": {
    "pji": "ja",
@@ -9032,17 +9032,13 @@
   "f": [
    [
     "Amikacin",
-    "15 mg/kg i.v. 1x/d + Imipenem 1 g alle 6-8 h - M. fortuitum schwer"
-   ],
-   [
-    "Amikacin + Clarithromycin",
-    "15 mg/kg 1x/d + 500 mg alle 12 h - M. chelonae"
+    "15 mg/kg i.v. 1x/d + Imipenem 1 g alle 6-8 h – schwere Verläufe"
    ]
   ],
   "a": [
    [
     "Ciprofloxacin",
-    "400 mg i.v. alle 8-12 h - M. fortuitum oft sensibel"
+    "400 mg i.v. alle 8-12 h – oft sensibel"
    ],
    [
     "Doxycyclin",
@@ -9051,38 +9047,117 @@
    [
     "Linezolid",
     "600 mg i.v./p.o. alle 12 h"
-   ],
-   [
-    "Tobramycin",
-    "5-7 mg/kg i.v. 1x/d - M. chelonae (aktiver als Amikacin)"
    ]
   ],
   "o": [
    [
     "TMP/SMX + Ciprofloxacin",
-    "160/800 mg alle 12 h + 500 mg alle 12 h - M. fortuitum"
-   ],
-   [
-    "Clarithromycin",
-    "500 mg p.o. alle 12 h x 4-6 Monate - M. chelonae"
+    "160/800 mg alle 12 h + 500 mg alle 12 h"
    ],
    [
     "Doxycyclin",
     "100 mg p.o. alle 12 h"
    ]
   ],
-  "olabel": "",
+  "olabel": "Antibiogramm obligat (induzierbare Makrolid-Resistenz)",
   "dur": "Hautinfektion 4-6 Monate - Disseminiert/Implantat >=6 Monate - M. chelonae oft länger",
-  "note": "RGM (Rapid Growing Mycobacteria) = Wachstum in <7 Tagen. Posttraumatisch, post-chirurgisch, Injektionsstellen. M. chelonae: meist nur Clarithromycin sensibel. M. fortuitum: breiter sensibel. ANTIBIOGRAMM OBLIGAT! M. fortuitum: induzierbare Makrolidresistenz (erm(39)) - Makrolide unzuverlaessig. M. chelonae: Cefoxitin-resistent.",
-  "pi": "RGM-Implantat-Infektionen (Brustimplantate, Herzschrittmacher, Knochen): | Implantatentfernung OBLIGAT - RGM sind exzellente Biofilmbildner | IV: Amikacin + Imipenem (M. fortuitum) oder Amikacin + Clarithromycin (M. chelonae) | Oral: TMP/SMX + Ciprofloxacin (M. fortuitum) oder Clarithromycin (M. chelonae) | Therapiedauer: >=6 Monate - Antibiogramm obligat",
+  "note": "RGM = Wachstum in <7 Tagen. Posttraumatisch, post-chirurgisch, Injektionsstellen. Breiter sensibel als M. chelonae. Induzierbare Makrolidresistenz (erm(39)) – Makrolide unzuverlässig. Implantatentfernung obligat (Biofilm). ANTIBIOGRAMM OBLIGAT.",
+  "pi": "M. fortuitum-Implantat-Infektion: | Implantatentfernung OBLIGAT – RGM sind exzellente Biofilmbildner | IV: Amikacin + Imipenem | Oral: TMP/SMX + Ciprofloxacin | Therapiedauer: ≥6 Monate – Antibiogramm obligat",
   "pig": {
-   "head": "RGM-Implantat-Infektionen (Brustimplantate, Herzschrittmacher, Knochen)",
+   "head": "M. fortuitum-Implantat-Infektion (RGM)",
    "iv": [
-    "IV: Amikacin + Imipenem (M. fortuitum) oder Amikacin + Clarithromycin (M. chelonae)"
+    "IV: Amikacin + Imipenem"
    ],
    "bio": [],
    "oral": [
-    "Oral: TMP/SMX + Ciprofloxacin (M. fortuitum) oder Clarithromycin (M. chelonae)"
+    "Oral: TMP/SMX + Ciprofloxacin"
+   ],
+   "surg": [
+    "Implantatentfernung OBLIGAT - RGM sind exzellente Biofilmbildner"
+   ],
+   "dur": [
+    "Therapiedauer: >=6 Monate - Antibiogramm obligat"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "fortuitum",
+   "m fortuitum",
+   "m. fortuitum",
+   "mfortuitum",
+   "mycob fortuitum",
+   "mycob. fortuitum",
+   "mycobacterium fortuitum",
+   "rgm",
+   "schnellwachsend"
+  ],
+  "w": 1,
+  "det": [
+   "fortuitum",
+   "m fortuitum",
+   "m. fortuitum",
+   "mfortuitum",
+   "mycob fortuitum",
+   "mycob. fortuitum",
+   "mycobacterium fortuitum"
+  ],
+  "wu": "Quelle abklären (Injektionen, OP, kosmetische Eingriffe, Wasserexposition). Immunstatus. Bei Fremdmaterial Explantation erwägen. Disseminierung ausschließen.",
+  "ev": "Leitlinie",
+  "lk": "myko"
+ },
+ {
+  "n": "Mycobacterium chelonae",
+  "g": "Mykobakterien",
+  "impl": {
+   "pji": "ja",
+   "dair": "erschwert (DTT)",
+   "rif": "nein"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Amikacin + Clarithromycin",
+    "15 mg/kg 1x/d + 500 mg alle 12 h"
+   ]
+  ],
+  "a": [
+   [
+    "Tobramycin",
+    "5-7 mg/kg i.v. 1x/d – aktiver als Amikacin"
+   ],
+   [
+    "Imipenem",
+    "1 g i.v. alle 6-8 h – nach Antibiogramm"
+   ],
+   [
+    "Linezolid",
+    "600 mg i.v./p.o. alle 12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Clarithromycin",
+    "500 mg p.o. alle 12 h x 4-6 Monate"
+   ],
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h – nach Antibiogramm"
+   ]
+  ],
+  "olabel": "meist nur Clarithromycin sensibel – Antibiogramm obligat",
+  "dur": "Hautinfektion 4-6 Monate - Disseminiert/Implantat >=6 Monate - M. chelonae oft länger",
+  "note": "RGM = Wachstum in <7 Tagen. Cefoxitin-resistent, Ciprofloxacin meist resistent; meist nur Clarithromycin (und Tobramycin/Amikacin) sensibel. Dauer oft länger als bei M. fortuitum. Implantatentfernung obligat (Biofilm). ANTIBIOGRAMM OBLIGAT.",
+  "pi": "M. chelonae-Implantat-Infektion: | Implantatentfernung OBLIGAT – RGM sind exzellente Biofilmbildner | IV: Amikacin + Clarithromycin | Oral: Clarithromycin | Therapiedauer: ≥6 Monate – Antibiogramm obligat",
+  "pig": {
+   "head": "M. chelonae-Implantat-Infektion (RGM)",
+   "iv": [
+    "IV: Amikacin + Clarithromycin"
+   ],
+   "bio": [],
+   "oral": [
+    "Oral: Clarithromycin"
    ],
    "surg": [
     "Implantatentfernung OBLIGAT - RGM sind exzellente Biofilmbildner"
@@ -9096,24 +9171,24 @@
   "syn": {},
   "syns": [
    "chelonae",
-   "fortuitum",
-   "m fortuitum",
-   "m. fortuitum",
-   "mfortuitum",
-   "mycob fortuitum",
-   "mycob. fortuitum",
-   "mycobacterium fortuitum / chelonae complex",
+   "m chelonae",
+   "m. chelonae",
+   "mchelonae",
+   "mycob chelonae",
+   "mycob. chelonae",
+   "mycobacterium chelonae",
    "rgm",
    "schnellwachsend"
   ],
   "w": 1,
   "det": [
    "chelonae",
-   "fortuitum",
-   "m fortuitum",
+   "m chelonae",
    "m. chelonae",
-   "m. fortuitum",
-   "mycobacterium fortuitum / chelonae complex"
+   "mchelonae",
+   "mycob chelonae",
+   "mycob. chelonae",
+   "mycobacterium chelonae"
   ],
   "wu": "Quelle abklären (Injektionen, OP, kosmetische Eingriffe, Wasserexposition). Immunstatus. Bei Fremdmaterial Explantation erwägen. Disseminierung ausschließen.",
   "ev": "Leitlinie",
@@ -9344,7 +9419,100 @@
   "lk": "fungi"
  },
  {
-  "n": "Candida non-albicans (glabrata, krusei, tropicalis)",
+  "n": "Candida glabrata",
+  "g": "Pilze",
+  "impl": {
+   "pji": "ja",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Caspofungin",
+    "70 mg Loading -> 50 mg 1x/d (≥80 kg: 70 mg 1x/d)"
+   ],
+   [
+    "Anidulafungin",
+    "200 mg Loading -> 100 mg 1x/d"
+   ],
+   [
+    "Micafungin",
+    "100 mg i.v. 1x/d"
+   ],
+   [
+    "Rezafungin",
+    "400 mg i.v. Woche 1, dann 200 mg i.v. 1x/Woche"
+   ]
+  ],
+  "a": [
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg/d i.v. – bei Echinocandin-Resistenz/Intoleranz"
+   ]
+  ],
+  "o": [
+   [
+    "Fluconazol",
+    "800 mg (12 mg/kg) p.o. 1x/d – nur bei bestätigter Sensibilität (IDSA 2016)"
+   ],
+   [
+    "Voriconazol",
+    "200-300 mg p.o. alle 12 h – nur bei bestätigter Sensibilität (IDSA 2016)"
+   ]
+  ],
+  "olabel": "Step-down nur nach Antimykogramm (dosisabhängig Fluconazol-sensibel, SDD)",
+  "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat",
+  "note": "Echinocandin ist Erstlinie (IDSA 2016). Fluconazol dosisabhängig sensibel (SDD): Umstellung auf Fluconazol 800 mg oder Voriconazol nur bei bestätigter Sensibilität; Echinocandin-Resistenz (FKS-Mutationen) beschrieben → Echinocandin-Testung erwägen. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11).",
+  "pi": "Candida glabrata auf Implantat: | Implantatentfernung/Wechsel bevorzugt | IV: Echinocandin (Erstlinie) | Step-down nur nach Antimykogramm: Fluconazol 800 mg 1x/d oder Voriconazol 200-300 mg alle 12 h | Dauer: Candidämie ≥14 Tage ab neg. Kultur; osteoartikulär 6-12 Monate (IDSA 2016/ECMM 2025)",
+  "pig": {
+   "head": "Candida glabrata auf Implantat",
+   "iv": [
+    "IV-Phase (PIF v11): Caspofungin 70 mg Tag 1, dann 50 mg 1x/d (<80 kg) oder Anidulafungin 200 mg Tag 1, dann 100 mg 1x/d, 1-2 Wochen"
+   ],
+   "bio": [],
+   "oral": [
+    "Fluconazol-sensibel (SDD): Fluconazol 800 mg 1x/d nur bei bestätigter Sensibilität; sonst Voriconazol/Posaconazol bzw. Implantatentfernung"
+   ],
+   "surg": [
+    "Implantatentfernung DRINGEND - non-albicans biofilmresistenter"
+   ],
+   "dur": [
+    "Candida ist Problemerreger (PIF v11) – Wechsel/Entfernung bevorzugt, sonst Suppression ≥1 Jahr"
+   ],
+   "cave": [],
+   "extra": [
+    "C. krusei: Fluconazol UNWIRKSAM - Voriconazol oder Isavuconazol",
+    "Suppressionstherapie selten möglich"
+   ]
+  },
+  "syn": {
+   "SA": "Septische Arthritis ≥6 Wochen (IDSA 2016); ECMM/ISHAM/ASM 2025: osteoartikuläre Candida-Infektion generell 6-12 Monate, individualisieren"
+  },
+  "syns": [
+   "c glabrata",
+   "c non-albicans",
+   "c. glabrata",
+   "candida glabrata",
+   "candida non-albicans",
+   "glabrata",
+   "nakaseomyces glabratus",
+   "non-albicans"
+  ],
+  "w": 2,
+  "det": [
+   "c glabrata",
+   "c. glabrata",
+   "candida glabrata",
+   "glabrata",
+   "nakaseomyces glabratus"
+  ],
+  "wu": "Bei Candidämie OBLIGAT: augenärztliche Funduskopie (Endophthalmitis/Chorioretinitis, bis 15%!) in der 1. Woche, TEE (Endokarditis, v.a. bei Persistenz/Device), Blutkulturen bis Negativierung, ZVK entfernen, Infektiologie.",
+  "lk": "fungi",
+  "ev": "Leitlinie"
+ },
+ {
+  "n": "Candida krusei (Pichia kudriavzevii)",
   "g": "Pilze",
   "impl": {
    "pji": "ja",
@@ -9377,32 +9545,27 @@
    ],
    [
     "Voriconazol",
-    "6 mg/kg i.v. alle 12 h x 2, dann 4 mg/kg alle 12 h"
+    "6 mg/kg i.v. alle 12 h x 2, dann 4 mg/kg alle 12 h (IDSA 2016 bei C. krusei empfohlen)"
    ]
   ],
   "o": [
    [
     "Voriconazol",
-    "200-300 mg p.o. alle 12 h"
-   ],
-   [
-    "Fluconazol",
-    "400-800 mg p.o. 1x/d - nur bei nachgewiesener Sensibilität (z. B. C. tropicalis; C. glabrata SDD: 800 mg)"
+    "200-300 mg p.o. alle 12 h – Step-down bei C. krusei (IDSA 2016)"
    ]
   ],
-  "olabel": "oraler Switch speziesabhängig",
+  "olabel": "Fluconazol intrinsisch UNWIRKSAM – nur Voriconazol (nach Antimykogramm)",
   "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat",
-  "note": "Spezies-Differenzierung entscheidend: C. krusei intrinsisch Fluconazol-resistent -> Echinocandin oder Voriconazol. C. glabrata dosisabhängige Azol-Resistenz -> Echinocandin bevorzugt (Fluconazol nur hochdosiert bei Sensibilität). C. tropicalis meist azolsensibel. C. parapsilosis: eigener Eintrag (Fluconazol bevorzugt, Echinocandin-MHK höher).",
-  "pi": "Non-albicans Candida auf Implantat: | Implantatentfernung DRINGEND - non-albicans biofilmresistenter | IV: Echinocandin (Erstlinie für alle non-albicans) | Oral Step-down: Voriconazol 200-300 mg alle 12 h (C. tropicalis/parapsilosis) | C. krusei: Fluconazol UNWIRKSAM - Voriconazol oder Isavuconazol | Dauer: >=14 Tage ab neg. Kultur | Suppressionstherapie selten möglich",
+  "note": "Fluconazol-intrinsisch resistent: nie Fluconazol. Echinocandin, liposomales AmB oder Voriconazol sind laut IDSA 2016 empfohlen; Step-down oral mit Voriconazol bei ausgewählten Fällen. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11).",
+  "pi": "Candida krusei auf Implantat: | Implantatentfernung/Wechsel bevorzugt | IV: Echinocandin oder liposomales AmB | Oral Step-down: Voriconazol 200-300 mg alle 12 h | Fluconazol UNWIRKSAM | Dauer: Candidämie ≥14 Tage ab neg. Kultur; osteoartikulär 6-12 Monate (IDSA 2016/ECMM 2025)",
   "pig": {
-   "head": "Non-albicans Candida auf Implantat",
+   "head": "Candida krusei auf Implantat",
    "iv": [
     "IV-Phase (PIF v11): Caspofungin 70 mg Tag 1, dann 50 mg 1x/d (<80 kg) oder Anidulafungin 200 mg Tag 1, dann 100 mg 1x/d, 1-2 Wochen"
    ],
    "bio": [],
    "oral": [
-    "Fluconazol-sensibel: Fluconazol 400 mg 1x/d, Suppression ≥1 Jahr",
-    "Fluconazol-resistent (z.B. C. krusei, oft C. glabrata): Suppression mit Voriconazol/Posaconazol oder Implantatentfernung"
+    "Fluconazol UNWIRKSAM: Step-down/Suppression mit Voriconazol (oder Posaconazol/Isavuconazol) nach Antimykogramm"
    ],
    "surg": [
     "Implantatentfernung DRINGEND - non-albicans biofilmresistenter"
@@ -9417,33 +9580,125 @@
    ]
   },
   "syn": {
-   "SA": "Septische Arthritis 6 Wochen (PIF SA v2; ECMM/ISHAM/ASM 2025: 6-12 Monate)"
+   "SA": "Septische Arthritis ≥6 Wochen (IDSA 2016); ECMM/ISHAM/ASM 2025: osteoartikuläre Candida-Infektion generell 6-12 Monate, individualisieren"
+  },
+  "syns": [
+   "c krusei",
+   "c non-albicans",
+   "candida krusei",
+   "candida non-albicans",
+   "issatchenkia orientalis",
+   "krusei",
+   "non-albicans",
+   "pichia kudriavzevii"
+  ],
+  "w": 2,
+  "det": [
+   "c krusei",
+   "c. krusei",
+   "candida krusei",
+   "candida krusei (pichia kudriavzevii)",
+   "issatchenkia orientalis",
+   "krusei",
+   "pichia kudriavzevii"
+  ],
+  "wu": "Bei Candidämie OBLIGAT: augenärztliche Funduskopie (Endophthalmitis/Chorioretinitis, bis 15%!) in der 1. Woche, TEE (Endokarditis, v.a. bei Persistenz/Device), Blutkulturen bis Negativierung, ZVK entfernen, Infektiologie.",
+  "lk": "fungi",
+  "ev": "Leitlinie"
+ },
+ {
+  "n": "Candida tropicalis",
+  "g": "Pilze",
+  "impl": {
+   "pji": "ja",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Caspofungin",
+    "70 mg Loading -> 50 mg 1x/d (≥80 kg: 70 mg 1x/d)"
+   ],
+   [
+    "Anidulafungin",
+    "200 mg Loading -> 100 mg 1x/d"
+   ],
+   [
+    "Micafungin",
+    "100 mg i.v. 1x/d"
+   ],
+   [
+    "Rezafungin",
+    "400 mg i.v. Woche 1, dann 200 mg i.v. 1x/Woche"
+   ]
+  ],
+  "a": [
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg/d i.v."
+   ],
+   [
+    "Fluconazol",
+    "800 mg Loading, dann 400 mg i.v. 1x/d – bei nachgewiesener Sensibilität, klinisch stabil"
+   ]
+  ],
+  "o": [
+   [
+    "Fluconazol",
+    "400-800 mg p.o. 1x/d – bei nachgewiesener Sensibilität (meist azolsensibel; IDSA 2016: Umstellung bei stabilen Patienten mit sensiblem Isolat)"
+   ],
+   [
+    "Voriconazol",
+    "200-300 mg p.o. alle 12 h – nach Antimykogramm"
+   ]
+  ],
+  "olabel": "Step-down meist mit Fluconazol möglich – Antimykogramm vor Umstellung",
+  "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat",
+  "note": "Meist azolsensibel (zunehmend Fluconazol-resistente Stämme beschrieben). Hohe Mortalität bei Neutropenie/hämatologischen Patienten. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11).",
+  "pi": "Candida tropicalis auf Implantat: | Implantatentfernung/Wechsel bevorzugt | IV: Echinocandin | Oral Step-down: Fluconazol 400-800 mg bei Sensibilität, sonst Voriconazol 200-300 mg alle 12 h | Dauer: Candidämie ≥14 Tage ab neg. Kultur; osteoartikulär 6-12 Monate (IDSA 2016/ECMM 2025)",
+  "pig": {
+   "head": "Candida tropicalis auf Implantat",
+   "iv": [
+    "IV-Phase (PIF v11): Caspofungin 70 mg Tag 1, dann 50 mg 1x/d (<80 kg) oder Anidulafungin 200 mg Tag 1, dann 100 mg 1x/d, 1-2 Wochen"
+   ],
+   "bio": [],
+   "oral": [
+    "Fluconazol-sensibel: Fluconazol 400 mg 1x/d, Suppression ≥1 Jahr; sonst Voriconazol nach Antimykogramm"
+   ],
+   "surg": [
+    "Implantatentfernung DRINGEND - non-albicans biofilmresistenter"
+   ],
+   "dur": [
+    "Candida ist Problemerreger (PIF v11) – Wechsel/Entfernung bevorzugt, sonst Suppression ≥1 Jahr"
+   ],
+   "cave": [],
+   "extra": [
+    "C. krusei: Fluconazol UNWIRKSAM - Voriconazol oder Isavuconazol",
+    "Suppressionstherapie selten möglich"
+   ]
+  },
+  "syn": {
+   "SA": "Septische Arthritis ≥6 Wochen (IDSA 2016); ECMM/ISHAM/ASM 2025: osteoartikuläre Candida-Infektion generell 6-12 Monate, individualisieren"
   },
   "syns": [
    "c non-albicans",
-   "c. non-albicans",
-   "candi non-albicans",
-   "candi. non-albicans",
+   "c tropicalis",
    "candida non-albicans",
-   "cnon-albicans",
-   "glabrata",
-   "krusei",
+   "candida tropicalis",
+   "non-albicans",
    "tropicalis"
   ],
   "w": 2,
   "det": [
-   "c non-albicans",
-   "c. glabrata",
-   "c. krusei",
-   "c. non-albicans",
+   "c tropicalis",
    "c. tropicalis",
-   "candida glabrata",
-   "candida krusei",
-   "candida non-albicans",
-   "candida tropicalis"
+   "candida tropicalis",
+   "tropicalis"
   ],
   "wu": "Bei Candidämie OBLIGAT: augenärztliche Funduskopie (Endophthalmitis/Chorioretinitis, bis 15%!) in der 1. Woche, TEE (Endokarditis, v.a. bei Persistenz/Device), Blutkulturen bis Negativierung, ZVK entfernen, Infektiologie.",
-  "lk": "fungi"
+  "lk": "fungi",
+  "ev": "Leitlinie"
  },
  {
   "n": "Candida auris",

@@ -27,3 +27,9 @@ Gelesen wurden die Primärquellen bzw. deren offizielle Tabellen; nicht gelesen 
 
 - **B. mallei:** Co-Amoxiclav-Dosis aus HHS-Workshop 2010 (EID 18(12), Tab. 2) ergänzt: >60 kg 3 Tbl. 500/125 mg alle 8 h, <60 kg 2 Tbl. alle 8 h, Kind 20/5 mg/kg alle 8 h (max. 1000/250 mg). Label bleibt Entwurf: Therapie in Analogie zur Melioidose, keine rotzspezifische Knochen-/Gelenkevidenz.
 - **C. diphtheriae (nicht-toxigen, invasiv):** Es gibt nur Fallberichte (z. B. septische Arthritis, Cureus 2025; Prothesen-Isolate, Funke 1999) und keine Therapieleitlinie. Dauer-Text präzisiert, Label bleibt Entwurf.
+
+## Aufteilung Sammeleinträge 2026-12-25 (v2026.12.25.8)
+
+- "Candida non-albicans" -> Candida glabrata, C. krusei, C. tropicalis (Suche "non-albicans" findet alle drei). Artspezifische Step-down-Regeln aus IDSA 2016: C. glabrata Fluconazol 800 mg/Voriconazol nur bei bestätigter Sensibilität; C. krusei Echinocandin/L-AmB/Voriconazol, Fluconazol unwirksam; C. tropicalis Umstellung bei sensiblem Isolat. Dosen der IV-Linie unverändert aus dem bisherigen Sammeleintrag. Label Leitlinie.
+- "M. fortuitum / chelonae complex" -> M. fortuitum, M. chelonae. Inhalte 1:1 aus dem bisherigen Eintrag nach Art getrennt, keine neuen Dosen. Suche "RGM" findet beide.
+- Nicht aufgeteilt: Viridans-Streptokokken (Therapie artübergreifend identisch) und C. striatum/jeikeium (Therapie identisch, Datenlage v. a. striatum).
