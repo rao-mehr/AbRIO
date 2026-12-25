@@ -247,8 +247,12 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
     var opC=(e.impl.pji!=='nein'&&e.impl.dair&&e.impl.dair!=='—')?'<span class="qa-v" style="color:'+dc+'">DAIR '+esc(e.impl.dair)+'</span>':'';
     var durC=e.syn[CSYN]?'<span class="qa-v">'+esc(e.syn[CSYN])+'</span>':(e.dur?(bulletList(e.dur)||'<span class="qa-v">'+esc(e.dur)+'</span>'):'');
     qa='<div class="qa"><div class="qa-h">Auf einen Blick</div>'+qaRow('1. WAHL',drugC)+qaRow('ORAL',oralC)+qaRow('RIFAMPICIN',rifC)+qaRow('OP',opC)+qaRow('DAUER',durC)+'</div>';}
+  var EVT={'PIF':'Dosen und Vorgehen stammen aus den Pro-Implant-Pocket-Guides (PJI v11, FRI v4, SA v2, SI v4). Ergänzungen der App sind im Text als „App-Ergänzung“ oder „nicht PIF“ gekennzeichnet.','Leitlinie':'Dosen aus Leitlinien bzw. Fachinformationen; die genaue Quelle steht in den Hinweisen. Kein eigenes PIF-Protokoll für diesen Erreger.','Fallserien':'Keine Leitlinie. Evidenz aus Fallserien; Dosen und Dauer sind teilweise Extrapolation aus verwandten Erregern.','Fallbericht':'Keine Leitlinie. Evidenz nur aus Einzelfallberichten; Dosen und Dauer sind Extrapolation und mit Infektiologie abzustimmen.','Entwurf':'Entwurf: nicht am PIF-Original geprüft. Dosen sind teilweise Extrapolation; Angaben mit „nicht belegt“ haben keine Primärquelle.'};
+  var evl=evLevel(e),evk=(e.ev&&EVT[e.ev])?e.ev:'PIF';
+  var nb=[];[['1. Linie',LF],['2. Linie',LA],['Oral',LO]].forEach(function(g){(g[1]||[]).forEach(function(x){if(x&&x[1]&&String(x[1]).indexOf('nicht belegt')>-1)nb.push(g[0]+': '+x[0]);});});
+  var srcBox='<details class="qsrc"><summary>Quelle &amp; Evidenz · <b style="color:'+evl.c+'">'+esc(evl.t)+'</b>'+(nb.length?' · <span class="qsrc-w">'+nb.length+'× Dosis nicht belegt</span>':'')+'</summary><div class="qsrc-b">'+esc(EVT[evk])+(nb.length?'<ul class="blist">'+nb.map(function(x){return '<li>'+esc(x)+' – Dosis ohne Primärquelle</li>';}).join('')+'</ul>':'')+'</div></details>';
   var slNote=SL?'<div class="pi-flag"><b>'+esc(SYND[CSYN].label)+'-spezifische Wirkstoffe:</b> '+esc(SL.src||'')+(SL.note?'<br>'+esc(SL.note):'')+'</div>':'';
-  h+='<div class="body">'+qa+piPanel(e,CSYN)+slNote+'<div class="cols">'+col('1. LINIE · '+((e.route||'ERSTLINIE I.V.').replace(/^ERSTLINIE\s*/i,'')||'I.V.'),'var(--teal)',LF,'')+col('2. LINIE · ALTERNATIVEN','var(--alt)',LA,'')+col('ORAL · STEP-DOWN','var(--oral)',LO,SL?(SL.olabel||''):e.olabel)+'</div>';
+  h+='<div class="body">'+qa+srcBox+piPanel(e,CSYN)+slNote+'<div class="cols">'+col('1. LINIE · '+((e.route||'ERSTLINIE I.V.').replace(/^ERSTLINIE\s*/i,'')||'I.V.'),'var(--teal)',LF,'')+col('2. LINIE · ALTERNATIVEN','var(--alt)',LA,'')+col('ORAL · STEP-DOWN','var(--oral)',LO,SL?(SL.olabel||''):e.olabel)+'</div>';
   if(anyRenal(e))h+='<div class="renal-note"><span class="tag tag-ren">Niere</span> Dosis/Intervall nach GFR anpassen (v.a. Vancomycin – '+(SET.vanco==='tal'?'Talspiegel 15–20 µg/ml':'AUC 400–600 mg·h/l')+', Aminoglykoside, Carbapeneme, Azole).</div>';
   if(e.dur){var db=bulletList(e.dur);
     h+='<details class="fold"><summary>Therapiedauer</summary><div class="fold-b">'+(e.syn[CSYN]?'<span class="dur-cur">'+esc(e.syn[CSYN])+'</span>':'')+(db||'<span class="dur-txt">'+esc(e.dur)+'</span>')+'</div></details>';}
@@ -279,7 +283,7 @@ function passes(e){
   return true;
 }
 function fchip(active,label,dim,val){return '<button class="fchip'+(active?' on':'')+'" data-dim="'+dim+'" data-val="'+val+'">'+esc(label)+'</button>';}
-var FOPEN=true;
+var FOPEN=false;
 function filtSummary(){var p=[];
   if(FILT.g)p.push(GSHORT[FILT.g]);
   if(FILT.pji)p.push({ja:'relevant',selten:'nur selten',nein:'kein PJI'}[FILT.pji]);
@@ -311,7 +315,7 @@ function browse(){LAST=browse;go('#/filter');
     h+='</div>';
   }
   h+='<div class="fcount"><span>'+items.length+' Erreger'+(anyFilt?' <span class="fcount-sum">· '+esc(filtSummary())+'</span>':'')+'</span>'
-    +(anyFilt&&!FOPEN?'<button class="freset">Zurücksetzen</button>':'')+'</div>';
+    +'<span>'+(anyFilt&&!FOPEN?'<button class="freset">Zurücksetzen</button> ':'')+(!FOPEN?'<button class="fopen" id="fopen">Filter</button>':'')+'</span></div>';
   if(!items.length){h+='<div class="empty">Keine Erreger mit dieser Kombination.</div>';}
   else{var grouped=items.length>40,lastK=null,cnt={};
     if(grouped)items.forEach(function(e){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);cnt[k]=(cnt[k]||0)+1;});
@@ -322,6 +326,7 @@ function browse(){LAST=browse;go('#/filter');
     h+='</div>';}
   var v=document.getElementById('view');v.innerHTML=h;
   setActiveTab('Filter');
+  var fo=document.getElementById('fopen');if(fo)fo.addEventListener('click',function(){FOPEN=true;browse();window.scrollTo(0,0);});
   var fd=document.getElementById('fdone');if(fd)fd.addEventListener('click',function(){FOPEN=false;browse();});
   v.querySelectorAll('.fchip').forEach(function(b){b.addEventListener('click',function(){
     var dim=b.dataset.dim,val=b.dataset.val;
@@ -425,7 +430,7 @@ document.querySelectorAll('#ksec .stab').forEach(function(b){b.addEventListener(
   classes();
 });});
 document.getElementById('tabSuche').addEventListener('click',function(){home();window.scrollTo(0,1);});
-document.getElementById('tabFilter').addEventListener('click',function(){if(LAST===browse){FOPEN=!FOPEN;}else{FOPEN=true;}browse();window.scrollTo(0,1);});
+document.getElementById('tabFilter').addEventListener('click',function(){if(LAST===browse){FOPEN=!FOPEN;}else{FOPEN=false;}browse();window.scrollTo(0,1);});
 document.getElementById('tabKlassen').addEventListener('click',function(){classes();window.scrollTo(0,1);});
 document.getElementById('tabTools').addEventListener('click',function(){tools();window.scrollTo(0,1);});
 document.getElementById('tabInfo').addEventListener('click',function(){info();window.scrollTo(0,1);});

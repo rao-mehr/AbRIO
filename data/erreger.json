@@ -6358,7 +6358,7 @@
    ]
   ],
   "olabel": "",
-  "dur": "V. vulnificus: Doxycyclin-Kombination 7-14 Tage (CDC), Sepsis eher 14 Tage + frühe chirurg. Sanierung (Debridement/Fasziotomie) - V. parahaem. GI 3-5 Tage - Wundinfektion 7-14 Tage",
+  "dur": "V. vulnificus Wundinfektion: Doxycyclin-Kombination 7-14 Tage (CDC) - V. vulnificus Sepsis eher 14 Tage plus frühe chirurgische Sanierung (Debridement/Fasziotomie) - V. parahaemolyticus GI 3-5 Tage",
   "note": "V. vulnificus: rapid fatal bei Lebererkrankung/Hämochromatose nach Meeresfrüchten/Meerwasser! Mortalität 25-50 %. Nekrotisierende Fasziitis möglich -> chirurgische Exploration sofort. V. parahaemolyticus: meist selbstlimitierende GI-Infektion. Therapie sofort beginnen, nicht auf Labor/Konsil warten (CDC); frühe chirurgische Intervention verbessert das Überleben. Quelle: CDC-Fachinformation Vibrio (Erwachsene, Wundinfektion); weitere Evidenz v. a. Kohorte (Kim 2019) und Tiermodell.",
   "pi": "Meeresfrüchte/Meerwasser-Wundinfektionen - Nekrotisierende Fasziitis: | CHIRURGISCHE EXPLORATION SOFORT - kein Implantat-Erhalt möglich | IV: Doxycyclin 100 mg alle 12 h + Ceftriaxon 2 g 1x/d | Keine orale Therapie bei nekrotisierender Fasziitis",
   "pig": {
