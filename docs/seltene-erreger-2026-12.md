@@ -59,3 +59,13 @@ Offen: ESCMID/ECMM 2014 (Acremonium/Sarocladium) und speziesspezifische Daten zu
 
 ## Nachtrag (v2026.12.25.16): Zitat „ECMM 2025“
 Die ECMM/ISHAM/ASM-Candidiasis-Leitlinie existiert (Cornely et al., Lancet Infect Dis 2025;25:e280), die osteoartikulären Empfehlungen stehen aber nur im Anhang (S. 126-136) und lagen nicht vor. Das Zitat „IDSA 2016/ECMM 2025“ bei C. glabrata, C. krusei und C. tropicalis war daher nicht belegt und wurde auf „IDSA 2016“ reduziert. Die Angaben selbst (6-12 Monate) stimmen mit IDSA 2016 überein.
+
+## Quellenprüfung Gram-negative Block 1 (v2026.12.25.17)
+Quellen: IDSA 2024 AMR-Guidance (AmpC, CRAB), Kohorte Hongkong 2022 und Fallserien zu Shewanella, Fallberichte Legionella (L. anisa, L. bozemanii, L. micdadei-PJI), CDC/MSD/Review 2023 zu Vibrio.
+- **Hafnia alvei:** IDSA 2024 ordnet H. alvei in die AmpC-Gruppe mittleren Risikos ein (begrenzte klinische Daten); Cefepim bevorzugt bei MHK ≤8 µg/ml ohne ESBL. Dauer unbelegt, bleibt Entwurf.
+- **Acinetobacter non-baumannii:** Ampicillin/Sulbactam-Hochdosis 9 g q8h ist nur für CRAB-Kombination; auf 3 g q6h geändert. Keine Leitlinie für Nicht-baumannii-Arten.
+- **Shewanella:** S. algae mit OXA-55-Carbapenemase; Meropenem nur nach Antibiogramm; Ceftazidim/Cipro/Gentamicin meist wirksam. Label Fallserien.
+- **Legionella non-pneumophila:** extrapulmonale Dauer in Fallberichten 6-12 Wochen (statt „mind. 3-6“). Label Fallbericht.
+- **Vibrio alginolyticus:** Quellenhinweis ergänzt, Ceftriaxon-Dosis als ungeprüft markiert.
+- **Burkholderia gladioli:** TMP/SMX-Dosis 15-20 mg/kg ist PJP-Dosis, nicht belegt; IDSA 2024 deckt Burkholderia nicht ab.
+Nicht geprüft in diesem Block: Edwardsiella/Plesiomonas, seltene Enterobacterales, Pseudomonas stutzeri/mendocina/oryzihabitans, Alcaligenes/Delftia.
