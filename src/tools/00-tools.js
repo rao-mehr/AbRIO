@@ -47,7 +47,7 @@ function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
    +'<p class="modal-dis">Nur für medizinisches Fachpersonal. Standarddosen gelten für Erwachsene mit normaler Nieren- und Leberfunktion; mit »Niere« gekennzeichnete Substanzen sind nach Nierenfunktion (GFR/CrCl) anzupassen. Lokale Resistenzraten und Infektiologiekonsil beachten. Diese Referenz ersetzt keine klinische Einzelfallentscheidung.</p>'
    +'<p class="modal-dis"><b>Zweckbestimmung:</b> Nachschlagewerk für medizinisches Fachpersonal zur Information über Erreger und Antiinfektiva. Die Rechenhilfen (z. B. Kreatinin-Clearance, Dosisanpassung bei Niereninsuffizienz) setzen publizierte Formeln und Tabellen um und liefern Orientierungswerte; sie ersetzen weder Fachinformation noch Leitlinie noch ärztliches Urteil, das Ergebnis ist vom Anwender zu prüfen. Es werden keine Patientendaten gespeichert. Nutzung auf eigene Verantwortung; Inhalte ohne Gewähr.</p>'
-   +'<p class="modal-src">Datengrundlage: Pro-Implant Foundation · EBJIS · EUCAST v16.1 · PEG · Datenstand 10/2026 (Basis PIF v11 + Literatur-Update) · offline lauffähig</p></div>'
+   +'<p class="modal-src">Datengrundlage: Pro-Implant Foundation · EBJIS · EUCAST v16.1 · PEG · Datenstand 12/2026 (Basis PIF v11 + Literatur-Update) · offline lauffähig</p></div>'
    +'<div class="logic">'
    +'<h4>Implantat-Chips lesen</h4>'
    +'<div class="ln"><b>PJI</b> — klinische Relevanz als Protheseninfekt-Erreger.</div>'
