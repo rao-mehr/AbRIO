@@ -105,3 +105,6 @@ Quellen: CDC-Fachinformation Vibrio (Therapie, Erwachsene), Kim et al. 2019 (PLo
 - **Diphtherie:** UKHSA Anhang 4 (Kontakte/Träger) und Anhang 1 (Freimachungsabstriche) ergänzt; Anhang 3 deckt sich mit dem bestehenden Eintrag.
 - **ECMM 2025 (Candida):** Haupttext verweist für Knochen/Gelenk auf den Anhang (S. 126-136) und enthält keine osteoartikulären Empfehlungen; der Anhang war nicht abrufbar. Zitat bleibt entfernt, Basis ist IDSA 2016.
 - **PIF-Stichprobe (Buch Kap. 11.13 und Referenz-PDF v10):** Gentamicin 1×120 mg (E. faecalis), Pseudomonas-Kombination mit Gentamicin 1×240 mg/Tobramycin 1×300 mg, Cotrimoxazol 3×960 mg, Daptomycin 1×8 mg/kg, Rifampicin 2×450 mg (>75 J. 2×300 mg), Fosfomycin 3×5 g stimmen mit dem Buch überein. Abweichungen zur Referenz-PDF v10 sind bewusste Aktualisierungen (u. a. Ceftriaxon bei Staph. 2 g alle 12 h, PJI-Dauer 12 Wochen statt „3 Monate“, Vancomycin AUC-geführt).
+
+## Nachtrag Edwardsiella (v2026.12.25.33)
+Bugs & Drugs (Alberta): Empfindlichkeitsmuster und Hinweis, Ampicillin empirisch nicht zu verwenden (Mischinfektion Aeromonas/Shewanella). Dosen weiterhin ohne Primärquelle (PubMed ohne Treffer zu Therapie/Dosis, Websuche nur Fallberichte). eRef-Prüfung steht aus.
