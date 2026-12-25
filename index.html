@@ -831,12 +831,12 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.22</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.23</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
    +'<p class="modal-dis">Nur für medizinisches Fachpersonal. Standarddosen gelten für Erwachsene mit normaler Nieren- und Leberfunktion; mit »Niere« gekennzeichnete Substanzen sind nach Nierenfunktion (GFR/CrCl) anzupassen. Lokale Resistenzraten und Infektiologiekonsil beachten. Diese Referenz ersetzt keine klinische Einzelfallentscheidung.</p>'
-   +'<p class="modal-dis"><b>Zweckbestimmung:</b> Nachschlagewerk für medizinisches Fachpersonal zur Information über Erreger und Antiinfektiva. Die App verarbeitet keine Patientendaten, berechnet keine individuellen Dosierungen und gibt keine patientenspezifischen Therapieempfehlungen. Sie ist kein Medizinprodukt im Sinne der MDR und ersetzt weder Fachinformation, Leitlinien noch ärztliches Urteil. Nutzung auf eigene Verantwortung; Inhalte ohne Gewähr.</p>'
+   +'<p class="modal-dis"><b>Zweckbestimmung:</b> Nachschlagewerk für medizinisches Fachpersonal zur Information über Erreger und Antiinfektiva. Die Rechenhilfen (z. B. Kreatinin-Clearance, Dosisanpassung bei Niereninsuffizienz) setzen publizierte Formeln und Tabellen um und liefern Orientierungswerte; sie ersetzen weder Fachinformation noch Leitlinie noch ärztliches Urteil, das Ergebnis ist vom Anwender zu prüfen. Es werden keine Patientendaten gespeichert. Nutzung auf eigene Verantwortung; Inhalte ohne Gewähr.</p>'
    +'<p class="modal-src">Datengrundlage: Pro-Implant Foundation · EBJIS · EUCAST v16.1 · PEG · Datenstand 10/2026 (Basis PIF v11 + Literatur-Update) · offline lauffähig</p></div>'
    +'<div class="logic">'
    +'<h4>Implantat-Chips lesen</h4>'
@@ -1419,7 +1419,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn" data-clr="fav">Favoriten löschen <span>'+FAV.length+'</span></button>'
     +'<button class="set-btn" data-clr="rec">Verlauf löschen <span>'+RECENT.length+'</span></button>'
     +'<button class="set-btn" data-clr="all">Alle Einstellungen zurücksetzen</button></div>'
-    +'<div class="tl-foot">Version 2026.12.25.22 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.23 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1554,7 +1554,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.22';
+var APP_VERSION='2026.12.25.23';
 (function(){
   function checkUpdate(){
     if(!navigator.onLine||location.protocol==='file:')return;
