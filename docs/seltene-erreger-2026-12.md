@@ -79,3 +79,11 @@ Quellen: Review Aktinomykose (Valour 2014), Fallberichte Lawsonella (Leberabszes
 - **Bacillus spp.:** Fallberichte Linezolid/Doxycyclin ergänzt; Dauer weiter Entwurf.
 - **C. granulosum:** C.-acnes-Review (3-6 Monate) als Beleg der Extrapolation.
 Nicht geprüft: E. faecium (VRE-frei), Seltene Aktinobakterien, Streptococcus iniae, Pseudomonas stutzeri/mendocina/oryzihabitans, Alcaligenes/Delftia, seltene Enterobacterales, Corynebacterium diphtheriae/ulcerans (UKHSA-Bezug unverändert).
+
+## Quellenprüfung Block 3 (v2026.12.25.19)
+Quellen: MMWR 1996 und EID 2009 (S. iniae), Fallberichte P. stutzeri (PJI), Kohorten A. faecalis (2020) und Delftia (2024), Scoping-Review Plesiomonas (2026).
+- **S. iniae:** Beta-Laktam oder Clindamycin in 4 Fällen erfolgreich; Dauer weiter nicht quellenbasiert. Label Fallserien.
+- **P. stutzeri:** PJI-Fall 6 Wochen Monotherapie; Extrapolation transparent; Label Fallbericht.
+- **Alcaligenes/Delftia:** Pip/Tazo und Ciprofloxacin aus Erstlinie in Alternativen (Alcaligenes-Empfindlichkeit <50 %); Delftia-Daten ergänzt. Label Fallserien.
+- **Edwardsiella/Plesiomonas:** Resistenz-Hinweise; Regimen weiter Entwurf.
+Nicht geprüft: Seltene Enterobacterales (Cronobacter u. a.), E. faecium (Vancomycin-sensibel), Seltene Aktinobakterien, Corynebacterium diphtheriae/ulcerans (UKHSA-Bezug unverändert).
