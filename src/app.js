@@ -286,10 +286,12 @@ function filtSummary(){var p=[];
   if(FILT.dair)p.push({moeglich:'möglich',dtt:'DTT',wechsel:'Wechsel'}[FILT.dair]);
   if(FILT.rif)p.push('Rifampicin');if(FILT.pif)p.push('PIF');if(FILT.wu)p.push('Abklärung');if(FILT.mp)p.push('Meldepflicht');
   return p.join(' · ');}
+var COLL={};
 function browse(){LAST=browse;go('#/filter');
   var anyFilt=FILT.g||FILT.pji||FILT.dair||FILT.rif||FILT.pif||FILT.wu||FILT.mp;
   var items=DB.filter(passes);
-  items.sort(function(a,b){return (b.w||1)-(a.w||1)||GORDER.indexOf(a.g)-GORDER.indexOf(b.g)||a.n.localeCompare(b.n);});
+  function tier(e){return (e.w||1)>=3?0:1;}
+  items.sort(function(a,b){return tier(a)-tier(b)||GORDER.indexOf(a.g)-GORDER.indexOf(b.g)||(b.w||1)-(a.w||1)||a.n.localeCompare(b.n);});
   var h='';
   if(FOPEN){
     h+='<div class="fbar">';
@@ -311,9 +313,12 @@ function browse(){LAST=browse;go('#/filter');
   h+='<div class="fcount"><span>'+items.length+' Erreger'+(anyFilt?' <span class="fcount-sum">· '+esc(filtSummary())+'</span>':'')+'</span>'
     +(anyFilt&&!FOPEN?'<button class="freset">Zurücksetzen</button>':'')+'</div>';
   if(!items.length){h+='<div class="empty">Keine Erreger mit dieser Kombination.</div>';}
-  else{h+='<div class="lst">';
+  else{var grouped=items.length>40,lastK=null,cnt={};
+    if(grouped)items.forEach(function(e){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);cnt[k]=(cnt[k]||0)+1;});
+    h+='<div class="lst">';
     items.forEach(function(e){var pc={'ja':'var(--pji-ja)','selten':'var(--mid)'}[e.impl.pji]||'var(--off)';
-      h+='<div class="li" data-i="'+e._i+'"><span><span class="gdot" style="background:'+(GC[e.g]||'var(--tx2)')+'"></span>'+esc(e.n)+mpMark(e)+'</span><span class="pj" style="color:'+pc+'">PJI '+esc(e.impl.pji)+'</span></div>';});
+      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
+      h+='<div class="li'+(grouped&&(((tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))!=='Häufige Erreger')&&!anyFilt&&COLL[tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g)]!==false)?' gh-hide':'')+'" data-gk="'+esc(tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))+'" data-i="'+e._i+'"><span><span class="gdot" style="background:'+(GC[e.g]||'var(--tx2)')+'"></span>'+esc(e.n)+mpMark(e)+'</span><span class="pj" style="color:'+pc+'">PJI '+esc(e.impl.pji)+'</span></div>';});
     h+='</div>';}
   var v=document.getElementById('view');v.innerHTML=h;
   setActiveTab('Filter');
@@ -325,6 +330,8 @@ function browse(){LAST=browse;go('#/filter');
     browse();});});
   v.querySelectorAll('.freset').forEach(function(rst){rst.addEventListener('click',function(){FILT={g:null,pji:null,dair:null,rif:false,pif:false,wu:false,mp:false};browse();});});
   v.querySelectorAll('.li').forEach(function(li){li.addEventListener('click',function(){detail(DB[+li.dataset.i],SET.syn);});});
+  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');COLL[k]=!shut;
+    v.querySelectorAll('.li').forEach(function(li){if(li.dataset.gk===k)li.classList.toggle('gh-hide',shut);});});});
 }
 /*@TOOLS*/
 var SUB={{SUB}};var CLSCMP=[];
@@ -392,7 +399,7 @@ function home(){LAST=home;setActiveTab('Suche');go('#/');var _q=document.getElem
   var SIT_L=[['empirik','Erreger unbekannt','Empirische Therapie'],['prophylaxe','OP-Prophylaxe','Substanz, Dosis, Dauer'],['allergie','Beta-Laktam-Allergie','Was darf ich geben?'],['dosierung','Niere / Dialyse / Adipositas','Dosis anpassen'],['switch','Oraler Switch','Checkliste'],['strategie','DAIR oder Wechsel?','PJI-Strategie']];
   var SIT='<div class="recent sit"><div class="recent-h">Situation</div><div class="sit-grid">'+SIT_L.filter(function(s){return TOOLS.some(function(t){return t.id===s[0];});}).map(function(s){return '<button class="sitchip" data-tool="'+s[0]+'"><b>'+esc(s[1])+'</b><span>'+esc(s[2])+'</span></button>';}).join('')+'</div></div>';
   var fv=sect('Favoriten',favs);
-  if(!favs.length)fv='<div class="recent"><div class="recent-h">Favoriten</div><div class="recent-chips"><div class="rchip rhint" style="white-space:normal;color:var(--tx2);font-size:15px;cursor:default">Mit dem Stern in einer Erregerkarte hier ablegen.</div></div></div>';
+  if(!favs.length)fv='';
   document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+fv+rc+sect('Häufige PJI-Erreger',top);
   document.querySelectorAll('.rchip').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
   document.querySelectorAll('.sitchip').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);});});}

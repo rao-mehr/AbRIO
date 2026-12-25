@@ -129,14 +129,14 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 .stab:not(.on):active{opacity:.5}
 
 /* quick answer */
-.qa{margin:14px 16px 2px;background:var(--qa-bg);border:1px solid var(--qa-bd);border-radius:12px;padding:13px 15px}
+.qa{margin:12px 16px 2px;background:var(--qa-bg);border:1px solid var(--qa-bd);border-radius:12px;padding:11px 14px}
 .qa-row{display:flex;gap:12px;align-items:flex-start}
-.qa-row+.qa-row{border-top:1px solid var(--qa-bd);margin-top:11px;padding-top:11px}
+.qa-row+.qa-row{border-top:1px solid var(--qa-bd);margin-top:8px;padding-top:8px}
 .qa-h{font:700 10px var(--mono);letter-spacing:.8px;text-transform:uppercase;color:var(--tx2);margin:0 0 10px}
 .qa-k{flex:0 0 74px;font:700 10px var(--mono);letter-spacing:.4px;color:var(--teal);padding-top:2px}
 .qa-c{flex:1;min-width:0}
 .qa-v{font:600 15px var(--sans);color:var(--head);letter-spacing:-.2px;line-height:1.3}
-.qa-dose{display:block;font:400 12.5px var(--mono);color:var(--tx2);margin-top:2px}
+.qa-dose{display:block;font:400 13.5px var(--sans);color:var(--tx2);margin-top:2px;line-height:1.35}
 .qa .blist{margin-top:0}
 
 /* PIF panel */
@@ -418,3 +418,10 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .sitchip b{font:600 14px/1.25 var(--sans);color:var(--head)}
 .sitchip span{font:400 12px/1.3 var(--sans);color:var(--tx2)}
 .sitchip:active{opacity:.6}
+
+.lgh{display:flex;justify-content:space-between;align-items:center;width:100%;padding:11px 16px;margin:0;border:0;border-bottom:1px solid var(--qa-bd);background:var(--bg);color:var(--head);font:700 13px var(--sans);letter-spacing:.3px;text-transform:uppercase;position:sticky;top:0;z-index:2;cursor:pointer;text-align:left}
+.lgh .lgn{font:600 12px var(--mono);color:var(--tx2)}
+.lgh::after{content:'';width:8px;height:8px;border-right:2px solid var(--tx2);border-bottom:2px solid var(--tx2);transform:rotate(45deg);margin-left:10px;flex:none}
+.lgh.shut::after{transform:rotate(-45deg)}
+.lgh span:first-child{flex:1}
+.li.gh-hide{display:none}
