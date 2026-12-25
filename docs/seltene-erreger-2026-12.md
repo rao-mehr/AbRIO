@@ -113,3 +113,10 @@ Bugs & Drugs (Alberta): Empfindlichkeitsmuster und Hinweis, Ampicillin empirisch
 - **Vibrio vulnificus:** Kim 2019 (PLoS NTD; TGC+Ciprofloxacin vs. TGC+Doxycyclin ohne signifikanten Unterschied), Kohorte Thailand 2026 (PLoS NTD), NSTI-Algorithmus Napolitano 2026 (J Trauma Acute Care Surg; Typ III Vibrio/Aeromonas, Débridement binnen 6-12 h) – bestätigen das Regime; CDC bleibt Basis für die Ceftazidim-Dosis.
 - **Burkholderia gladioli:** Bedir Demirdag 2020 (Pediatr Infect Dis J, doi 10.1097/INF.0000000000002587): gladioli häufiger empfindlich gegen Aminoglykoside, Pip/Tazo, Carbapeneme, Ciprofloxacin, seltener gegen Ceftazidim als B. cepacia. Der bisherige Satz „Aminoglykosid-Resistenz häufig“ galt für den B.-cepacia-Komplex und wurde korrigiert.
 - **Offen:** Dosen für B. gladioli, Edwardsiella/Plesiomonas und Aktinobakterien weiter ohne Primärquelle (eRef-Prüfung ausstehend).
+
+## Gegenprüfung Block 6: Lomentospora, Aktinomykose, Nocardia (v2026.12.25.35)
+Quellen (PubMed/Consensus): Jenks 2020 (Clin Microbiol Infect, FungiScope, n=41), Stabrowski/Chuard 2019 (Rev Med Suisse), Maraki 2022 (Med Princ Pract, hepatische Aktinomykose, Median 135 Tage), Margalit 2021 (Clin Microbiol Infect, doi 10.1016/j.cmi.2020.12.019).
+- **L. prolificans:** „Erstlinie“ auf „bevorzugt“ abgeschwächt – Voriconazol + Terbinafin stützt sich auf Registerdaten (28-Tage-Überleben 15/24 vs. 4/16 mit Monotherapie), keine randomisierten Daten.
+- **Aktinomykose:** Dauer als Gesamtdauer 6-12 Monate (statt i.v. 4-6 Wochen + oral 6-12 Monate); kürzere Therapie je nach Lokalisation/Ansprechen möglich.
+- **Nocardia:** Dauer 6 Monate nur für Lunge (nicht schwer: Monotherapie ausreichend), disseminiert länger; 12 Monate bei ZNS/Immunsuppression bleiben als Standardangabe ohne neue Quelle.
+Consensus war wegen Ratenlimit nur teilweise nutzbar; Pilz-Blöcke Candida/Aspergillus/Mucor stehen noch aus.

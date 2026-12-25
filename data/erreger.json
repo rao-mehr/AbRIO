@@ -2989,8 +2989,8 @@
    ]
   ],
   "olabel": "",
-  "dur": "Pulmonal/disseminiert 6 Mo. - ZNS 12 Monate (!) - Kutan 3-6 Mo. - Immunsupprimierte >=12 Mo.",
-  "note": "Therapiedauer: Pulmonal 6 Monate - ZNS 12 Monate! N. farcinica multiresistenter - Breitspektrum obligat. Spezies-Identifikation entscheidend. Immunsupprimierte (v.a. Transplantation, HIV, Steroide). Antibiogramm obligat!",
+  "dur": "Pulmonal 6 Mo. (nicht schwer: Monotherapie möglich) - disseminiert länger als 6 Mo. - ZNS 12 Monate (!) - Kutan 3-6 Mo. - Immunsupprimierte >=12 Mo.",
+  "note": "Therapiedauer: Pulmonal 6 Monate - ZNS 12 Monate! N. farcinica multiresistenter - Breitspektrum obligat. Spezies-Identifikation entscheidend. Immunsupprimierte (v.a. Transplantation, HIV, Steroide). Antibiogramm obligat! Systematic Review 2021 (Margalit, Clin Microbiol Infect): TMP/SMX bevorzugt, Linezolid Alternative (Nocardia fast immer empfindlich); Monotherapie bei Hautnokardiose oder nicht schwerer Lungenerkrankung, Kombination (Cephalosporin 3. Gen., Amikacin, Imipenem) bei schweren Verläufen; 6 Monate für die meisten Situationen, länger bei Dissemination, kürzer bei niedrigem Risiko. Die Angaben 12 Monate bei ZNS/Immunsuppression stammen aus der PIF-/Standardliteratur und wurden in dieser Prüfung nicht erneut belegt.",
   "pi": "Nocardia auf Implantat (selten, meist Immunsupprimierte): | IV: TMP/SMX 15 mg/kg/d (TMP) + Imipenem (schwer) | Oral: TMP/SMX 1-2 DS alle 12 h x 6-12 Monate | Implantatentfernung wenn möglich | Sehr lange Therapiedauer (6-12 Monate) | Pro-Implant Foundation: kein spezifisches Protokoll - nach Antibiogramm",
   "pig": {
    "head": "Nocardia auf Implantat (selten, meist Immunsupprimierte)",
@@ -7421,20 +7421,20 @@
   "o": [
    [
     "Amoxicillin",
-    "500 mg-1 g p.o. alle 8 h x 6-12 Monate - Erhaltungstherapie!"
+    "500 mg-1 g p.o. alle 8 h - Fortsetzung bis Gesamtdauer 6-12 Monate"
    ],
    [
     "Doxycyclin",
-    "100 mg p.o. alle 12 h x 6-12 Monate"
+    "100 mg p.o. alle 12 h - bis Gesamtdauer 6-12 Monate"
    ],
    [
     "Phenoxymethylpenicillin (Pen V)",
-    "1,5 Mio. IE p.o. alle 8 h x 6-12 Monate"
+    "1,5 Mio. IE p.o. alle 8 h - bis Gesamtdauer 6-12 Monate"
    ]
   ],
   "olabel": "",
-  "dur": "IV-Induktion 4-6 Wochen + oral 6-12 Monate (!) - leichte Formen: 2-6 Monate oral - Rückfall bei Verkürzung!",
-  "note": "SEHR LANGE Therapiedauer: 6-12 Monate oral nach IV-Induktion! Schwefelgranula pathognomonisch. Formen: cervicofazial, abdominal (Appendix-Assoziation), pulmonal, pelvic. Chirurgische Drainage ergänzend. Metronidazol bei polymikrobieller Infektion.",
+  "dur": "Gesamttherapie meist 6-12 Monate (i.v. Penicillin G dann oral Amoxicillin - Review 2019) - je nach Lokalisation und Ansprechen kürzer möglich (Lebermanifestation Median 135 Tage im Review 2022) - leichte Formen: 2-6 Monate oral - Rückfall bei zu früher Beendigung",
+  "note": "Lange Therapiedauer: Gesamtdauer meist 6-12 Monate (Review: i.v. Penicillin G, dann oral Amoxicillin), kürzer bei guter Lokalisation/Ansprechen erwägbar. Schwefelgranula pathognomonisch. Formen: cervicofazial, abdominal (Appendix-Assoziation), pulmonal, pelvic. Chirurgische Drainage ergänzend. Metronidazol bei polymikrobieller Infektion.",
   "pi": "Actinomykose bei Fremdmaterial (IUP, Mesh, Dentalimplantat): | IV: Penicillin G 4-6 Mio. IE alle 4 h x 4-6 Wochen | Oral: Amoxicillin 1 g alle 8 h x 6-12 Monate (!) | Fremdmaterial-Entfernung (z.B. IUP) OBLIGAT | Sehr lange Therapiedauer - Rückfallgefahr bei Verkürzung | Pro-Implant: kein spezifisches Protokoll",
   "pig": {
    "head": "Actinomykose bei Fremdmaterial (IUP, Mesh, Dentalimplantat)",
@@ -10194,7 +10194,7 @@
   "a": [
    [
     "Voriconazol + Terbinafin",
-    "Terbinafin 500-1000 mg/d p.o. + Voriconazol - Erstlinie bei L. prolificans"
+    "Terbinafin 500-1000 mg/d p.o. + Voriconazol – bevorzugte Kombination bei L. prolificans (Registerdaten FungiScope n=41: 28-Tage-Überleben 15/24 mit Kombination vs. 4/16 mit Monotherapie, p=0,027; Voriconazol+Terbinafin Erfolg 63 % vs. 29 %, p=0,053 – keine randomisierten Daten)"
    ],
    [
     "Micafungin + Voriconazol",
@@ -10213,7 +10213,7 @@
   ],
   "olabel": "",
   "dur": "S. apiospermum: 6+ Wochen, oft Monate - L. prolificans: experimentell, sehr lange - Referenzlabor obligat",
-  "note": "L. prolificans: weitgehend pan-resistent -> Voriconazol + Terbinafin (Erstlinie, Synergie); Olorofim/Fosmanogepix nur in Studien/Compassionate Use. S. apiospermum: Voriconazol Mittel der Wahl. Referenzlabor obligat. Ertrinkungs-assoziiert (traumatisch). TDM.",
+  "note": "L. prolificans: weitgehend pan-resistent -> Voriconazol + Terbinafin (bevorzugt, Evidenz nur aus Registerdaten, FungiScope 2020); Olorofim/Fosmanogepix nur in Studien/Compassionate Use. S. apiospermum: Voriconazol Mittel der Wahl. Referenzlabor obligat. Ertrinkungs-assoziiert (traumatisch). TDM.",
   "pi": "Selten auf Implantat - meist traumatisch (Ertrinken): | Implantatentfernung OBLIGAT | S. apiospermum: Voriconazol x Monate | L. prolificans: pan-resistent - experimentelle Therapien | Referenzlabor obligat - kein Standardprotokoll",
   "pig": {
    "head": "Selten auf Implantat - meist traumatisch (Ertrinken)",
