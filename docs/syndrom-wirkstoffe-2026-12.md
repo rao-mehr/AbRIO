@@ -25,3 +25,7 @@ Ist im gewählten Syndrom-Tab ein Eintrag vorhanden, ersetzen `f`/`a`/`o` die al
 
 ## Zur Freigabe
 Bitte prüfen: (1) Doseneinträge ohne Zahl (Levofloxacin p.o. bei Streptokokken/MSSA, „analog oral" bei MRSA) – im Buch nur so angegeben; (2) ob die Ceftriaxon-Linie für Enterobacterales auch bei K. oxytoca etc. gelten soll (derzeit nicht).
+
+## Nachtrag 2026-12-25: K. oxytoca (SA)
+
+Buch Tab. 16.8 nennt K. oxytoca nicht. K. oxytoca zählt nicht zu den Erregern mit klinisch relevanter induzierbarer AmpC (E. cloacae, K. aerogenes, C. freundii), Ceftriaxon ist bei Sensibilität vertretbar. Daher SA-Linie als **Extrapolation** von K. pneumoniae ergänzt (nur Ceftriaxon + Ciprofloxacin oral; Pip/Tazo bewusst weggelassen wegen K1-Hyperproduktion/ESBL). Quelle der Zuordnung zur AmpC-Risikogruppe: Sekundärquellen (IDSA-Guidance-basierte Übersichten), nicht das Buch.
