@@ -18672,7 +18672,7 @@
   ],
   "olabel": "Chirurgie entscheidend",
   "dur": "Aggressives Débridement + 6-12 Wochen IV, Erhaltung oral mind. 6 Monate (analog Mukormykose)",
-  "note": "Weitere Erreger der Mukormykose: Apophysomyces und Saksenaea (Trauma-/Wund-assoziiert, Weichteil/Knochen), Cunninghamella (hohe AmB-MHK), Lichtheimia/Rhizomucor (Pulmonal/Haut). Therapie wie Mucor/Rhizopus; Voriconazol ist unwirksam.",
+  "note": "Weitere Erreger der Mukormykose: Apophysomyces und Saksenaea (Trauma-/Wund-assoziiert, Weichteil/Knochen), Cunninghamella (hohe AmB-MHK), Lichtheimia/Rhizomucor (Pulmonal/Haut). Therapie wie Mucor/Rhizopus; Voriconazol ist unwirksam. Leitlinie: ECMM/MSG 2019 – hochdosiertes liposomales AmB stark empfohlen (1. Linie), Isavuconazol und Posaconazol mit mäßiger Stärke, chirurgische Sanierung stark empfohlen.",
   "pi": "",
   "pig": {
    "head": "Weitere Mucorales",
@@ -18712,7 +18712,7 @@
    "saksenaea"
   ],
   "lk": "fungi",
-  "ev": "Entwurf"
+  "ev": "Leitlinie"
  },
  {
   "n": "Exserohilum rostratum (Steroid-Injektions-Ausbruch 2012, spinal/paraspinal)",
@@ -18726,13 +18726,13 @@
   "f": [
    [
     "Voriconazol",
-    "6 mg/kg i.v. alle 12 h Tag 1, dann 4 mg/kg alle 12 h (CDC-Empfehlung 2012; Entwurf)"
+    "6 mg/kg i.v. alle 12 h (hochdosiert, CDC-Empfehlung im Ausbruch 2012; Talspiegel kontrollieren)"
    ]
   ],
   "a": [
    [
     "Amphotericin B liposomal",
-    "5-7,5 mg/kg i.v. 1x/d – zusätzlich bei schwerem Verlauf (CDC 2012)"
+    "zusätzlich zu Voriconazol bei schwerem Verlauf/ZNS-Beteiligung (CDC 2012); Dosis hier nicht verifiziert – nach Infektiologie"
    ]
   ],
   "o": [
@@ -18742,13 +18742,13 @@
    ]
   ],
   "olabel": "Spiegelkontrolle; lange Therapie",
-  "dur": "Spinal/paraspinal: mind. 3-6 Monate, nach Bildgebung/Klinik (Entwurf)",
-  "note": "Pilzkontaminierte Methylprednisolon-Injektionen (USA 2012): Meningitis, Wirbelsäulen-/paraspinale Abszesse, Arthritis. Dematiaceous Schimmelpilz (Exserohilum), auf Voriconazol ± L-AmB; Débridement bei Abszess. Heute sehr selten (Kontaminationsausbruch).",
+  "dur": "Spinal/paraspinal: Monate (Ausbruchskohorten), Dauer nach Bildgebung/Klinik – nicht belegt (Entwurf)",
+  "note": "Pilzkontaminierte Methylprednisolon-Injektionen (USA 2012): Meningitis, Wirbelsäulen-/paraspinale Abszesse, Arthritis. Dematiaceous Schimmelpilz (Exserohilum), Voriconazol als Mittel der Wahl, anfangs oft mit liposomalem AmB kombiniert (später bei Patienten ohne ZNS-Beteiligung auf Voriconazol-Monotherapie reduziert); Débridement bei Abszess. Heute sehr selten (Kontaminationsausbruch).",
   "pi": "",
   "pig": {
    "head": "Exserohilum – Injektionsausbruch",
    "iv": [
-    "Voriconazol ± liposomales AmB"
+    "Voriconazol 6 mg/kg alle 12 h, ggf. + liposomales AmB"
    ],
    "bio": [],
    "oral": [
@@ -18758,7 +18758,7 @@
     "Abszess-Débridement"
    ],
    "dur": [
-    "3-6 Monate+"
+    "Monate, nach Bildgebung/Klinik"
    ],
    "cave": [],
    "extra": []
