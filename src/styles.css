@@ -412,3 +412,9 @@ details.fold>summary:focus-visible{outline:2px solid var(--teal);outline-offset:
 details.fold>.fold-b{padding:0 16px 14px;font-size:14px;line-height:1.45}
 details.fold .col{margin:0}
 details.fold .col .drug{padding-left:0;padding-right:0}
+
+.sit-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 16px}
+.sitchip{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;background:var(--card);border:1px solid var(--bd2);border-radius:12px;padding:11px 12px;color:var(--tx);font-family:var(--sans);cursor:pointer;min-height:56px}
+.sitchip b{font:600 14px/1.25 var(--sans);color:var(--head)}
+.sitchip span{font:400 12px/1.3 var(--sans);color:var(--tx2)}
+.sitchip:active{opacity:.6}
