@@ -6358,8 +6358,8 @@
    ]
   ],
   "olabel": "",
-  "dur": "V. vulnificus Wundinfektion: Doxycyclin-Kombination 7-14 Tage (CDC) - V. vulnificus Sepsis eher 14 Tage plus frühe chirurgische Sanierung (Debridement/Fasziotomie) - V. parahaemolyticus GI 3-5 Tage",
-  "note": "V. vulnificus: rapid fatal bei Lebererkrankung/Hämochromatose nach Meeresfrüchten/Meerwasser! Mortalität 25-50 %. Nekrotisierende Fasziitis möglich -> chirurgische Exploration sofort. V. parahaemolyticus: meist selbstlimitierende GI-Infektion. Therapie sofort beginnen, nicht auf Labor/Konsil warten (CDC); frühe chirurgische Intervention verbessert das Überleben. Quelle: CDC-Fachinformation Vibrio (Erwachsene, Wundinfektion); weitere Evidenz v. a. Kohorte (Kim 2019) und Tiermodell.",
+  "dur": "V. vulnificus Wundinfektion: Doxycyclin-Kombination 7-14 Tage (CDC) - V. vulnificus Sepsis eher 14 Tage plus frühe chirurgische Sanierung (Debridement/Fasziotomie, möglichst binnen 6-12 h) - V. parahaemolyticus GI 3-5 Tage",
+  "note": "V. vulnificus: rapid fatal bei Lebererkrankung/Hämochromatose nach Meeresfrüchten/Meerwasser! Mortalität 25-50 %. Nekrotisierende Fasziitis möglich -> chirurgische Exploration sofort. V. parahaemolyticus: meist selbstlimitierende GI-Infektion. Therapie sofort beginnen, nicht auf Labor/Konsil warten (CDC); frühe chirurgische Intervention verbessert das Überleben. Quelle: CDC-Fachinformation Vibrio (Erwachsene, Wundinfektion); weitere Evidenz v. a. Kohorte (Kim 2019) und Tiermodell. Gegenprüfung PubMed/Consensus: Kim 2019 (n=218 Septikämien): 3.-Gen.-Cephalosporin plus Ciprofloxacin vs. plus Doxycyclin ohne signifikanten Unterschied (30-Tage-Überleben im gematchten Vergleich 67 % vs. 50 %, je n=12); Thailand-Kohorte 2026 (n=49): hohe Empfindlichkeit gegen Fluorchinolone, Carbapeneme und Cephalosporine 3. Gen., 48-h-Letalität 43 %, fehlende Operation und hohes Laktat mit früher Letalität assoziiert; NSTI-Algorithmus 2026 (Napolitano): Vibrio/Aeromonas Cephalosporin 3. Gen. (dort Cefepim) plus Doxycyclin oder Fluorchinolon, Débridement möglichst binnen 6-12 h.",
   "pi": "Meeresfrüchte/Meerwasser-Wundinfektionen - Nekrotisierende Fasziitis: | CHIRURGISCHE EXPLORATION SOFORT - kein Implantat-Erhalt möglich | IV: Doxycyclin 100 mg alle 12 h + Ceftriaxon 2 g 1x/d | Keine orale Therapie bei nekrotisierender Fasziitis",
   "pig": {
    "head": "Meeresfrüchte/Meerwasser-Wundinfektionen - Nekrotisierende Fasziitis",
@@ -17271,6 +17271,10 @@
    [
     "TMP/SMX",
     "hochdosiert i.v. in 3-4 Dosen, nach Antibiogramm – Dosis mit Infektiologie/Mikrobiologie festlegen (15-20 mg/kg/d ist die PJP-Dosis, für B. gladioli nicht belegt)"
+   ],
+   [
+    "Piperacillin/Tazobactam oder Ciprofloxacin",
+    "nach Antibiogramm (in der Kinderserie bei B. gladioli häufig empfindlich; Dosen nicht belegt)"
    ]
   ],
   "o": [
@@ -17281,7 +17285,7 @@
   ],
   "olabel": "Resistenz häufig (Colistin intrinsisch resistent) – Antibiogramm obligat",
   "dur": "Individuell; Fremdmaterial 12 Wochen (Entwurf, Fallberichte)",
-  "note": "Selten, v. a. Mukoviszidose/Immunsuppression, kontaminierte Lösungen; Burkholderia gladioli: Carbapenem/Ceftazidim/TMP-SMX nach Testung (Colistin- und Aminoglykosid-Resistenz häufig). Evidenz: Fallberichte; Therapie in Analogie zu B.-cepacia-Komplex (bereits eigener Eintrag). IDSA 2024 deckt Burkholderia nicht ab (nur S. maltophilia, CRAB, DTR-P. aeruginosa, AmpC, ESBL, CRE); Dosen daher nicht leitlinienbasiert. Fallberichte (Keratitis, COVID-Pneumonie, Hautabszess/Bakteriämie): Isolate empfindlich gegen Meropenem, Levofloxacin, Ciprofloxacin, TMP/SMX, Pip/Tazo, Aminoglykoside, aber Ceftazidim intermediär und Cefotaxim resistent – daher Ceftazidim nicht Erstlinie. Bakteriämie-Fall: Meropenem + Etimicin + TMP/SMX 27 Tage.",
+  "note": "Selten, v. a. Mukoviszidose/Immunsuppression, kontaminierte Lösungen; Burkholderia gladioli: Carbapenem/Ceftazidim/TMP-SMX nach Testung (Colistin-Resistenz häufig; Aminoglykoside bei B. gladioli in einer Kinderserie häufiger empfindlich als beim B.-cepacia-Komplex). Evidenz: Fallberichte; Therapie in Analogie zu B.-cepacia-Komplex (bereits eigener Eintrag). IDSA 2024 deckt Burkholderia nicht ab (nur S. maltophilia, CRAB, DTR-P. aeruginosa, AmpC, ESBL, CRE); Dosen daher nicht leitlinienbasiert. Fallberichte (Keratitis, COVID-Pneumonie, Hautabszess/Bakteriämie): Isolate empfindlich gegen Meropenem, Levofloxacin, Ciprofloxacin, TMP/SMX, Pip/Tazo, Aminoglykoside, aber Ceftazidim intermediär und Cefotaxim resistent – daher Ceftazidim nicht Erstlinie. Bakteriämie-Fall: Meropenem + Etimicin + TMP/SMX 27 Tage. Kinderserie 2020 (n=15 B. gladioli): häufiger empfindlich gegen Aminoglykoside, Piperacillin/Tazobactam, Carbapeneme und Ciprofloxacin als B. cepacia, aber seltener gegen Ceftazidim; es gibt keine international einheitlichen Grenzwerte für Burkholderia – Antibiogramm kritisch lesen.",
   "pi": "",
   "pig": {
    "head": "Burkholderia gladioli/Pandoraea",
