@@ -15128,7 +15128,7 @@
    ]
   ],
   "olabel": "Antimykogramm vor Step-down obligat",
-  "dur": "Candidämie 14 Tage ab neg. Blutkultur - PJI: nach Prothesenwechsel mind. 3 Mo. Fluconazol, ohne Entfernung Suppression ≥12 Mo. (PIF v11; ECMM/ISHAM/ASM 2025: osteoartikulär 6-12 Mo.)",
+  "dur": "Candidämie 14 Tage ab neg. Blutkultur - PJI: nach Prothesenwechsel mind. 3 Mo. Fluconazol, ohne Entfernung Suppression ≥12 Mo. (PIF v11). Osteoartikulär allgemein 6-12 Mo. (IDSA 2016; ECMM/ISHAM/ASM 2025, individualisieren; Erstlinie L-AmB oder Echinocandin, dann Fluconazol)",
   "note": "Häufigster nicht-albicans-Erreger bei Gelenkprothesen (3/10 in einer Megaprothesen-Serie); starker Biofilmbildner auf Katheter und Fremdmaterial. Echinocandin-MHK bei C. parapsilosis physiologisch höher (Durchbruchinfektionen beschrieben) – bei Fluconazol-Sensibilität ist Fluconazol der bevorzugte Partner für Step-down und Suppression. Fluconazol-resistente Stämme (Ausbrüche, Katheter-assoziiert) nehmen zu → Antimykogramm. Candida ist Problemerreger (PIF v11): Wechsel/Entfernung bevorzugt.",
   "pi": "",
   "pig": {
@@ -15144,7 +15144,7 @@
     "Wechsel/Entfernung bevorzugt – Candida ist Problemerreger (PIF v11)"
    ],
    "dur": [
-    "Nach Prothesenwechsel mindestens 3 Monate Fluconazol; ohne Entfernung dauerhafte Suppression (ECMM/ISHAM/ASM 2025)"
+    "Nach Prothesenwechsel mindestens 3 Monate Fluconazol; ohne Entfernung dauerhafte Suppression (PIF v11). Osteoartikulär allgemein 6-12 Monate, individualisiert (ECMM/ISHAM/ASM 2025, IDSA 2016)"
    ],
    "cave": [
     "Echinocandin-MHK bei C. parapsilosis höher – Fluconazol-Sensibilität prüfen; Fluconazol-resistente Stämme zunehmend"
@@ -15153,7 +15153,7 @@
   },
   "syn": {
    "PJI": "PJI: Wechsel/Entfernung + Fluconazol mind. 3 Mo.; ohne Entfernung Suppression ≥12 Mo. (PIF v11)",
-   "SA": "Septische Arthritis 6 Wochen (PIF SA v2; ECMM/ISHAM/ASM 2025: 6-12 Monate)"
+   "SA": "Septische Arthritis ≥6 Wochen (PIF SA v2; IDSA 2016); ECMM/ISHAM/ASM 2025: osteoartikuläre Candida-Infektion generell 6-12 Monate, individualisieren"
   },
   "syns": [
    "c parapsilosis",
@@ -15169,7 +15169,7 @@
    "c. parapsilosis",
    "candida parapsilosis"
   ],
-  "ev": "Entwurf",
+  "ev": "Leitlinie",
   "lk": "fungi",
   "wu": "Bei Candidämie OBLIGAT: augenärztliche Funduskopie (Endophthalmitis/Chorioretinitis) in der 1. Woche, TEE, Blutkulturen bis Negativierung, ZVK entfernen, Infektiologie."
  },
