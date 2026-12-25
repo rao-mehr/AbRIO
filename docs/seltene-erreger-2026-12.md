@@ -56,3 +56,6 @@ Geprüft gegen: IDSA 2016 Candidiasis (Empf. 19, 74-81), IDSA 2016 Aspergillosis
 | Basidiobolus/Conidiobolus | KI, Cotrimoxazol, Terbinafin ergänzt; AmB-Resistenz; Dauer 5-18 Monate | Fallserien |
 
 Offen: ESCMID/ECMM 2014 (Acremonium/Sarocladium) und speziesspezifische Daten zu A. calidoustus und C. guilliermondii wurden nicht ausgewertet.
+
+## Nachtrag (v2026.12.25.16): Zitat „ECMM 2025“
+Die ECMM/ISHAM/ASM-Candidiasis-Leitlinie existiert (Cornely et al., Lancet Infect Dis 2025;25:e280), die osteoartikulären Empfehlungen stehen aber nur im Anhang (S. 126-136) und lagen nicht vor. Das Zitat „IDSA 2016/ECMM 2025“ bei C. glabrata, C. krusei und C. tropicalis war daher nicht belegt und wurde auf „IDSA 2016“ reduziert. Die Angaben selbst (6-12 Monate) stimmen mit IDSA 2016 überein.

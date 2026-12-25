@@ -21,7 +21,7 @@ Gelesen wurden die Primärquellen bzw. deren offizielle Tabellen; nicht gelesen 
 - Die Kernaussage ist aber über die Lancet-ID-Korrespondenz (Mai 2025, "Navigating treatment duration in osteoarticular Candida infections") belegt: Leitlinie empfiehlt osteoartikulär 6-12 Monate systemisch, Erstlinie liposomales Amphotericin B oder Echinocandin, danach Fluconazol; Individualisierung laut Anhang S. 129. Die Korrespondenz (PJI-Kohorte, n=269) kritisiert die lange Dauer.
 - IDSA 2016 bestätigt unabhängig: Osteomyelitis Fluconazol 400 mg 6-12 Mo.; septische Arthritis ≥6 Wochen; Prothese nicht entfernbar -> Dauersuppression mit Fluconazol.
 - Korrektur: "mind. 3 Mo. nach Prothesenwechsel" stammt aus PIF v11, nicht aus ECMM (war in pig.dur falsch zugeordnet). Dauer-Texte neu zugeordnet.
-- Label Entwurf -> Leitlinie (Medikamente/Dauer stimmen mit IDSA 2016 + ECMM 2025 überein). Die PIF-v11-Dosen selbst wurden am PIF-Original nicht geprüft.
+- Label Entwurf -> Leitlinie (Medikamente/Dauer stimmen mit IDSA 2016 überein (ECMM 2025 nicht geprüft, siehe Nachtrag v2026.12.25.16)). Die PIF-v11-Dosen selbst wurden am PIF-Original nicht geprüft.
 
 ## Nachtrag 2026-12-25 (2): Rotz und Diphtherie
 
