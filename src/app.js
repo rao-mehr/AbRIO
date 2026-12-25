@@ -389,10 +389,13 @@ function home(){LAST=home;setActiveTab('Suche');go('#/');var _q=document.getElem
   function sect(title,list){if(!list.length)return '';return '<div class="recent"><div class="recent-h">'+title+'</div><div class="recent-chips">'+list.map(function(e){return '<button class="rchip" data-i="'+e._i+'">'+esc(shortName(e.n))+'<span class="rg">'+esc(e.g)+'</span></button>';}).join('')+'</div></div>';}
   var favs=FAV.map(function(nm){return DB.filter(function(x){return x.n===nm;})[0];}).filter(Boolean);
   var top=DB.filter(function(x){return x.w===3&&x.impl&&x.impl.pji==='ja'&&!isFav(x.n);});
+  var SIT_L=[['empirik','Erreger unbekannt','Empirische Therapie'],['prophylaxe','OP-Prophylaxe','Substanz, Dosis, Dauer'],['allergie','Beta-Laktam-Allergie','Was darf ich geben?'],['dosierung','Niere / Dialyse / Adipositas','Dosis anpassen'],['switch','Oraler Switch','Checkliste'],['strategie','DAIR oder Wechsel?','PJI-Strategie']];
+  var SIT='<div class="recent sit"><div class="recent-h">Situation</div><div class="sit-grid">'+SIT_L.filter(function(s){return TOOLS.some(function(t){return t.id===s[0];});}).map(function(s){return '<button class="sitchip" data-tool="'+s[0]+'"><b>'+esc(s[1])+'</b><span>'+esc(s[2])+'</span></button>';}).join('')+'</div></div>';
   var fv=sect('Favoriten',favs);
   if(!favs.length)fv='<div class="recent"><div class="recent-h">Favoriten</div><div class="recent-chips"><div class="rchip rhint" style="white-space:normal;color:var(--tx2);font-size:15px;cursor:default">Mit dem Stern in einer Erregerkarte hier ablegen.</div></div></div>';
-  document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+fv+rc+sect('Häufige PJI-Erreger',top);
-  document.querySelectorAll('.rchip').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});}
+  document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+fv+rc+sect('Häufige PJI-Erreger',top);
+  document.querySelectorAll('.rchip').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
+  document.querySelectorAll('.sitchip').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);});});}
 var q=document.getElementById('q'),ac=document.getElementById('ac'),clr=document.getElementById('clr'),sel=-1,cur=[];
 function hl(name,term){var plain=esc(name);if(!term)return plain;try{return plain.replace(new RegExp('('+term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i'),'<mark>$1</mark>');}catch(e){return plain;}}
 function renderAC(){if(!cur.length){ac.innerHTML=q.value.trim()?'<div class="ac-empty">Kein Treffer. Anderer Name oder Kürzel?</div>':'';ac.className=q.value.trim()?'on':'';return;}
