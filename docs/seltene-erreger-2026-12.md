@@ -1,6 +1,6 @@
-# Seltene Erreger – Erweiterung 2026-12-25 (v2026.12.25.9)
+# Seltene Erreger – Erweiterung 2026-12-25 (v2026.12.25.10)
 
-191 -> 219 Einträge (28 neu, rund 45 Spezies, einzelne Einträge gruppieren Arten mit identischer Therapie). Alle neuen Einträge tragen das Label **Entwurf**, außer M. ulcerans (WHO-Empfehlung, Label Leitlinie). Keine erregerspezifische Evidenz aus dem PIF: Therapie nach Leitlinien, Fallberichten, Extrapolation aus verwandten Erregern – bei jedem Eintrag im Notiztext genannt.
+191 -> 237 Einträge (46 neu, rund 80 Spezies, einzelne Einträge gruppieren Arten mit identischer Therapie). Alle neuen Einträge tragen das Label **Entwurf**, außer M. ulcerans (WHO-Empfehlung, Label Leitlinie). Keine erregerspezifische Evidenz aus dem PIF: Therapie nach Leitlinien, Fallberichten, Extrapolation aus verwandten Erregern – bei jedem Eintrag im Notiztext genannt.
 
 ## Neue Einträge
 **Mykobakterien (4):** M. ulcerans (WHO: Rifampicin + Clarithromycin 8 Wo.); M. malmoense/szulgai/simiae (Konsens 2020, 12 Mo. nach Kulturkonversion, Extrapolation auf Skelett); M. scrofulaceum/genavense; M. mucogenicum/peregrinum.
@@ -9,8 +9,11 @@
 **Gram-positiv (5):** Lawsonella clevelandensis; Schaalia/Actinomyces non-israelii; Cutibacterium granulosum; Bacillus spp./Paenibacillus; Enterococcus faecium (Ampicillin-R, Vanco-S).
 **Atypisch (4):** Yaws (Azithromycin 30 mg/kg einmalig); Rückfallfieber (Doxycyclin); Actinomyzetom (Welsh-Schema); Orientia tsutsugamushi (Doxycyclin).
 
+**Zweite Runde (+18):** C. ulcerans/pseudotuberculosis; Arcanobacterium haemolyticum; seltene Aktinobakterien; Streptococcus iniae; Clostridium sordellii/bifermentans/histolyticum; NTM gordonae/flavescens/lentiflavum/celatum (meist Kontaminanten); M. immunogenum/senegalense/porcinum; seltene Candida (rugosa, inconspicua, pelliculosa, norvegensis); Aspergillus nidulans/calidoustus; weitere Mucorales; Exserohilum (Steroid-Injektionsausbruch 2012); Scopulariopsis/Acremonium; Basidiobolus/Conidiobolus; Vibrio alginolyticus/Photobacterium damselae; Brevundimonas/Roseomonas/Methylobacterium; Moraxella/apathogene Neisserien; Flavobakterien (Myroides, Bergeyella u. a., Carbapenem oft unwirksam); Spirillum minus (Sodoku).
+
 ## Meldepflicht (Österreich, RIS/BMASGPK-Liste 2026)
 - Rückfallfieber: **ja** (EpiG §1, Erkrankungs- und Todesfälle).
+- C. ulcerans: **bedingt** (Diphtherie gelistet, Zuordnung klären).
 - Legionella non-pneumophila: **bedingt** (Legionärskrankheit gelistet, Zuordnung der Arten klären).
 - Alle übrigen neuen Einträge: nicht gelistet bzw. nicht zugeordnet (Fleckfieber betrifft nur R. prowazekii, nicht Orientia).
 
