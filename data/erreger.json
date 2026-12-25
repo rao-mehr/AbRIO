@@ -15759,5 +15759,3426 @@
    "t": "Diphtherie · EpiG 1950 §1 Abs. 1 Z 2 (Erkrankungs- und Todesfälle) – Meldung binnen 24 h an die Bezirksverwaltungsbehörde"
   },
   "wu": "Toxinnachweis (PCR/Elek), Impfstatus, Kontaktpersonen; bei Endokarditisverdacht TEE."
+ },
+ {
+  "n": "Mycobacterium ulcerans (Buruli-Ulkus)",
+  "g": "Mykobakterien",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (oral, Kombination)",
+  "f": [
+   [
+    "Rifampicin + Clarithromycin",
+    "Rifampicin 10 mg/kg p.o. 1x/d + Clarithromycin 7,5 mg/kg p.o. alle 12 h (bzw. 15 mg/kg ER 1x/d), 8 Wochen (WHO)"
+   ]
+  ],
+  "a": [
+   [
+    "Rifampicin + Streptomycin",
+    "10 mg/kg p.o. 1x/d + Streptomycin 15 mg/kg i.m. 1x/d, 8 Wochen (Alternative; schmerzhaft, toxisch)"
+   ]
+  ],
+  "o": [
+   [
+    "Rifampicin + Clarithromycin",
+    "s. o. – gesamte Therapie oral möglich"
+   ]
+  ],
+  "olabel": "vollständig oral möglich",
+  "dur": "Standard 8 Wochen; bei Knochen-/Gelenkbeteiligung keine Standarddaten – Dauer und Chirurgie individuell (Infektiologie/Tropenmedizin)",
+  "note": "Tropen-Erreger (West-/Zentralafrika, Australien); Mykolakton-Toxin zerstört Haut/Subkutis, Knochen gelegentlich betroffen. Chirurgie nur noch zur Beschleunigung der Heilung bei großen Läsionen; Wundversorgung ist zentral. Diagnose per PCR (IS2404); in Europa nur Reise-/Import-Fälle.",
+  "pi": "",
+  "pig": {
+   "head": "Buruli-Ulkus mit Knochenbeteiligung – Tropen-Import",
+   "iv": [],
+   "bio": [],
+   "oral": [
+    "Rifampicin 10 mg/kg 1x/d + Clarithromycin 7,5 mg/kg alle 12 h, 8 Wochen (WHO)"
+   ],
+   "surg": [
+    "Chirurgie nur zur Beschleunigung der Heilung bei ausgedehnten Läsionen"
+   ],
+   "dur": [
+    "8 Wochen Standard; bei Knochenbefall individuell länger (keine Daten)"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "buruli",
+   "buruli ulcer",
+   "buruli-ulkus",
+   "m ulcerans",
+   "m. ulcerans",
+   "mycobacterium ulcerans",
+   "ulcerans"
+  ],
+  "w": 1,
+  "det": [
+   "buruli",
+   "m. ulcerans",
+   "mycobacterium ulcerans"
+  ],
+  "lk": "myko",
+  "ev": "Leitlinie",
+  "wu": "Reiseanamnese (Westafrika, Australien). Bei Knochenbeteiligung Infektiologie/Tropenmedizin."
+ },
+ {
+  "n": "Mycobacterium malmoense / szulgai / simiae (seltene langsam wachsende NTM)",
+  "g": "Mykobakterien",
+  "impl": {
+   "pji": "selten",
+   "dair": "erschwert (DTT)",
+   "rif": "bedingt"
+  },
+  "route": "ERSTLINIE (Mehrfachkombination)",
+  "f": [
+   [
+    "Makrolid + Rifampicin + Ethambutol",
+    "Azithromycin 250-500 mg bzw. Clarithromycin 500 mg alle 12 h + Rifampicin 600 mg 1x/d + Ethambutol 15 mg/kg 1x/d – M. malmoense; M. szulgai analog; Antibiogramm"
+   ]
+  ],
+  "a": [
+   [
+    "Moxifloxacin / Amikacin i.v. / Clofazimin",
+    "anstelle einzelner Komponenten nach Antibiogramm (ATS/ERS/ESCMID/IDSA 2020, pulmonal)"
+   ]
+  ],
+  "o": [
+   [
+    "Makrolid + Rifampicin + Ethambutol",
+    "oral wie oben"
+   ]
+  ],
+  "olabel": "Antibiogramm und Mehrfachkombination obligat; M. simiae oft multiresistent – Infektiologie",
+  "dur": "Pulmonal: 12 Monate nach Kulturkonversion (Konsens 2020); Knochen/Gelenk/Implantat: ≥12 Monate + chirurgisches Debridement, kaum Daten",
+  "note": "Seltene NTM-Arten (M. malmoense v. a. Nordeuropa, M. szulgai ähnlich M. tuberculosis, M. simiae oft multiresistent). Skelettbefall nur in Einzelfällen; die Leitlinien betreffen Lungenerkrankung, Übertragung auf Knochen/Gelenk ist Extrapolation.",
+  "pi": "",
+  "pig": {
+   "head": "Seltene langsam wachsende NTM – Implantat/Knochen",
+   "iv": [],
+   "bio": [],
+   "oral": [
+    "Makrolid + Rifampicin + Ethambutol nach Antibiogramm"
+   ],
+   "surg": [
+    "Chirurgisches Debridement/Implantatentfernung bevorzugt (Biofilm)"
+   ],
+   "dur": [
+    "≥12 Monate (Extrapolation aus Lungenleitlinie)"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "m malmoense",
+   "m simiae",
+   "m szulgai",
+   "m. malmoense",
+   "m. simiae",
+   "m. szulgai",
+   "malmoense",
+   "mycobacterium malmoense",
+   "mycobacterium simiae",
+   "mycobacterium szulgai",
+   "simiae",
+   "szulgai"
+  ],
+  "w": 1,
+  "det": [
+   "m. malmoense",
+   "m. simiae",
+   "m. szulgai",
+   "malmoense",
+   "simiae",
+   "szulgai"
+  ],
+  "lk": "myko",
+  "ev": "Entwurf",
+  "wu": "Antibiogramm + Spezies-Identifikation; Infektiologie/NTM-Zentrum."
+ },
+ {
+  "n": "Mycobacterium scrofulaceum / genavense (seltene NTM, Lymphadenitis/Immunsuppression)",
+  "g": "Mykobakterien",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (Kombination + Chirurgie)",
+  "f": [
+   [
+    "Clarithromycin + Ethambutol + Rifabutin",
+    "Clarithromycin 500 mg alle 12 h + Ethambutol 15 mg/kg 1x/d + Rifabutin 300 mg 1x/d (M. genavense, meist Immunsupprimierte; ggf. + Amikacin)"
+   ]
+  ],
+  "a": [
+   [
+    "Chirurgische Exzision",
+    "M. scrofulaceum (Lymphadenitis): komplette Exzision ist Therapie der Wahl, Makrolid-Kombination bei Residuen/Rezidiv"
+   ]
+  ],
+  "o": [
+   [
+    "Clarithromycin + Ethambutol + Rifabutin",
+    "oral wie oben"
+   ]
+  ],
+  "olabel": "Antibiogramm; M. genavense wächst nur auf speziellen Medien/PCR",
+  "dur": "M. genavense: mehrere Monate bis Jahre, solange Immunsuppression; M. scrofulaceum: Exzision, Antibiotika individuell",
+  "note": "Sehr seltene NTM; M. genavense v. a. bei AIDS/Transplantation, in-vitro-Empfindlichkeit schwer testbar (Wachstumsbedürfnisse). Knochen/Gelenk-Einzelfälle. Therapieangaben beruhen auf Fallberichten und Expertenempfehlungen (ATS/IDSA 2007).",
+  "pi": "",
+  "pig": {
+   "head": "Seltene NTM – Fallberichte",
+   "iv": [],
+   "bio": [],
+   "oral": [
+    "Clarithromycin + Ethambutol + Rifabutin"
+   ],
+   "surg": [
+    "M. scrofulaceum: komplette Exzision"
+   ],
+   "dur": [
+    "Individuell, M. genavense solange Immunsuppression"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "genavense",
+   "m genavense",
+   "m scrofulaceum",
+   "m. genavense",
+   "m. scrofulaceum",
+   "mycobacterium genavense",
+   "mycobacterium scrofulaceum",
+   "scrofulaceum"
+  ],
+  "w": 1,
+  "det": [
+   "genavense",
+   "m. genavense",
+   "m. scrofulaceum",
+   "scrofulaceum"
+  ],
+  "lk": "myko",
+  "ev": "Entwurf",
+  "wu": "Immunstatus (HIV, Transplantation) klären; Spezialmedien/PCR anfordern."
+ },
+ {
+  "n": "Mycobacterium mucogenicum / peregrinum (schnellwachsend, Katheter/Implantat)",
+  "g": "Mykobakterien",
+  "impl": {
+   "pji": "selten",
+   "dair": "erschwert (DTT)",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (Kombination)",
+  "f": [
+   [
+    "Amikacin + Clarithromycin",
+    "Amikacin 15 mg/kg i.v. 1x/d + Clarithromycin 500 mg alle 12 h – nach Antibiogramm"
+   ]
+  ],
+  "a": [
+   [
+    "Imipenem",
+    "1 g i.v. alle 6-8 h (M. peregrinum, nach Antibiogramm)"
+   ],
+   [
+    "Doxycyclin",
+    "100 mg alle 12 h"
+   ],
+   [
+    "Moxifloxacin",
+    "400 mg 1x/d"
+   ],
+   [
+    "TMP/SMX",
+    "160/800 mg alle 12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Clarithromycin + Doxycyclin / Moxifloxacin / TMP-SMX",
+    "nach Antibiogramm"
+   ]
+  ],
+  "olabel": "Antibiogramm obligat",
+  "dur": "Katheter-assoziiert 2-4 Wochen nach Entfernung; Haut/Weichteil 4-6 Monate; Knochen/Implantat ≥6 Monate",
+  "note": "Rapid-growing Mycobacteria, Wasser/Leitungswasser-Reservoir; meist leichter behandelbar als M. abscessus (M. mucogenicum meist sensibel auf Amikacin, Clarithromycin, Doxycyclin, Fluorchinolone, TMP/SMX). Fremdmaterial/Katheter entfernen.",
+  "pi": "",
+  "pig": {
+   "head": "RGM – Katheter/Implantat",
+   "iv": [
+    "Amikacin + Clarithromycin (nach Antibiogramm)"
+   ],
+   "bio": [],
+   "oral": [
+    "Clarithromycin + Doxycyclin/Moxifloxacin/TMP-SMX nach Antibiogramm"
+   ],
+   "surg": [
+    "Implantatentfernung bevorzugt"
+   ],
+   "dur": [
+    "Knochen/Implantat ≥6 Monate"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "m mucogenicum",
+   "m peregrinum",
+   "m. mucogenicum",
+   "m. peregrinum",
+   "mucogenicum",
+   "mycobacterium mucogenicum",
+   "mycobacterium peregrinum",
+   "peregrinum",
+   "rgm"
+  ],
+  "w": 1,
+  "det": [
+   "m. mucogenicum",
+   "m. peregrinum",
+   "mucogenicum",
+   "peregrinum"
+  ],
+  "lk": "myko",
+  "ev": "Entwurf",
+  "wu": "Katheter/Fremdmaterial entfernen; Antibiogramm."
+ },
+ {
+  "n": "Candida dubliniensis",
+  "g": "Pilze",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Caspofungin",
+    "70 mg Loading -> 50 mg 1x/d (≥80 kg: 70 mg 1x/d)"
+   ],
+   [
+    "Anidulafungin",
+    "200 mg Loading -> 100 mg 1x/d"
+   ],
+   [
+    "Micafungin",
+    "100 mg i.v. 1x/d"
+   ]
+  ],
+  "a": [
+   [
+    "Fluconazol",
+    "800 mg Loading, dann 400 mg i.v. 1x/d – bei nachgewiesener Sensibilität"
+   ],
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg/d i.v."
+   ]
+  ],
+  "o": [
+   [
+    "Fluconazol",
+    "400-800 mg p.o. 1x/d – nur bei Sensibilität (unter Dauer-Azol Resistenzentwicklung möglich)"
+   ]
+  ],
+  "olabel": "Antimykogramm vor Step-down",
+  "dur": "Candidämie ≥14 Tage ab neg. Blutkultur; osteoartikulär 6-12 Monate, individualisieren (IDSA 2016/ECMM 2025); Implantat: Wechsel/Entfernung bevorzugt",
+  "note": "Nah verwandt mit C. albicans (v. a. HIV/Mundsoor), meist fluconazolsensibel, unter Langzeit-Azol aber Resistenzentwicklung (CDR1/MDR1-Hochregulation). Verwechslung mit C. albicans in der Routine häufig (MALDI-TOF unterscheidet). Therapie wie C. albicans.",
+  "pi": "",
+  "pig": {
+   "head": "Candida dubliniensis auf Implantat",
+   "iv": [
+    "Echinocandin (Erstlinie)"
+   ],
+   "bio": [],
+   "oral": [
+    "Fluconazol bei Sensibilität"
+   ],
+   "surg": [
+    "Wechsel/Entfernung bevorzugt (Biofilm)"
+   ],
+   "dur": [
+    "Osteoartikulär 6-12 Monate (IDSA 2016/ECMM 2025)"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "c dubliniensis",
+   "c. dubliniensis",
+   "candida dubliniensis",
+   "dubliniensis"
+  ],
+  "w": 1,
+  "det": [
+   "c. dubliniensis",
+   "candida dubliniensis"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf",
+  "wu": "Bei Candidämie obligat: Funduskopie, Blutkulturen bis Negativierung, ZVK entfernen, Infektiologie."
+ },
+ {
+  "n": "Candida lusitaniae (Clavispora)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Caspofungin",
+    "70 mg Loading -> 50 mg 1x/d (≥80 kg: 70 mg 1x/d)"
+   ],
+   [
+    "Anidulafungin",
+    "200 mg Loading -> 100 mg 1x/d"
+   ],
+   [
+    "Micafungin",
+    "100 mg i.v. 1x/d"
+   ]
+  ],
+  "a": [
+   [
+    "Fluconazol",
+    "800 mg Loading, dann 400 mg i.v. 1x/d – bei Sensibilität"
+   ]
+  ],
+  "o": [
+   [
+    "Fluconazol",
+    "400-800 mg p.o. 1x/d – bei Sensibilität"
+   ]
+  ],
+  "olabel": "Antimykogramm vor Step-down; AMPHOTERICIN B MEIDEN (primäre/sekundäre Resistenz möglich)",
+  "dur": "Candidämie ≥14 Tage ab neg. Blutkultur; osteoartikulär 6-12 Monate, individualisieren (IDSA 2016/ECMM 2025); Implantat: Wechsel/Entfernung bevorzugt",
+  "note": "Entwickelt Amphotericin-B-Resistenz (primär oder unter Therapie) – Amphotericin B daher nicht als Alternative aufführen. Echinocandine und Fluconazol meist wirksam. Seltener Erreger bei Fremdmaterial.",
+  "pi": "",
+  "pig": {
+   "head": "Candida lusitaniae – Amphotericin-B-Resistenz beachten",
+   "iv": [
+    "Echinocandin"
+   ],
+   "bio": [],
+   "oral": [
+    "Fluconazol bei Sensibilität"
+   ],
+   "surg": [
+    "Wechsel/Entfernung bevorzugt"
+   ],
+   "dur": [
+    "Osteoartikulär 6-12 Monate"
+   ],
+   "cave": [
+    "Amphotericin B kann primär oder sekundär resistent sein"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "c lusitaniae",
+   "c. lusitaniae",
+   "candida lusitaniae",
+   "clavispora lusitaniae",
+   "lusitaniae"
+  ],
+  "w": 1,
+  "det": [
+   "c. lusitaniae",
+   "candida lusitaniae"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Candida guilliermondii (Meyerozyma) / kefyr (Kluyveromyces)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg/d i.v. (C. guilliermondii: Echinocandin-MHK erhöht)"
+   ],
+   [
+    "Fluconazol",
+    "800 mg Loading, dann 400 mg i.v. 1x/d – bei Sensibilität (C. guilliermondii, C. kefyr)"
+   ]
+  ],
+  "a": [
+   [
+    "Caspofungin / Micafungin / Anidulafungin",
+    "bei C. kefyr voll wirksam; bei C. guilliermondii höhere MHK – nur nach Antimykogramm"
+   ]
+  ],
+  "o": [
+   [
+    "Fluconazol",
+    "400-800 mg p.o. 1x/d – bei Sensibilität"
+   ]
+  ],
+  "olabel": "Antimykogramm; bei C. guilliermondii Echinocandin-MHK erhöht",
+  "dur": "Candidämie ≥14 Tage ab neg. Blutkultur; osteoartikulär 6-12 Monate, individualisieren (IDSA 2016/ECMM 2025); Implantat: Wechsel/Entfernung bevorzugt",
+  "note": "Seltene Candida-Spezies: C. guilliermondii (Meyerozyma guilliermondii) hat physiologisch höhere Echinocandin-MHK (ähnlich C. parapsilosis), C. kefyr (Kluyveromyces marxianus) ist gegen alle Klassen sensibel. Therapie nach Antimykogramm.",
+  "pi": "",
+  "pig": {
+   "head": "Seltene Candida-Arten auf Implantat",
+   "iv": [
+    "Nach Antimykogramm (Echinocandin oder L-AmB)"
+   ],
+   "bio": [],
+   "oral": [
+    "Fluconazol bei Sensibilität"
+   ],
+   "surg": [
+    "Wechsel/Entfernung bevorzugt"
+   ],
+   "dur": [
+    "Osteoartikulär 6-12 Monate"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "c guilliermondii",
+   "c kefyr",
+   "c. guilliermondii",
+   "c. kefyr",
+   "candida guilliermondii",
+   "candida kefyr",
+   "guilliermondii",
+   "kefyr",
+   "kluyveromyces marxianus",
+   "meyerozyma guilliermondii"
+  ],
+  "w": 1,
+  "det": [
+   "c. guilliermondii",
+   "c. kefyr",
+   "candida guilliermondii",
+   "candida kefyr"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Aspergillus flavus / niger / terreus (Nicht-fumigatus-Arten)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Voriconazol",
+    "6 mg/kg i.v. alle 12 h x 2, dann 4 mg/kg alle 12 h (Spiegel-Kontrolle); A. terreus: Amphotericin B intrinsisch resistent!"
+   ]
+  ],
+  "a": [
+   [
+    "Isavuconazol",
+    "200 mg alle 8 h x 6 Dosen, dann 200 mg 1x/d"
+   ],
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg/d – NICHT bei A. terreus"
+   ]
+  ],
+  "o": [
+   [
+    "Voriconazol",
+    "200-300 mg p.o. alle 12 h nach Spiegel (Step-down)"
+   ],
+   [
+    "Isavuconazol",
+    "200 mg p.o. 1x/d"
+   ],
+   [
+    "Posaconazol",
+    "300 mg p.o. 1x/d (Tablette)"
+   ]
+  ],
+  "olabel": "Voriconazol-Spiegel (Zielbereich ca. 1-5,5 mg/l)",
+  "dur": "Knochen/Gelenk: chirurgisches Debridement + Antimykotikum mindestens 6-8 Wochen, meist Monate (Entwurf; Infektiologie)",
+  "note": "Nicht-fumigatus-Arten: A. flavus (häufig, Wundinfektionen/Sinus), A. niger (Otomykose, Kolonisation häufig), A. terreus (INTRINSISCH Amphotericin-B-resistent). Voriconazol ist Erstlinie (IDSA 2016). Isolat aus nicht-sterilen Proben oft Kontamination – Wertung bei tiefen Proben/Histologie. Azol-Wechselwirkungen und Hepatotoxizität beachten.",
+  "pi": "",
+  "pig": {
+   "head": "Aspergillus (Nicht-fumigatus) – Knochen/Implantat",
+   "iv": [
+    "Voriconazol (A. terreus: nie Amphotericin B)"
+   ],
+   "bio": [],
+   "oral": [],
+   "surg": [
+    "Chirurgisches Debridement/Implantatentfernung"
+   ],
+   "dur": [
+    "Mindestens 6-8 Wochen, meist Monate"
+   ],
+   "cave": [
+    "A. terreus intrinsisch Amphotericin-B-resistent",
+    "Rifampicin senkt Voriconazol-Spiegel massiv"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "a flavus",
+   "a niger",
+   "a terreus",
+   "a. flavus",
+   "a. niger",
+   "a. terreus",
+   "aspergillus flavus",
+   "aspergillus niger",
+   "aspergillus terreus",
+   "flavus",
+   "niger",
+   "terreus"
+  ],
+  "w": 1,
+  "det": [
+   "a. flavus",
+   "a. niger",
+   "a. terreus",
+   "aspergillus flavus",
+   "aspergillus niger",
+   "aspergillus terreus"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf",
+  "wu": "Voriconazol-Spiegel, Leberwerte; Wechselwirkungen (v. a. Rifampicin kontraindiziert)."
+ },
+ {
+  "n": "Emergomyces spp. (Emergomykose, früher Emmonsia)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V. (Induktion) + oral",
+  "f": [
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg/d i.v., Induktion 2 Wochen (Entwurf – Extrapolation aus endemischen Mykosen)"
+   ]
+  ],
+  "a": [
+   [
+    "Amphotericin B Deoxycholat",
+    "0,7-1 mg/kg/d i.v."
+   ]
+  ],
+  "o": [
+   [
+    "Itraconazol",
+    "200 mg p.o. alle 12 h, nach Induktion; mind. 12 Monate (bei HIV bis Immunrekonstitution)"
+   ]
+  ],
+  "olabel": "Itraconazol-Spiegel kontrollieren",
+  "dur": "Induktion 2 Wochen L-AmB, dann Itraconazol mind. 12 Monate (Entwurf)",
+  "note": "Dimorpher Pilz, v. a. Südafrika (E. africanus) bei fortgeschrittener HIV-Infektion; Knochen/Haut disseminiert möglich. Evidenz: Fallserien, Therapie in Analogie zu Histoplasmose. In Europa Import-Fälle/Immunsupprimierte.",
+  "pi": "",
+  "pig": {
+   "head": "Emergomyces – disseminiert",
+   "iv": [
+    "L-AmB Induktion"
+   ],
+   "bio": [],
+   "oral": [
+    "Itraconazol ≥12 Monate"
+   ],
+   "surg": [],
+   "dur": [],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "e africanus",
+   "e. africanus",
+   "emergomyces",
+   "emergomycose",
+   "emergomykose",
+   "emmonsia"
+  ],
+  "w": 1,
+  "det": [
+   "emergomyces",
+   "emmonsia"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf",
+  "wu": "Reise-/Herkunftsanamnese (Südafrika), HIV-Test."
+ },
+ {
+  "n": "Prototheca spp. (Algen-Infektion, Olekranonbursitis)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (Chirurgie + Antimykotikum)",
+  "f": [
+   [
+    "Amphotericin B (liposomal oder Deoxycholat)",
+    "3-5 mg/kg/d L-AmB bzw. 0,7-1 mg/kg/d – Entwurf, oft in Kombination mit Chirurgie"
+   ]
+  ],
+  "a": [
+   [
+    "Voriconazol",
+    "200-300 mg p.o. alle 12 h – nur nach Testung, Ansprechen variabel"
+   ],
+   [
+    "Fluconazol / Itraconazol",
+    "Einzelfälle, Resistenz häufig"
+   ]
+  ],
+  "o": [
+   [
+    "Itraconazol / Voriconazol",
+    "nach Testung"
+   ]
+  ],
+  "olabel": "Antimykogramm unzuverlässig; Chirurgie primär",
+  "dur": "Bursektomie/Exzision primär; Antimykotikum Wochen bis Monate (individuell)",
+  "note": "Prototheca wickerhamii/zopfii sind achlorophylle Algen (keine Pilze, kein Ergosterol-Weg wie Candida): Echinocandine UNWIRKSAM, Azolwirkung inkonstant, Amphotericin B bestes Ansprechen. Typisch: Olekranonbursitis nach Trauma, Katheter-/Immunsuppression. Evidenz: Fallberichte.",
+  "pi": "",
+  "pig": {
+   "head": "Prototheca – Bursitis/Weichteil",
+   "iv": [],
+   "bio": [],
+   "oral": [],
+   "surg": [
+    "Bursektomie/Exzision primär"
+   ],
+   "dur": [],
+   "cave": [
+    "Echinocandine unwirksam"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "algen-infektion",
+   "olecranon bursitis alge",
+   "p wickerhamii",
+   "prototheca",
+   "prototheca wickerhamii",
+   "prototheca zopfii"
+  ],
+  "w": 1,
+  "det": [
+   "prototheca"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf",
+  "wu": "Echinocandin ist unwirksam; Chirurgie ist die Basis."
+ },
+ {
+  "n": "Hafnia alvei",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Cefepim",
+    "2 g i.v. alle 8 h (chromosomale AmpC: Ceftriaxon/Pip-Tazo bei schweren Infektionen meiden)"
+   ],
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h – bei ESBL/Resistenz"
+   ]
+  ],
+  "a": [
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ],
+   [
+    "TMP/SMX",
+    "160/800 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "PJI/Knochen 12 Wochen (analog PIF Enterobacterales, Entwurf); Gelenk 4 Wochen",
+  "note": "Enterobacterales mit chromosomaler AmpC (mäßiges Induktionsrisiko): Cefepim oder Carbapenem statt Ceftriaxon/Piperacillin-Tazobactam bei invasiven Infektionen. Selten bei Knochen/Gelenk, meist Mischinfektion/Immunsuppression.",
+  "pi": "",
+  "pig": {
+   "head": "Hafnia alvei – AmpC",
+   "iv": [
+    "Cefepim oder Carbapenem"
+   ],
+   "bio": [],
+   "oral": [
+    "Ciprofloxacin oder TMP/SMX nach Antibiogramm"
+   ],
+   "surg": [],
+   "dur": [
+    "12 Wochen Fremdmaterial (Extrapolation)"
+   ],
+   "cave": [
+    "Chromosomale AmpC – Ceftriaxon/Pip-Tazo meiden"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "h alvei",
+   "h. alvei",
+   "hafnia",
+   "hafnia alvei",
+   "obesumbacterium"
+  ],
+  "w": 1,
+  "det": [
+   "h. alvei",
+   "hafnia alvei"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Edwardsiella tarda / Plesiomonas shigelloides (Fisch-/Reptilien-/Wasser-Exposition)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d"
+   ],
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ]
+  ],
+  "a": [
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h – bei Resistenz"
+   ]
+  ],
+  "o": [
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ],
+   [
+    "TMP/SMX",
+    "160/800 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Weichteil/Gelenk 2-4 Wochen, Knochen 6 Wochen (Entwurf, Fallberichte)",
+  "note": "Wasser-/Tierassoziierte Enterobacterales/Vibrionaceae: Edwardsiella tarda (Reptilien, Fisch, Süßwasser; Weichteil/Gasbildung), Plesiomonas shigelloides (Süßwasser, Reiseanamnese; Ampicillin-resistent). Meist gut empfindlich für Ceftriaxon, Fluorchinolone, TMP/SMX. Osteoartikulär Einzelfälle.",
+  "pi": "",
+  "pig": {
+   "head": "Wasser-/Tier-Exposition",
+   "iv": [
+    "Ceftriaxon oder Ciprofloxacin"
+   ],
+   "bio": [],
+   "oral": [
+    "Ciprofloxacin oder TMP/SMX"
+   ],
+   "surg": [],
+   "dur": [],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "e tarda",
+   "edwardsiella",
+   "edwardsiella tarda",
+   "plesiomonas",
+   "plesiomonas shigelloides"
+  ],
+  "w": 1,
+  "det": [
+   "edwardsiella tarda",
+   "plesiomonas shigelloides"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf",
+  "wu": "Exposition erfragen (Fisch, Reptilien, Süßwasser, Reise)."
+ },
+ {
+  "n": "Seltene Enterobacterales (Cronobacter, Leclercia, Kluyvera, Rahnella, Ewingella)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Cefepim",
+    "2 g i.v. alle 8 h – nach Antibiogramm (teils AmpC/ESBL)"
+   ],
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d – nur bei Sensibilität"
+   ]
+  ],
+  "a": [
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h"
+   ],
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ],
+   [
+    "TMP/SMX",
+    "160/800 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Individuell; Fremdmaterial analog Enterobacterales 12 Wochen (Entwurf, Fallberichte)",
+  "note": "Sammeleintrag für kaum beschriebene Enterobacterales (Cronobacter sakazakii v. a. Neugeborene/Immunsupprimierte; Leclercia adecarboxylata, Kluyvera, Rahnella, Ewingella: Einzelfallberichte bei Immunsuppression/Fremdmaterial). Keine erregerspezifischen Leitlinien; Therapie streng nach Antibiogramm, Resistenzmechanismen (AmpC/ESBL) beachten.",
+  "pi": "",
+  "pig": {
+   "head": "Seltene Enterobacterales – nur Fallberichte",
+   "iv": [
+    "Nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [],
+   "surg": [],
+   "dur": [
+    "Fremdmaterial 12 Wochen (Extrapolation)"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "cronobacter",
+   "cronobacter sakazakii",
+   "enterobacter sakazakii",
+   "ewingella",
+   "kluyvera",
+   "leclercia",
+   "leclercia adecarboxylata",
+   "rahnella",
+   "seltene enterobacterales"
+  ],
+  "w": 1,
+  "det": [
+   "cronobacter",
+   "ewingella",
+   "kluyvera",
+   "leclercia",
+   "rahnella"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Acinetobacter non-baumannii (lwoffii, pittii, nosocomialis, ursingii)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ampicillin/Sulbactam",
+    "9 g i.v. alle 8 h (hochdosiert, bei Sensibilität)"
+   ],
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d – nur bei Sensibilität"
+   ]
+  ],
+  "a": [
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h"
+   ],
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ],
+   [
+    "TMP/SMX",
+    "160/800 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Knochen/Gelenk 6 Wochen, Fremdmaterial 12 Wochen (Entwurf)",
+  "note": "Im Gegensatz zu A. baumannii (CRAB) meist gut empfindlich und seltener multiresistent (A. lwoffii, A. pittii, A. nosocomialis, A. ursingii). Häufig Kontaminante bei Einzelnachweis aus Haut/Wunde; bei tiefen Proben mit Fremdmaterial als Erreger werten. Katheter-/Fremdmaterial entfernen.",
+  "pi": "",
+  "pig": {
+   "head": "Acinetobacter non-baumannii",
+   "iv": [
+    "Ampicillin/Sulbactam oder Carbapenem nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [],
+   "surg": [],
+   "dur": [
+    "12 Wochen bei Fremdmaterial"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "a lwoffii",
+   "a pittii",
+   "a. lwoffii",
+   "acinetobacter lwoffii",
+   "acinetobacter non-baumannii",
+   "acinetobacter nosocomialis",
+   "acinetobacter pittii",
+   "acinetobacter ursingii",
+   "lwoffii",
+   "nosocomialis",
+   "pittii"
+  ],
+  "w": 1,
+  "det": [
+   "a. lwoffii",
+   "a. nosocomialis",
+   "a. pittii",
+   "acinetobacter lwoffii",
+   "acinetobacter pittii"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf",
+  "wu": "Mehrfachnachweis aus tiefen Proben werten, sonst Kontamination."
+ },
+ {
+  "n": "Pseudomonas stutzeri / mendocina / oryzihabitans (Non-aeruginosa-Pseudomonaden)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ceftazidim",
+    "2 g i.v. alle 8 h"
+   ],
+   [
+    "Piperacillin/Tazobactam",
+    "4,5 g i.v. alle 6-8 h"
+   ]
+  ],
+  "a": [
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h"
+   ],
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Knochen 6 Wochen, PJI 12 Wochen (Entwurf, analog Pseudomonaden)",
+  "note": "Meist deutlich besser empfindlich als P. aeruginosa. P. stutzeri: Wunden/Osteomyelitis (Fußinfektion), P. oryzihabitans (früher Flavimonas): Katheter/Peritonealdialyse, P. mendocina: Endokarditis/Osteomyelitis (Einzelfälle). Therapie wie P. aeruginosa nach Antibiogramm.",
+  "pi": "",
+  "pig": {
+   "head": "Non-aeruginosa-Pseudomonaden",
+   "iv": [
+    "Ceftazidim oder Pip-Tazo nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [
+    "Ciprofloxacin nach Antibiogramm"
+   ],
+   "surg": [],
+   "dur": [
+    "Knochen 6 Wo., Fremdmaterial 12 Wo."
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "flavimonas",
+   "mendocina",
+   "oryzihabitans",
+   "p stutzeri",
+   "p. stutzeri",
+   "pseudomonas mendocina",
+   "pseudomonas oryzihabitans",
+   "pseudomonas stutzeri",
+   "stutzeri"
+  ],
+  "w": 1,
+  "det": [
+   "p. mendocina",
+   "p. stutzeri",
+   "pseudomonas mendocina",
+   "pseudomonas stutzeri"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Alcaligenes faecalis / Delftia acidovorans / Cupriavidus (Wasser-Nonfermenter)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ceftazidim",
+    "2 g i.v. alle 8 h"
+   ],
+   [
+    "Piperacillin/Tazobactam",
+    "4,5 g i.v. alle 6-8 h"
+   ]
+  ],
+  "a": [
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h – Delftia/Cupriavidus oft Carbapenem-sensibel"
+   ],
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ]
+  ],
+  "o": [
+   [
+    "TMP/SMX",
+    "160/800 mg p.o. alle 12 h"
+   ],
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm (Delftia: Aminoglykosid-resistent, Carbapenem-variabel)",
+  "dur": "Individuell, Fremdmaterial 12 Wochen (Entwurf, Fallberichte)",
+  "note": "Selten bei Katheter/Dialyse/Immunsuppression; Delftia acidovorans mit intrinsischer Aminoglykosid-Resistenz, Resistenzbild variabel. Evidenz: Einzelfälle, Therapie nach Antibiogramm.",
+  "pi": "",
+  "pig": {
+   "head": "Wasser-Nonfermenter – Katheter",
+   "iv": [
+    "Ceftazidim/Pip-Tazo/Meropenem nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [
+    "TMP/SMX oder Ciprofloxacin nach Antibiogramm"
+   ],
+   "surg": [],
+   "dur": [],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "alcaligenes",
+   "alcaligenes faecalis",
+   "cupriavidus",
+   "cupriavidus pauculus",
+   "delftia",
+   "delftia acidovorans",
+   "wasser-nonfermenter"
+  ],
+  "w": 1,
+  "det": [
+   "alcaligenes faecalis",
+   "cupriavidus",
+   "delftia acidovorans"
+  ],
+  "lk": "nf",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Shewanella algae / putrefaciens (marin)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ceftazidim",
+    "2 g i.v. alle 8 h"
+   ],
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ]
+  ],
+  "a": [
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h"
+   ],
+   [
+    "Piperacillin/Tazobactam",
+    "4,5 g i.v. alle 6-8 h"
+   ]
+  ],
+  "o": [
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm (Ampicillin/Aminopenicillin-resistent)",
+  "dur": "Weichteil/Gelenk 2-4 Wochen, Osteomyelitis 6 Wochen (Entwurf, Fallberichte)",
+  "note": "Marines Bakterium (Salzwasserkontakt, Meeresfrüchte), Weichteil/Osteomyelitis nach Wasserkontakt, Fußulkus/Immunsuppression; Fluorchinolone und Ceftazidim wirksam, Aminopenicillin-Resistenz typisch.",
+  "pi": "",
+  "pig": {
+   "head": "Shewanella – marin",
+   "iv": [
+    "Ceftazidim oder Ciprofloxacin"
+   ],
+   "bio": [],
+   "oral": [
+    "Ciprofloxacin"
+   ],
+   "surg": [],
+   "dur": [],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "s algae",
+   "s. algae",
+   "shewanella",
+   "shewanella algae",
+   "shewanella putrefaciens"
+  ],
+  "w": 1,
+  "det": [
+   "shewanella algae",
+   "shewanella putrefaciens"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf",
+  "wu": "Salzwasser-/Meeresfrüchte-Exposition erfragen."
+ },
+ {
+  "n": "Legionella non-pneumophila (L. micdadei, L. longbeachae u. a.)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (oral/i.v. nach Schwere)",
+  "f": [
+   [
+    "Levofloxacin",
+    "750 mg i.v. 1x/d (Immunsuppression/Fremdmaterial: 14-21 Tage)"
+   ],
+   [
+    "Azithromycin",
+    "500 mg i.v. 1x/d"
+   ]
+  ],
+  "a": [
+   [
+    "Moxifloxacin",
+    "400 mg 1x/d"
+   ]
+  ],
+  "o": [
+   [
+    "Levofloxacin",
+    "750 mg p.o. 1x/d"
+   ],
+   [
+    "Azithromycin",
+    "500 mg p.o. 1x/d"
+   ]
+  ],
+  "olabel": "intrazelluläre Wirkung entscheidend – kein Beta-Laktam",
+  "dur": "Pneumonie 7-14 Tage; extrapulmonal/Gelenk/Prothese mind. 3-6 Wochen (Entwurf, Fallberichte)",
+  "note": "Extrapulmonale Legionellose (septische Arthritis, Prothese, Wunden) nach Wasser-/Erdkontakt, v. a. unter Immunsuppression; L. micdadei, L. longbeachae (Blumenerde/Kompost). Kultur nur auf BCYE-Agar – bei Verdacht Labor informieren. Kein Beta-Laktam, intrazellulär wirksame Substanzen (Fluorchinolone, Azithromycin).",
+  "pi": "",
+  "pig": {
+   "head": "Extrapulmonale Legionellose",
+   "iv": [
+    "Levofloxacin oder Azithromycin"
+   ],
+   "bio": [],
+   "oral": [
+    "Levofloxacin oder Azithromycin"
+   ],
+   "surg": [],
+   "dur": [
+    "Mind. 3-6 Wochen bei Gelenk/Prothese (Entwurf)"
+   ],
+   "cave": [
+    "Beta-Laktame unwirksam (intrazellulär)"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "l longbeachae",
+   "l micdadei",
+   "l. longbeachae",
+   "l. micdadei",
+   "legionella longbeachae",
+   "legionella micdadei",
+   "legionella non-pneumophila",
+   "longbeachae",
+   "micdadei"
+  ],
+  "w": 1,
+  "det": [
+   "l. longbeachae",
+   "l. micdadei",
+   "legionella longbeachae",
+   "legionella micdadei"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf",
+  "wu": "Labor informieren (BCYE-Agar/PCR); Wasser-/Erd-Exposition erfragen.",
+  "mp": {
+   "s": "bedingt",
+   "t": "Legionärskrankheit ist gelistet (EpiG 1950 §1 Abs. 1 Z 2, Erkrankungs- und Todesfälle); ob Infektionen durch non-pneumophila-Arten darunter fallen, mit der Behörde klären"
+  }
+ },
+ {
+  "n": "Burkholderia gladioli / Pandoraea / Ralstonia (Mukoviszidose-assoziierte Nonfermenter)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V. (Kombination bei schwer)",
+  "f": [
+   [
+    "Meropenem",
+    "1-2 g i.v. alle 8 h (B. gladioli)"
+   ],
+   [
+    "Ceftazidim",
+    "2 g i.v. alle 8 h"
+   ]
+  ],
+  "a": [
+   [
+    "TMP/SMX",
+    "15-20 mg/kg/d (TMP-Anteil) i.v. in 3-4 Dosen – nach Antibiogramm"
+   ]
+  ],
+  "o": [
+   [
+    "TMP/SMX",
+    "160/800 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "Resistenz häufig (Colistin intrinsisch resistent) – Antibiogramm obligat",
+  "dur": "Individuell; Fremdmaterial 12 Wochen (Entwurf, Fallberichte)",
+  "note": "Selten, v. a. Mukoviszidose/Immunsuppression, kontaminierte Lösungen; Burkholderia gladioli: Carbapenem/Ceftazidim/TMP-SMX nach Testung (Colistin- und Aminoglykosid-Resistenz häufig). Evidenz: Fallberichte; Therapie in Analogie zu B.-cepacia-Komplex (bereits eigener Eintrag).",
+  "pi": "",
+  "pig": {
+   "head": "Burkholderia gladioli/Pandoraea",
+   "iv": [
+    "Meropenem oder Ceftazidim nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [
+    "TMP/SMX nach Antibiogramm"
+   ],
+   "surg": [],
+   "dur": [],
+   "cave": [
+    "Colistin intrinsisch resistent"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "b gladioli",
+   "b. gladioli",
+   "burkholderia gladioli",
+   "gladioli",
+   "pandoraea"
+  ],
+  "w": 1,
+  "det": [
+   "b. gladioli",
+   "burkholderia gladioli",
+   "pandoraea"
+  ],
+  "lk": "nf",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Lawsonella clevelandensis (Abszesse/Implantate)",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d (Entwurf, nach Antibiogramm)"
+   ],
+   [
+    "Amoxicillin/Clavulansäure",
+    "2,2 g i.v. alle 8 h"
+   ]
+  ],
+  "a": [
+   [
+    "Vancomycin",
+    "15-20 mg/kg i.v. alle 8-12 h"
+   ],
+   [
+    "Clindamycin",
+    "600 mg i.v. alle 8 h"
+   ]
+  ],
+  "o": [
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h"
+   ],
+   [
+    "Amoxicillin/Clavulansäure",
+    "875/125 mg p.o. alle 8-12 h"
+   ],
+   [
+    "TMP/SMX",
+    "160/800 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "Antibiogramm (langsames Wachstum, bis 14 Tage bebrüten)",
+  "dur": "Abszess/Fremdmaterial: Drainage/Entfernung + 6-12 Wochen, Implantat ggf. länger (Entwurf, Fallberichte)",
+  "note": "Langsam wachsender, teilweise säurefester grampositiver Stäbchenerreger; Abszesse (Wirbelsäule, Brust, Implantate), oft Monate nach OP. Kultur bis 14 Tage, 16S-PCR/MALDI-TOF. Nach Fallberichten meist empfindlich für Beta-Laktame, Doxycyclin, Clindamycin, TMP/SMX.",
+  "pi": "",
+  "pig": {
+   "head": "Lawsonella – Implantat/Abszess",
+   "iv": [
+    "Beta-Laktam nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [
+    "Doxycyclin oder Amoxicillin/Clavulansäure"
+   ],
+   "surg": [
+    "Drainage/Implantatentfernung"
+   ],
+   "dur": [
+    "6-12 Wochen, Implantat ggf. länger"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "clevelandensis",
+   "l clevelandensis",
+   "lawsonella",
+   "lawsonella clevelandensis"
+  ],
+  "w": 1,
+  "det": [
+   "lawsonella",
+   "lawsonella clevelandensis"
+  ],
+  "lk": "gpos",
+  "ev": "Entwurf",
+  "wu": "Bebrütung verlängern (14 Tage), 16S-PCR bei Kulturnegativität."
+ },
+ {
+  "n": "Schaalia (Actinomyces) meyeri / odontolyticus / turicensis / radingae",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Penicillin G",
+    "18-24 Mio. IE/d i.v. (3-4 Mio. IE alle 4 h) – 2-6 Wochen"
+   ],
+   [
+    "Ampicillin",
+    "2 g i.v. alle 4-6 h"
+   ]
+  ],
+  "a": [
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d"
+   ],
+   [
+    "Clindamycin",
+    "600 mg i.v. alle 8 h"
+   ],
+   [
+    "Doxycyclin",
+    "100 mg alle 12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Amoxicillin",
+    "1 g p.o. alle 8 h – Konsolidierung 6-12 Monate"
+   ]
+  ],
+  "olabel": "Konsolidierung oral über Monate",
+  "dur": "Aktinomykose: 2-6 Wochen i.v., dann oral bis 6-12 Monate (Entwurf; Dauer nach Fokus/Chirurgie)",
+  "note": "Weitere Actinomyces/Schaalia-Arten (neben A. israelii, eigener Eintrag): S. meyeri (hämatogene Streuung, Hirnabszess), S. odontolyticus (Mundflora), S. turicensis/radingae (Haut/Genital). Alle penicillinempfindlich; chirurgische Sanierung wichtig; anaerobe Kultur, Bebrütung bis 14 Tage.",
+  "pi": "",
+  "pig": {
+   "head": "Schaalia/Actinomyces non-israelii",
+   "iv": [
+    "Penicillin G 18-24 Mio. IE/d"
+   ],
+   "bio": [],
+   "oral": [
+    "Amoxicillin 1 g alle 8 h, 6-12 Monate"
+   ],
+   "surg": [
+    "Chirurgische Sanierung"
+   ],
+   "dur": [
+    "i.v. 2-6 Wochen, gesamt 6-12 Monate"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "a meyeri",
+   "a. meyeri",
+   "actinomyces meyeri",
+   "actinomyces odontolyticus",
+   "actinomyces radingae",
+   "actinomyces turicensis",
+   "meyeri",
+   "odontolyticus",
+   "schaalia",
+   "schaalia meyeri",
+   "schaalia odontolytica"
+  ],
+  "w": 1,
+  "det": [
+   "a. meyeri",
+   "actinomyces meyeri",
+   "actinomyces odontolyticus",
+   "schaalia"
+  ],
+  "lk": "apos",
+  "ev": "Entwurf",
+  "wu": "Anaerobe Kultur, lange Bebrütung; Fokus Mund/Zahn/Abdomen suchen."
+ },
+ {
+  "n": "Cutibacterium granulosum",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "ja",
+   "dair": "erschwert (DTT)",
+   "rif": "bedingt"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Penicillin G",
+    "4x5 Mio. IE i.v. (analog C. acnes, PIF v11)"
+   ],
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d"
+   ]
+  ],
+  "a": [
+   [
+    "Clindamycin",
+    "600 mg i.v. alle 8 h – nach Antibiogramm"
+   ],
+   [
+    "Vancomycin",
+    "15-20 mg/kg i.v. alle 8-12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Amoxicillin",
+    "1 g p.o. alle 8 h"
+   ],
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "Antibiogramm (Rifampicin-Kombination wie C. acnes)",
+  "dur": "Analog C. acnes: Fremdmaterial 12 Wochen (PIF v11); Bebrütung 14 Tage",
+  "note": "Seltener als C. acnes/avidum bei Schulter-/Wirbelsäulen-PJI und Neurochirurgie-Implantaten; Therapie und Biofilm-Verhalten analog C. acnes (Extrapolation, kein eigenes PIF-Protokoll). Bebrütung 14 Tage, Mehrfachproben.",
+  "pi": "",
+  "pig": {
+   "head": "C. granulosum – analog C. acnes",
+   "iv": [
+    "Penicillin G oder Ceftriaxon"
+   ],
+   "bio": [],
+   "oral": [
+    "Amoxicillin oder Doxycyclin"
+   ],
+   "surg": [],
+   "dur": [
+    "12 Wochen Fremdmaterial (Extrapolation C. acnes)"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "c granulosum",
+   "c. granulosum",
+   "cutibacterium granulosum",
+   "granulosum",
+   "propionibacterium granulosum"
+  ],
+  "w": 1,
+  "det": [
+   "c. granulosum",
+   "cutibacterium granulosum",
+   "propionibacterium granulosum"
+  ],
+  "lk": "apos",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Bacillus spp. (außer B. anthracis / B. cereus) und Paenibacillus",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Vancomycin",
+    "15-20 mg/kg i.v. alle 8-12 h (Mittel der Wahl; Beta-Laktam-Resistenz häufig)"
+   ],
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h"
+   ]
+  ],
+  "a": [
+   [
+    "Clindamycin",
+    "600 mg i.v. alle 8 h – nach Antibiogramm"
+   ],
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ],
+   [
+    "Linezolid",
+    "600 mg i.v./p.o. alle 12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ],
+   [
+    "Linezolid",
+    "600 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm; Einzelnachweis oft Kontamination",
+  "dur": "Tiefer Nachweis mit Fremdmaterial 12 Wochen, Knochen 6 Wochen (Entwurf, Fallberichte)",
+  "note": "B. subtilis, B. licheniformis, B. pumilus, Paenibacillus u. a. sind häufige Umwelt-Kontaminanten; echte Infektionen bei Fremdmaterial, i.v.-Drogengebrauch, Immunsuppression. Beta-Laktamase-Bildner (Penicillin/Cephalosporin oft resistent), Vancomycin, Carbapenem, Fluorchinolone, Clindamycin meist wirksam. B. cereus/B. anthracis eigene Einträge.",
+  "pi": "",
+  "pig": {
+   "head": "Bacillus spp./Paenibacillus",
+   "iv": [
+    "Vancomycin oder Carbapenem nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [
+    "Ciprofloxacin oder Linezolid nach Antibiogramm"
+   ],
+   "surg": [],
+   "dur": [
+    "12 Wochen Fremdmaterial, Knochen 6 Wochen"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "b subtilis",
+   "b. subtilis",
+   "bacillus licheniformis",
+   "bacillus pumilus",
+   "bacillus spp",
+   "bacillus subtilis",
+   "paenibacillus",
+   "paenibacillus macerans",
+   "sporenbildner"
+  ],
+  "w": 1,
+  "det": [
+   "bacillus licheniformis",
+   "bacillus pumilus",
+   "bacillus subtilis",
+   "paenibacillus"
+  ],
+  "lk": "gpos",
+  "ev": "Entwurf",
+  "wu": "Mehrfachnachweis aus tiefen Proben werten (Kontamination häufig)."
+ },
+ {
+  "n": "Enterococcus faecium (Ampicillin-resistent, Vancomycin-sensibel)",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "ja",
+   "dair": "erschwert (DTT)",
+   "rif": "bedingt"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Vancomycin",
+    "15-20 mg/kg i.v. alle 8-12 h (Talspiegel nach Protokoll)"
+   ]
+  ],
+  "a": [
+   [
+    "Linezolid",
+    "600 mg i.v./p.o. alle 12 h (max. ~4 Wochen, Myelotoxizität)"
+   ],
+   [
+    "Daptomycin",
+    "8-12 mg/kg i.v. 1x/d (hohe Dosis, CK-Kontrolle)"
+   ]
+  ],
+  "o": [
+   [
+    "Linezolid",
+    "600 mg p.o. alle 12 h – begrenzter oraler Switch"
+   ]
+  ],
+  "olabel": "oraler Switch praktisch nur Linezolid",
+  "dur": "PJI 12 Wochen, Gelenk 4 Wochen (Entwurf, analog PIF Enterokokken)",
+  "note": "Typischer Krankenhaus-Enterokokkus: ampicillin-resistent, Vancomycin noch wirksam. Eigener Eintrag E. faecium (VRE) beschreibt die Vancomycin-resistente Variante. Aminoglykosid-Synergismus nur bei Endokarditis. Rifampicin nur selektiv.",
+  "pi": "",
+  "pig": {
+   "head": "E. faecium Ampicillin-R / Vanco-S",
+   "iv": [
+    "Vancomycin"
+   ],
+   "bio": [],
+   "oral": [
+    "Linezolid begrenzt"
+   ],
+   "surg": [],
+   "dur": [
+    "12 Wochen (PIF)"
+   ],
+   "cave": [
+    "Ampicillin unzuverlässig (E. faecium)"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "ampicillin-resistente enterokokken",
+   "e faecium",
+   "e. faecium",
+   "enterococcus faecium"
+  ],
+  "w": 1,
+  "det": [
+   "e. faecium",
+   "enterococcus faecium"
+  ],
+  "lk": "ente",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Treponema pallidum subsp. pertenue (Frambösie / Yaws)",
+  "g": "Atypisch",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (Einmaldosis)",
+  "f": [
+   [
+    "Azithromycin",
+    "30 mg/kg p.o. einmalig (max. 2 g) – WHO-Strategie"
+   ]
+  ],
+  "a": [
+   [
+    "Benzathin-Penicillin G",
+    "1,2 Mio. IE i.m. einmalig (Erwachsene)"
+   ],
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h, 14 Tage"
+   ]
+  ],
+  "o": [
+   [
+    "Azithromycin",
+    "30 mg/kg p.o. einmalig (max. 2 g)"
+   ]
+  ],
+  "olabel": "Einmaldosis",
+  "dur": "Einmaldosis; Wiederholung nach 4 Wochen bei persistierenden Läsionen (Entwurf)",
+  "note": "Tropenkrankheit (Westafrika, Südostasien, Pazifik), Knochen-/Gelenkbeteiligung (Periostitis, Gangosa) im Spätstadium; serologisch von Syphilis nicht unterscheidbar. In Europa nur Import-Fälle.",
+  "pi": "",
+  "pig": {
+   "head": "Yaws – Import",
+   "iv": [],
+   "bio": [],
+   "oral": [
+    "Azithromycin 30 mg/kg einmalig"
+   ],
+   "surg": [],
+   "dur": [],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "framboesie",
+   "frambösie",
+   "pertenue",
+   "t pertenue",
+   "treponema pertenue",
+   "yaws"
+  ],
+  "w": 1,
+  "det": [
+   "frambösie",
+   "treponema pertenue",
+   "yaws"
+  ],
+  "lk": "atyp",
+  "ev": "Entwurf",
+  "wu": "Reiseanamnese Tropen; Syphilis-Serologie positiv."
+ },
+ {
+  "n": "Borrelia recurrentis / miyamotoi (Rückfallfieber)",
+  "g": "Atypisch",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (oral)",
+  "f": [
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h, 7-10 Tage (Entwurf; B. recurrentis läusebürtig: auch Einmaldosis wirksam)"
+   ]
+  ],
+  "a": [
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d, 10-14 Tage – bei ZNS-Beteiligung"
+   ],
+   [
+    "Erythromycin",
+    "500 mg alle 6 h, 7 Tage – Schwangerschaft"
+   ]
+  ],
+  "o": [
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "Jarisch-Herxheimer-Reaktion beachten",
+  "dur": "7-10 Tage, ZNS 10-14 Tage (Entwurf)",
+  "note": "Läusebürtiges (B. recurrentis, Flüchtlings-/Obdachlosen-Settings, Ostafrika) oder zeckenübertragenes (B. miyamotoi) Rückfallfieber; Spirochäten im Blutausstrich. Knochen-/Gelenkmanifestationen eher Arthralgie. Jarisch-Herxheimer-Reaktion bei Therapiebeginn häufig.",
+  "pi": "",
+  "pig": {
+   "head": "Rückfallfieber",
+   "iv": [],
+   "bio": [],
+   "oral": [
+    "Doxycyclin 100 mg alle 12 h, 7-10 Tage"
+   ],
+   "surg": [],
+   "dur": [],
+   "cave": [
+    "Jarisch-Herxheimer-Reaktion"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "b miyamotoi",
+   "b recurrentis",
+   "borrelia miyamotoi",
+   "borrelia recurrentis",
+   "miyamotoi",
+   "recurrentis",
+   "relapsing fever",
+   "rueckfallfieber",
+   "rückfallfieber"
+  ],
+  "w": 1,
+  "det": [
+   "borrelia miyamotoi",
+   "borrelia recurrentis",
+   "rückfallfieber"
+  ],
+  "lk": "atyp",
+  "ev": "Entwurf",
+  "wu": "Blutausstrich (Dicker Tropfen/Giemsa) während Fieberschub.",
+  "mp": {
+   "s": "ja",
+   "t": "Rückfallfieber · EpiG 1950 §1 Abs. 1 Z 2 (Erkrankungs- und Todesfälle) – Meldung binnen 24 h an die Bezirksverwaltungsbehörde (BMASGPK-Liste 2026)"
+  }
+ },
+ {
+  "n": "Actinomyzetom (Actinomadura madurae, Streptomyces somaliensis u. a.)",
+  "g": "Atypisch",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (Kombination + Chirurgie)",
+  "f": [
+   [
+    "TMP/SMX + Amikacin",
+    "TMP/SMX 160/800 mg p.o. alle 12 h + Amikacin 15 mg/kg/d i.v. in 2 Dosen, 3-Wochen-Zyklen (Welsh-Schema, Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Amoxicillin/Clavulansäure",
+    "500/125 mg p.o. alle 8 h"
+   ],
+   [
+    "Imipenem",
+    "500 mg i.v. alle 6 h – refraktär"
+   ]
+  ],
+  "o": [
+   [
+    "TMP/SMX + Doxycyclin",
+    "oral, Monate"
+   ]
+  ],
+  "olabel": "Therapie über Monate bis Jahre",
+  "dur": "Mindestens 6-12 Monate, bis zu 2 Jahren; bei Knochenbefall Chirurgie (Entwurf)",
+  "note": "Madurafuß (Aktinomyzetom, Bakterien) – nicht zu verwechseln mit dem eigenen Eintrag Eumyzetom (Pilz): Weichteil-/Knochenzerstörung im Fuß, Fisteln mit Körnern. Tropisch (Sudan, Mexiko, Indien). Körnerhistologie und Kultur entscheiden Bakterium vs. Pilz.",
+  "pi": "",
+  "pig": {
+   "head": "Madurafuß (bakteriell)",
+   "iv": [
+    "Amikacin im Welsh-Schema"
+   ],
+   "bio": [],
+   "oral": [
+    "TMP/SMX"
+   ],
+   "surg": [
+    "Chirurgie bei Knochenbefall"
+   ],
+   "dur": [
+    "Monate bis Jahre"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "actinomadura",
+   "actinomadura madurae",
+   "actinomyzetom",
+   "aktinomyzetom",
+   "madurafuss",
+   "madurafuß",
+   "mycetom bakteriell",
+   "streptomyces somaliensis"
+  ],
+  "w": 1,
+  "det": [
+   "actinomadura",
+   "aktinomyzetom",
+   "streptomyces somaliensis"
+  ],
+  "lk": "atyp",
+  "ev": "Entwurf",
+  "wu": "Körner (Granula) histologisch/kulturell: Bakterium vs. Pilz klären."
+ },
+ {
+  "n": "Orientia tsutsugamushi (Scrub Typhus / Buschfleckfieber)",
+  "g": "Atypisch",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (oral)",
+  "f": [
+   [
+    "Doxycyclin",
+    "100 mg p.o. oder i.v. alle 12 h, 7 Tage (bei schwerem Verlauf i.v.)"
+   ]
+  ],
+  "a": [
+   [
+    "Azithromycin",
+    "500 mg p.o. 1x/d, 3 Tage – Schwangerschaft/Kinder"
+   ]
+  ],
+  "o": [
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "Ansprechen auf Doxycyclin innerhalb 48 h",
+  "dur": "7 Tage (Entwurf)",
+  "note": "Rickettsiose (Milbenlarven), Asien-Pazifik/Indien; Eschar, Fieber; Knochen/Gelenk nicht typisch. Bei Reiserückkehrern differentialdiagnostisch; Doxycyclin ist Therapie der Wahl, Wirkung rasch.",
+  "pi": "",
+  "pig": {
+   "head": "Scrub typhus",
+   "iv": [],
+   "bio": [],
+   "oral": [
+    "Doxycyclin 100 mg alle 12 h, 7 Tage"
+   ],
+   "surg": [],
+   "dur": [],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "buschfleckfieber",
+   "orientia",
+   "orientia tsutsugamushi",
+   "scrub typhus",
+   "tsutsugamushi"
+  ],
+  "w": 1,
+  "det": [
+   "orientia tsutsugamushi",
+   "scrub typhus"
+  ],
+  "lk": "atyp",
+  "ev": "Entwurf",
+  "wu": "Reiseanamnese Asien; Eschar suchen; Serologie/PCR."
+ },
+ {
+  "n": "Corynebacterium ulcerans / pseudotuberculosis (zoonotische Diphtherie)",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Benzylpenicillin + Makrolid",
+    "analog C. diphtheriae: Penicillin G 2-4 Mio. IE i.v. alle 6 h + Azithromycin 500 mg 1x/d oder Clarithromycin 500 mg alle 12 h, 14 Tage (UKHSA 2025; Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Vancomycin oder Linezolid",
+    "bei Resistenz/extrem schwerem Verlauf, mit Infektiologie"
+   ]
+  ],
+  "o": [
+   [
+    "Clarithromycin",
+    "500 mg p.o. alle 12 h, 14 Tage (leichte Erkrankung)"
+   ],
+   [
+    "Erythromycin",
+    "500 mg p.o. alle 6 h, 14 Tage"
+   ]
+  ],
+  "olabel": "Toxinnachweis (PCR/Elek-Test) entscheidend",
+  "dur": "Toxigen 14 Tage (Entwurf, analog C. diphtheriae)",
+  "note": "Zoonose (Haustiere, Rinder, Rohmilch); toxigene Stämme verursachen diphtherieähnliche Erkrankung. Meldepflicht: Diphtherie gilt in Österreich laut EpiG-Liste; die Zuordnung von C. ulcerans ist bei der Behörde zu klären. Antitoxin nur nach Rücksprache mit Infektiologie/Referenzzentrum.",
+  "pi": "",
+  "pig": {
+   "head": "C. ulcerans – Diphtherie-Schema",
+   "iv": [
+    "Penicillin G + Makrolid, 14 Tage"
+   ],
+   "bio": [],
+   "oral": [
+    "Clarithromycin oder Erythromycin"
+   ],
+   "surg": [],
+   "dur": [
+    "14 Tage"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "c ulcerans",
+   "c. ulcerans",
+   "corynebacterium pseudotuberculosis",
+   "corynebacterium ulcerans",
+   "ulcerans",
+   "zoonotische diphtherie"
+  ],
+  "w": 1,
+  "det": [
+   "c. ulcerans",
+   "corynebacterium ulcerans",
+   "zoonotische diphtherie"
+  ],
+  "lk": "gpos",
+  "ev": "Entwurf",
+  "wu": "Toxin-PCR und Referenzzentrum (AGES) einbeziehen.",
+  "mp": {
+   "s": "bedingt",
+   "t": "Diphtherie ist gelistet (EpiG 1950 §1 Abs. 1 Z 2, Erkrankungs- und Todesfälle); ob toxigene C. ulcerans darunter fallen, mit der Behörde klären"
+  }
+ },
+ {
+  "n": "Arcanobacterium haemolyticum",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d (Penicillin-Toleranz möglich; Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Clindamycin",
+    "600 mg i.v. alle 8 h"
+   ],
+   [
+    "Vancomycin",
+    "15-20 mg/kg i.v. alle 8-12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Azithromycin",
+    "500 mg p.o. am Tag 1, dann 250 mg/d"
+   ],
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Weichteil 7-14 Tage, Knochen/Gelenk 6 Wochen (Entwurf, Fallberichte)",
+  "note": "Pharyngitis mit Exanthem, selten Weichteil-/Knochen-/Gelenkinfektionen und Fremdmaterial. In vitro penicillinempfindlich, klinisch Versager durch Tolerance beschrieben; Makrolide/Clindamycin/Doxycyclin meist wirksam. Verwechslung mit Corynebacterium im Labor möglich.",
+  "pi": "",
+  "pig": {
+   "head": "Arcanobacterium – selten",
+   "iv": [
+    "Ceftriaxon oder Clindamycin"
+   ],
+   "bio": [],
+   "oral": [
+    "Azithromycin oder Doxycyclin"
+   ],
+   "surg": [],
+   "dur": [
+    "Knochen/Gelenk 6 Wochen"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "a haemolyticum",
+   "arcanobacterium",
+   "arcanobacterium haemolyticum",
+   "haemolyticum",
+   "trueperella haemolytica"
+  ],
+  "w": 1,
+  "det": [
+   "a. haemolyticum",
+   "arcanobacterium haemolyticum"
+  ],
+  "lk": "gpos",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Seltene Aktinobakterien (Microbacterium, Brevibacterium, Dermacoccus, Cellulosimicrobium, Arthrobacter)",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Vancomycin",
+    "15-20 mg/kg i.v. alle 8-12 h (Mittel der Wahl; Entwurf, nach Antibiogramm)"
+   ]
+  ],
+  "a": [
+   [
+    "Linezolid",
+    "600 mg i.v./p.o. alle 12 h"
+   ],
+   [
+    "Daptomycin",
+    "6-8 mg/kg i.v. 1x/d"
+   ],
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h"
+   ]
+  ],
+  "o": [
+   [
+    "Linezolid",
+    "600 mg p.o. alle 12 h"
+   ],
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h – nach Antibiogramm"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Fremdmaterial 12 Wochen, Katheter entfernen, Knochen 6 Wochen (Entwurf, Fallberichte)",
+  "note": "Umwelt-/Hautkeime, Katheter- und Fremdmaterial-assoziiert bei Immunsuppression; Einzelnachweis oft Kontamination. Meist Vancomycin-empfindlich, Beta-Laktam-Empfindlichkeit variabel. Identifikation per MALDI-TOF/16S.",
+  "pi": "",
+  "pig": {
+   "head": "Seltene Aktinobakterien",
+   "iv": [
+    "Vancomycin nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [
+    "Linezolid begrenzt"
+   ],
+   "surg": [],
+   "dur": [
+    "12 Wochen Fremdmaterial"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "aktinobakterien",
+   "arthrobacter",
+   "brevibacterium",
+   "cellulosimicrobium",
+   "dermacoccus",
+   "kytococcus",
+   "microbacterium"
+  ],
+  "w": 1,
+  "det": [
+   "brevibacterium",
+   "cellulosimicrobium",
+   "dermacoccus",
+   "microbacterium"
+  ],
+  "lk": "gpos",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Streptococcus iniae (Fisch-Zoonose)",
+  "g": "Gram-positiv",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Penicillin G",
+    "4 Mio. IE i.v. alle 4-6 h (Entwurf)"
+   ],
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d"
+   ]
+  ],
+  "a": [
+   [
+    "Clindamycin",
+    "600 mg i.v. alle 8 h"
+   ],
+   [
+    "Vancomycin",
+    "15-20 mg/kg alle 8-12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Amoxicillin",
+    "1 g p.o. alle 8 h"
+   ]
+  ],
+  "olabel": "oraler Step-down möglich",
+  "dur": "Zellulitis 10-14 Tage, Endokarditis/Osteomyelitis 4-6 Wochen (Entwurf)",
+  "note": "Infektion durch Handhabung roher Fische (Tilapia) über Hautverletzungen: Zellulitis, Bakteriämie, Endokarditis, Osteomyelitis/Arthritis. Beta-Laktam-sensibel, Fallberichte.",
+  "pi": "",
+  "pig": {
+   "head": "S. iniae – Fischkontakt",
+   "iv": [
+    "Penicillin G oder Ceftriaxon"
+   ],
+   "bio": [],
+   "oral": [
+    "Amoxicillin"
+   ],
+   "surg": [],
+   "dur": [
+    "Knochen/Endokarditis 4-6 Wochen"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "fisch zoonose",
+   "iniae",
+   "s iniae",
+   "s. iniae",
+   "streptococcus iniae"
+  ],
+  "w": 1,
+  "det": [
+   "s. iniae",
+   "streptococcus iniae"
+  ],
+  "lk": "strep",
+  "ev": "Entwurf",
+  "wu": "Berufs-/Freizeitanamnese Fischhandhabung."
+ },
+ {
+  "n": "Clostridium sordellii / bifermentans / histolyticum (histotoxische Clostridien)",
+  "g": "Anaerobier",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V. + Chirurgie",
+  "f": [
+   [
+    "Penicillin G + Clindamycin",
+    "Penicillin G 4 Mio. IE i.v. alle 4 h + Clindamycin 600-900 mg alle 8 h (analog Gasbrand; Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Meropenem",
+    "2 g i.v. alle 8 h"
+   ],
+   [
+    "Metronidazol",
+    "500 mg i.v. alle 8 h"
+   ]
+  ],
+  "o": [
+   [
+    "Amoxicillin/Clavulansäure",
+    "875/125 mg p.o. alle 8 h – nur Step-down nach Débridement"
+   ]
+  ],
+  "olabel": "Step-down nur bei Stabilität",
+  "dur": "Débridement kritisch; 10-14 Tage nach Kontrolle, Fallberichte",
+  "note": "C. sordellii: fulminante Weichteilinfektion/Toxic-Shock-ähnliches Syndrom (postpartal, postabortal, i.v.-Drogen/Wundkontamination), oft ohne Fieber mit Leukämoider Reaktion. C. bifermentans/histolyticum seltener, Gasbrand-Bild. Chirurgie und Clindamycin (Toxinhemmung) stehen im Vordergrund; Evidenz nur Fallberichte.",
+  "pi": "",
+  "pig": {
+   "head": "C. sordellii – analog Gasbrand",
+   "iv": [
+    "Penicillin G + Clindamycin"
+   ],
+   "bio": [],
+   "oral": [],
+   "surg": [
+    "Radikales Débridement"
+   ],
+   "dur": [
+    "Nach Débridement 10-14 Tage"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "c sordellii",
+   "c. sordellii",
+   "clostridium bifermentans",
+   "clostridium histolyticum",
+   "clostridium sordellii",
+   "histotoxische clostridien",
+   "sordellii"
+  ],
+  "w": 1,
+  "det": [
+   "c. sordellii",
+   "clostridium bifermentans",
+   "clostridium sordellii"
+  ],
+  "lk": "aneg",
+  "ev": "Entwurf",
+  "wu": "Sofortiges chirurgisches Débridement; Gram-Präparat."
+ },
+ {
+  "n": "Mycobacterium gordonae / flavescens / lentiflavum / celatum (meist Kontaminanten)",
+  "g": "Mykobakterien",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (nur bei echter Infektion)",
+  "f": [
+   [
+    "Clarithromycin + Rifampicin + Ethambutol",
+    "Clarithromycin 500 mg alle 12 h + Rifampicin 600 mg 1x/d + Ethambutol 15 mg/kg 1x/d (analog MAC; Entwurf, nach Antibiogramm)"
+   ]
+  ],
+  "a": [
+   [
+    "Moxifloxacin oder Linezolid",
+    "nach Antibiogramm, mit Mykobakteriologen"
+   ]
+  ],
+  "o": [
+   [
+    "Clarithromycin + Ethambutol",
+    "oral nach Antibiogramm"
+   ]
+  ],
+  "olabel": "Echte Infektion selten; Antibiogramm zwingend",
+  "dur": "Mind. 12 Monate nach Kulturkonversion bei nachgewiesener Infektion (ATS/IDSA 2020 Extrapolation)",
+  "note": "M. gordonae ist die häufigste Leitungswasser-Kontamination; echte Knochen-/Gelenkinfektion extrem selten (Immunsuppression, Fremdmaterial). Vor Therapie klinische Relevanz klären (mehrere Proben, histologisches Korrelat). M. celatum und M. lentiflavum ähneln MAC.",
+  "pi": "",
+  "pig": {
+   "head": "Seltene NTM – meist Kontaminanten",
+   "iv": [
+    "Therapie nur bei gesicherter Infektion"
+   ],
+   "bio": [],
+   "oral": [
+    "Clarithromycin + Ethambutol ± Rifampicin"
+   ],
+   "surg": [],
+   "dur": [
+    "Mind. 12 Monate nach Konversion"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "celatum",
+   "flavescens",
+   "gordonae",
+   "lentiflavum",
+   "m gordonae",
+   "m. gordonae",
+   "mycobacterium celatum",
+   "mycobacterium flavescens",
+   "mycobacterium gordonae",
+   "mycobacterium lentiflavum"
+  ],
+  "w": 1,
+  "det": [
+   "celatum",
+   "lentiflavum",
+   "m. gordonae",
+   "mycobacterium gordonae"
+  ],
+  "lk": "myko",
+  "ev": "Entwurf",
+  "wu": "Kontamination ausschließen: mehrere Proben, Histologie."
+ },
+ {
+  "n": "Mycobacterium immunogenum / senegalense / porcinum (weitere schnellwachsende NTM)",
+  "g": "Mykobakterien",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (Kombination)",
+  "f": [
+   [
+    "Amikacin + Imipenem + Clarithromycin",
+    "Amikacin 15 mg/kg 1x/d + Imipenem 1 g alle 8 h (Initialphase 2-6 Wochen) + Clarithromycin 500 mg alle 12 h (Entwurf; nach Antibiogramm; M. immunogenum wie M. chelonae, Makrolid oft wirksam; M. senegalense/porcinum erm-Gen/Fortuitum-Gruppe)"
+   ]
+  ],
+  "a": [
+   [
+    "Linezolid",
+    "600 mg alle 12 h – nach Antibiogramm"
+   ],
+   [
+    "Tigecyclin",
+    "50 mg i.v. alle 12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Doxycyclin / TMP-SMX / Ciprofloxacin",
+    "nur nach Antibiogramm, Kombination"
+   ]
+  ],
+  "olabel": "Kombination nach Antibiogramm",
+  "dur": "Haut/Weichteil 4-6 Monate, Knochen/Fremdmaterial 6-12 Monate + Implantatentfernung (ATS/IDSA 2020 Extrapolation)",
+  "note": "M. immunogenum (Metallbearbeitungsflüssigkeiten, Kontamination/Pseudoausbrüche), M. senegalense (Rind/Wunden), M. porcinum (Wundinfektionen nach Trauma/OP) – Fortuitum-/Chelonae-nahe Gruppen. Induzierbare Makrolid-Resistenz bei erm-positiven Stämmen beachten; Implantatentfernung meist nötig.",
+  "pi": "",
+  "pig": {
+   "head": "Seltene RGM",
+   "iv": [
+    "Amikacin + Imipenem + Clarithromycin"
+   ],
+   "bio": [],
+   "oral": [
+    "Nach Antibiogramm"
+   ],
+   "surg": [
+    "Implantatentfernung/Débridement"
+   ],
+   "dur": [
+    "Knochen 6-12 Monate"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "immunogenum",
+   "m immunogenum",
+   "m porcinum",
+   "m senegalense",
+   "mycobacterium immunogenum",
+   "mycobacterium porcinum",
+   "mycobacterium senegalense",
+   "porcinum",
+   "rgm",
+   "senegalense"
+  ],
+  "w": 1,
+  "det": [
+   "mycobacterium immunogenum",
+   "mycobacterium porcinum",
+   "mycobacterium senegalense"
+  ],
+  "lk": "myko",
+  "ev": "Entwurf",
+  "wu": "Resistenztestung inkl. erm(41)-Gen/Inkubation 14 Tage."
+ },
+ {
+  "n": "Seltene Candida-Arten (C. rugosa, C. inconspicua, C. pelliculosa / Wickerhamomyces, C. norvegensis)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Caspofungin",
+    "70 mg Load, dann 50 mg i.v. 1x/d (Entwurf)"
+   ],
+   [
+    "Anidulafungin",
+    "200 mg Load, dann 100 mg i.v. 1x/d"
+   ]
+  ],
+  "a": [
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg i.v. 1x/d"
+   ]
+  ],
+  "o": [
+   [
+    "Voriconazol",
+    "200-300 mg p.o. alle 12 h – nur nach Antibiogramm (Fluconazol unzuverlässig)"
+   ]
+  ],
+  "olabel": "Fluconazol unzuverlässig (C. inconspicua/norvegensis intrinsisch/reduziert)",
+  "dur": "Candida-Osteomyelitis/Arthritis 6-12 Monate, Fremdmaterial entfernen (IDSA 2016, Extrapolation)",
+  "note": "C. inconspicua und C. norvegensis sind fluconazolresistent oder -vermindert empfindlich (C. krusei-ähnlich); C. rugosa reduzierte Fluconazol-/Amphotericin-Empfindlichkeit; C. pelliculosa Katheter-Fungämie bei Frühgeborenen/Intensivpatienten. Echinocandin zunächst, Step-down nur nach Antibiogramm.",
+  "pi": "",
+  "pig": {
+   "head": "Seltene Candida",
+   "iv": [
+    "Echinocandin"
+   ],
+   "bio": [],
+   "oral": [
+    "Voriconazol nur nach Antibiogramm"
+   ],
+   "surg": [],
+   "dur": [
+    "6-12 Monate Knochen/Gelenk"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "c inconspicua",
+   "c norvegensis",
+   "c pelliculosa",
+   "c rugosa",
+   "candida inconspicua",
+   "candida norvegensis",
+   "candida pelliculosa",
+   "candida rugosa",
+   "inconspicua",
+   "norvegensis",
+   "pelliculosa",
+   "rugosa",
+   "wickerhamomyces anomalus"
+  ],
+  "w": 1,
+  "det": [
+   "candida inconspicua",
+   "candida norvegensis",
+   "candida pelliculosa",
+   "candida rugosa"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Aspergillus nidulans / calidoustus (Osteomyelitis bei CGD)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V./oral + Chirurgie",
+  "f": [
+   [
+    "Voriconazol",
+    "6 mg/kg i.v. alle 12 h an Tag 1, dann 4 mg/kg alle 12 h (A. nidulans; Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg i.v. 1x/d"
+   ],
+   [
+    "Posaconazol / Isavuconazol",
+    "nach Antibiogramm (A. calidoustus: Azol-/AmB-Resistenz häufig)"
+   ]
+  ],
+  "o": [
+   [
+    "Voriconazol",
+    "200-300 mg p.o. alle 12 h (Talspiegel 1-5,5 mg/l)"
+   ]
+  ],
+  "olabel": "A. calidoustus: Azole oft unwirksam",
+  "dur": "Mykotische Osteomyelitis 6-12 Monate bei Chirurgie; CGD: Interferon-gamma erwägen (Entwurf)",
+  "note": "A. nidulans: typisch bei septischer Granulomatose (CGD) mit Osteomyelitis (Rippen/Wirbel), invasiv; A. calidoustus: häufig Azol- und Amphotericin-B-resistent (Transplantation), Kombination und Chirurgie mit Infektiologie. Spiegelkontrolle bei Voriconazol, Débridement.",
+  "pi": "",
+  "pig": {
+   "head": "A. nidulans/calidoustus",
+   "iv": [
+    "Voriconazol"
+   ],
+   "bio": [],
+   "oral": [
+    "Voriconazol nach Spiegel"
+   ],
+   "surg": [
+    "Débridement"
+   ],
+   "dur": [
+    "6-12 Monate"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "a calidoustus",
+   "a nidulans",
+   "aspergillus calidoustus",
+   "aspergillus nidulans",
+   "aspergillus ustus",
+   "calidoustus",
+   "cgd",
+   "emericella nidulans",
+   "nidulans"
+  ],
+  "w": 1,
+  "det": [
+   "a. nidulans",
+   "aspergillus calidoustus",
+   "aspergillus nidulans"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Weitere Mucorales (Lichtheimia, Rhizomucor, Cunninghamella, Apophysomyces, Saksenaea)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V. + Chirurgie",
+  "f": [
+   [
+    "Amphotericin B liposomal",
+    "5-10 mg/kg/d i.v. (hoch dosiert; Entwurf, analog Mucor/Rhizopus)"
+   ]
+  ],
+  "a": [
+   [
+    "Isavuconazol",
+    "200 mg i.v. alle 8 h x 6 Dosen, dann 200 mg 1x/d"
+   ],
+   [
+    "Posaconazol",
+    "300 mg i.v./p.o. alle 12 h Tag 1, dann 300 mg 1x/d"
+   ]
+  ],
+  "o": [
+   [
+    "Isavuconazol oder Posaconazol",
+    "oral Step-down, mind. 6 Monate"
+   ]
+  ],
+  "olabel": "Chirurgie entscheidend",
+  "dur": "Aggressives Débridement + 6-12 Wochen IV, Erhaltung oral mind. 6 Monate (analog Mukormykose)",
+  "note": "Weitere Erreger der Mukormykose: Apophysomyces und Saksenaea (Trauma-/Wund-assoziiert, Weichteil/Knochen), Cunninghamella (hohe AmB-MHK), Lichtheimia/Rhizomucor (Pulmonal/Haut). Therapie wie Mucor/Rhizopus; Voriconazol ist unwirksam.",
+  "pi": "",
+  "pig": {
+   "head": "Weitere Mucorales",
+   "iv": [
+    "Liposomales Amphotericin B 5-10 mg/kg"
+   ],
+   "bio": [],
+   "oral": [
+    "Isavuconazol/Posaconazol"
+   ],
+   "surg": [
+    "Radikales Débridement"
+   ],
+   "dur": [
+    "Mind. 6 Monate"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "absidia",
+   "apophysomyces",
+   "cunninghamella",
+   "lichtheimia",
+   "mucorales",
+   "mukormykose weitere",
+   "rhizomucor",
+   "saksenaea"
+  ],
+  "w": 1,
+  "det": [
+   "apophysomyces",
+   "cunninghamella",
+   "lichtheimia",
+   "rhizomucor",
+   "saksenaea"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Exserohilum rostratum (Steroid-Injektions-Ausbruch 2012, spinal/paraspinal)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Voriconazol",
+    "6 mg/kg i.v. alle 12 h Tag 1, dann 4 mg/kg alle 12 h (CDC-Empfehlung 2012; Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Amphotericin B liposomal",
+    "5-7,5 mg/kg i.v. 1x/d – zusätzlich bei schwerem Verlauf (CDC 2012)"
+   ]
+  ],
+  "o": [
+   [
+    "Voriconazol",
+    "200-300 mg p.o. alle 12 h (Talspiegel 1-5,5 mg/l)"
+   ]
+  ],
+  "olabel": "Spiegelkontrolle; lange Therapie",
+  "dur": "Spinal/paraspinal: mind. 3-6 Monate, nach Bildgebung/Klinik (Entwurf)",
+  "note": "Pilzkontaminierte Methylprednisolon-Injektionen (USA 2012): Meningitis, Wirbelsäulen-/paraspinale Abszesse, Arthritis. Dematiaceous Schimmelpilz (Exserohilum), auf Voriconazol ± L-AmB; Débridement bei Abszess. Heute sehr selten (Kontaminationsausbruch).",
+  "pi": "",
+  "pig": {
+   "head": "Exserohilum – Injektionsausbruch",
+   "iv": [
+    "Voriconazol ± liposomales AmB"
+   ],
+   "bio": [],
+   "oral": [
+    "Voriconazol"
+   ],
+   "surg": [
+    "Abszess-Débridement"
+   ],
+   "dur": [
+    "3-6 Monate+"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "e rostratum",
+   "exserohilum",
+   "exserohilum rostratum",
+   "rostratum",
+   "steroid injektion pilz"
+  ],
+  "w": 1,
+  "det": [
+   "exserohilum",
+   "exserohilum rostratum"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Scopulariopsis / Acremonium (Sarocladium) / Sagenomella (seltene Hyalohyphomyzeten)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "selten",
+   "dair": "Wechsel bevorz.",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (nach Antibiogramm)",
+  "f": [
+   [
+    "Voriconazol",
+    "6 mg/kg i.v. alle 12 h Tag 1, dann 4 mg/kg alle 12 h (Entwurf; Scopulariopsis oft multiresistent)"
+   ]
+  ],
+  "a": [
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg i.v. 1x/d"
+   ],
+   [
+    "Terbinafin",
+    "250 mg p.o. 1x/d – nach Antibiogramm, nur Scopulariopsis-Kombination"
+   ]
+  ],
+  "o": [
+   [
+    "Voriconazol",
+    "200-300 mg p.o. alle 12 h, nach Spiegel"
+   ]
+  ],
+  "olabel": "Antifungigramm; Chirurgie",
+  "dur": "Knochen/Gelenk 6-12 Monate + Débridement (Entwurf, Fallberichte)",
+  "note": "Opportunisten (Traumata, Transplantation, Fremdmaterial). Scopulariopsis brevicaulis oft gegen Azole/AmB resistent; Acremonium/Sarocladium variabel. Therapie nach Antifungigramm mit Infektiologie.",
+  "pi": "",
+  "pig": {
+   "head": "Seltene Hyalohyphomyzeten",
+   "iv": [
+    "Voriconazol"
+   ],
+   "bio": [],
+   "oral": [
+    "Voriconazol"
+   ],
+   "surg": [
+    "Débridement"
+   ],
+   "dur": [
+    "6-12 Monate"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "acremonium",
+   "hyalohyphomykose",
+   "sagenomella",
+   "sarocladium",
+   "scopulariopsis",
+   "scopulariopsis brevicaulis"
+  ],
+  "w": 1,
+  "det": [
+   "acremonium",
+   "sarocladium",
+   "scopulariopsis"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Basidiobolus / Conidiobolus (Entomophthoromykose)",
+  "g": "Pilze",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE (oral)",
+  "f": [
+   [
+    "Itraconazol",
+    "200 mg p.o. alle 12 h (Fallserien, Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Voriconazol",
+    "200 mg p.o. alle 12 h"
+   ],
+   [
+    "Amphotericin B liposomal",
+    "3-5 mg/kg i.v. – bei schwerem Verlauf"
+   ]
+  ],
+  "o": [
+   [
+    "Itraconazol",
+    "200-400 mg p.o./d, Monate"
+   ]
+  ],
+  "olabel": "Monate bis 1 Jahr",
+  "dur": "Itraconazol 6-12 Monate + Débridement (Fallserien)",
+  "note": "Subkutane Entomophthoromykose (Tropen, Basidiobolus: Extremität/Gesäß, Conidiobolus: Gesichts-/Nasenraum), selten Knochen/Gastrointestinal. Spricht schlecht auf Amphotericin B an; Azole + Chirurgie. Importfälle.",
+  "pi": "",
+  "pig": {
+   "head": "Entomophthoromykose",
+   "iv": [],
+   "bio": [],
+   "oral": [
+    "Itraconazol"
+   ],
+   "surg": [
+    "Débridement"
+   ],
+   "dur": [
+    "6-12 Monate"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "basidiobolus",
+   "basidiobolus ranarum",
+   "conidiobolus",
+   "entomophthoromykose"
+  ],
+  "w": 1,
+  "det": [
+   "basidiobolus",
+   "conidiobolus"
+  ],
+  "lk": "fungi",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Vibrio alginolyticus / Photobacterium damselae / Grimontia (marine Wundinfektionen)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Doxycyclin + Ceftriaxon",
+    "Doxycyclin 100 mg alle 12 h + Ceftriaxon 2 g 1x/d (analog V. vulnificus; Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 12 h"
+   ],
+   [
+    "Levofloxacin",
+    "750 mg i.v. 1x/d"
+   ]
+  ],
+  "o": [
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h"
+   ],
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Weichteil 7-14 Tage, Knochen/Gelenk 4-6 Wochen + Débridement (Entwurf)",
+  "note": "Salzwasser-/Meeresfrüchte-Exposition, Wundinfektionen (Otitis externa, Zellulitis, selten Osteomyelitis/Arthritis); P. damselae kann nekrotisierende Fasziitis verursachen (V.-vulnificus-ähnlich). Fluorchinolone und Doxycyclin wirksam; Débridement.",
+  "pi": "",
+  "pig": {
+   "head": "Marine Vibrionen",
+   "iv": [
+    "Doxycyclin + Ceftriaxon oder Fluorchinolon"
+   ],
+   "bio": [],
+   "oral": [
+    "Doxycyclin oder Ciprofloxacin"
+   ],
+   "surg": [
+    "Débridement"
+   ],
+   "dur": [
+    "Knochen 4-6 Wochen"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "alginolyticus",
+   "damselae",
+   "grimontia hollisae",
+   "marine wundinfektion",
+   "photobacterium damselae",
+   "v alginolyticus",
+   "v. alginolyticus",
+   "vibrio alginolyticus"
+  ],
+  "w": 1,
+  "det": [
+   "grimontia",
+   "photobacterium damselae",
+   "vibrio alginolyticus"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf",
+  "wu": "Salzwasser-Anamnese; frühes Débridement."
+ },
+ {
+  "n": "Brevundimonas / Roseomonas / Methylobacterium (Umwelt-Nonfermenter)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ceftazidim",
+    "2 g i.v. alle 8 h (nach Antibiogramm; Entwurf)"
+   ],
+   [
+    "Meropenem",
+    "1 g i.v. alle 8 h"
+   ]
+  ],
+  "a": [
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8-12 h"
+   ],
+   [
+    "TMP-SMX",
+    "160/800 mg alle 12 h – Methylobacterium: oft resistent gegen Cephalosporine"
+   ]
+  ],
+  "o": [
+   [
+    "Ciprofloxacin",
+    "500-750 mg p.o. alle 12 h"
+   ],
+   [
+    "TMP-SMX",
+    "160/800 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Fremdmaterial 12 Wochen, Katheter entfernen, Knochen 6 Wochen (Entwurf, Fallberichte)",
+  "note": "Wasser-/Umwelt- und Katheter-assoziierte Keime bei Immunsuppression; Methylobacterium (rosa Pigment) schwer zu kultivieren, intrinsisch Cephalosporin-resistent (Aminoglykoside/TMP-SMX/Carbapeneme oft wirksam). Einzelnachweis oft Kontamination.",
+  "pi": "",
+  "pig": {
+   "head": "Umwelt-Nonfermenter",
+   "iv": [
+    "Ceftazidim oder Meropenem nach Antibiogramm"
+   ],
+   "bio": [],
+   "oral": [
+    "Ciprofloxacin oder TMP-SMX"
+   ],
+   "surg": [],
+   "dur": [
+    "Fremdmaterial 12 Wochen"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "brevundimonas",
+   "brevundimonas diminuta",
+   "methylobacterium",
+   "methylobakterien",
+   "roseomonas"
+  ],
+  "w": 1,
+  "det": [
+   "brevundimonas",
+   "methylobacterium",
+   "roseomonas"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Moraxella spp. (non-catarrhalis) / apathogene Neisserien (N. elongata, N. cinerea, N. subflava)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Ceftriaxon",
+    "2 g i.v. 1x/d (nach Antibiogramm; Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Penicillin G",
+    "3-4 Mio. IE i.v. alle 4 h – wenn empfindlich"
+   ],
+   [
+    "Ciprofloxacin",
+    "400 mg i.v. alle 12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Amoxicillin",
+    "1 g p.o. alle 8 h – wenn empfindlich"
+   ],
+   [
+    "Ciprofloxacin",
+    "500 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "nach Antibiogramm",
+  "dur": "Endokarditis 4-6 Wochen, Osteomyelitis/Fremdmaterial 6-12 Wochen (Entwurf)",
+  "note": "Kommensalen der Schleimhaut; M. osloensis und N. elongata/cinerea verursachen selten Endokarditis, Osteomyelitis und Fremdmaterial-Infektionen (v. a. Drogenkonsum, Immunsuppression). Meist Beta-Laktam-empfindlich.",
+  "pi": "",
+  "pig": {
+   "head": "Moraxella/Neisseria apathogen",
+   "iv": [
+    "Ceftriaxon"
+   ],
+   "bio": [],
+   "oral": [
+    "Amoxicillin oder Ciprofloxacin nach Antibiogramm"
+   ],
+   "surg": [],
+   "dur": [
+    "6-12 Wochen"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "elongata",
+   "moraxella lacunata",
+   "moraxella non catarrhalis",
+   "moraxella osloensis",
+   "neisseria cinerea",
+   "neisseria elongata",
+   "neisseria subflava",
+   "osloensis"
+  ],
+  "w": 1,
+  "det": [
+   "moraxella osloensis",
+   "neisseria cinerea",
+   "neisseria elongata",
+   "neisseria subflava"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Flavobakterien (Myroides, Bergeyella, Weeksella, Empedobacter, Sphingobacterium)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "selten",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE I.V.",
+  "f": [
+   [
+    "Piperacillin/Tazobactam",
+    "4,5 g i.v. alle 6-8 h (Entwurf; nach Antibiogramm)"
+   ],
+   [
+    "Levofloxacin",
+    "750 mg i.v. 1x/d"
+   ]
+  ],
+  "a": [
+   [
+    "TMP-SMX",
+    "160/800 mg i.v./p.o. alle 12 h"
+   ],
+   [
+    "Minocyclin",
+    "100 mg alle 12 h"
+   ]
+  ],
+  "o": [
+   [
+    "Levofloxacin",
+    "750 mg p.o. 1x/d"
+   ],
+   [
+    "TMP-SMX",
+    "160/800 mg p.o. alle 12 h"
+   ]
+  ],
+  "olabel": "Carbapenem unwirksam (Metallo-Beta-Laktamasen)",
+  "dur": "Weichteil 7-14 Tage, Knochen/Fremdmaterial 6-12 Wochen (Entwurf)",
+  "note": "Umwelt-/Tierbiss-assoziierte (Bergeyella zoohelcum: Hundebiss) und nosokomiale Nonfermenter; Myroides, Empedobacter, Sphingobacterium oft Metallo-Carbapenemase-bildend → Meropenem unzuverlässig. Elizabethkingia/Chryseobacterium haben eigene Einträge.",
+  "pi": "",
+  "pig": {
+   "head": "Flavobakterien – Carbapenem-R",
+   "iv": [
+    "Piperacillin/Tazobactam oder Fluorchinolon"
+   ],
+   "bio": [],
+   "oral": [
+    "Levofloxacin oder TMP-SMX"
+   ],
+   "surg": [],
+   "dur": [
+    "Knochen 6-12 Wochen"
+   ],
+   "cave": [
+    "Carbapenem oft unwirksam"
+   ],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "bergeyella",
+   "bergeyella zoohelcum",
+   "empedobacter",
+   "flavobakterien",
+   "myroides",
+   "sphingobacterium",
+   "weeksella"
+  ],
+  "w": 1,
+  "det": [
+   "bergeyella",
+   "empedobacter",
+   "myroides",
+   "sphingobacterium",
+   "weeksella"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf"
+ },
+ {
+  "n": "Spirillum minus (Sodoku, Rattenbissfieber Asien)",
+  "g": "Gram-negativ",
+  "impl": {
+   "pji": "nein",
+   "dair": "—",
+   "rif": "—"
+  },
+  "route": "ERSTLINIE",
+  "f": [
+   [
+    "Penicillin G",
+    "3-4 Mio. IE i.v. alle 4 h, 7-14 Tage (Entwurf)"
+   ]
+  ],
+  "a": [
+   [
+    "Doxycyclin",
+    "100 mg alle 12 h"
+   ],
+   [
+    "Streptomycin",
+    "1 g i.m. alle 12 h (selten)"
+   ]
+  ],
+  "o": [
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h, 7-14 Tage"
+   ],
+   [
+    "Amoxicillin",
+    "1 g p.o. alle 8 h"
+   ]
+  ],
+  "olabel": "Penicillin G oder Doxycyclin",
+  "dur": "7-14 Tage (Entwurf, Fallberichte)",
+  "note": "Rattenbissfieber der Alten Welt (Asien); nicht kultivierbar – Diagnose per Dunkelfeld/PCR. Latenz 1-4 Wochen, Fieber, Ulkus an der Bissstelle, Lymphadenitis; Gegenstück zu Streptobacillus moniliformis (eigener Eintrag).",
+  "pi": "",
+  "pig": {
+   "head": "Sodoku",
+   "iv": [
+    "Penicillin G"
+   ],
+   "bio": [],
+   "oral": [
+    "Doxycyclin"
+   ],
+   "surg": [],
+   "dur": [
+    "7-14 Tage"
+   ],
+   "cave": [],
+   "extra": []
+  },
+  "syn": {},
+  "syns": [
+   "rattenbissfieber asien",
+   "sodoku",
+   "spirillum",
+   "spirillum minor",
+   "spirillum minus"
+  ],
+  "w": 1,
+  "det": [
+   "sodoku",
+   "spirillum minus"
+  ],
+  "lk": "gn",
+  "ev": "Entwurf",
+  "wu": "Biss/Rattenexposition Asien; Dunkelfeld/PCR."
  }
 ]
