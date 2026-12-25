@@ -132,3 +132,9 @@ Quellen (Consensus): Dinh 2024 (Clin Infect Dis, n=269, internationale Kohorte),
 - Vier Candida-Einträge (albicans, glabrata, krusei, tropicalis) um PJI-Dauer und -Prognose ergänzt: Median 92 Tage Antimykotikum (Kohorte), meist 6 Monate (Fallserie); Heilung 58 %, DAIR schlechter (47 % vs. 67-69 %).
 - Die vorhandene Aussage „Wechsel bevorzugt“ bei DAIR wird durch die Kohorte gestützt.
 - Fusarium: PubMed/Consensus ohne passende Leitlinie, keine Änderung. ECMM-2025-Anhang weiter nicht lesbar.
+
+## Gegenprüfung Block 9: IDSA-AMR-Guidance 2026 (v2026.12.25.40)
+Quellen: IDSA Guidance Treatment of Antimicrobial-Resistant Gram-Negative Infections (30.07.2026, idsociety.org; Dosierungstabelle nur als Bild, Dosen daher nicht nachgeprüft), Zusammenfassungen Contagion Live/Guideline Central.
+- **E. cloacae (AmpC-E):** Aussagen zu Cefepim, Ceftriaxon-Vermeidung und Pip/Tazo bestätigt; Schwellenwert klargestellt (CLSI ≤8 µg/mL vs. EUCAST ≤4 mg/L).
+- **S. maltophilia:** Cefiderocol-Monotherapie als bevorzugt bestätigt; Evidenzlage (präklinisch) vermerkt.
+- Nicht nachprüfbar: Dosen der Guidance-Tabelle 1; Staphylokokken-/Streptokokken-Dosen stammen aus PIF und Buch (Kap. 11.13), nicht aus der Literatursuche.
