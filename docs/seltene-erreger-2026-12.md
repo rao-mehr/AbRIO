@@ -19,3 +19,7 @@
 
 ## Was nicht geprüft wurde
 Dosen der Gram-negativ-, Gram-positiv-, Pilz- und NTM-Zeilen außer M. ulcerans (WHO) und der Candida-/Aspergillus-Standardregime (IDSA 2016) stammen aus Standardschemata und wurden nicht am Primärtext je Erreger geprüft. Vor klinischer Nutzung am Original verifizieren.
+
+## Nachtrag (v2026.12.25.12): Quellenprüfung Exserohilum/Mucorales
+- **Exserohilum:** Voriconazol 6 mg/kg alle 12 h als CDC-Empfehlung im Ausbruch 2012 bestätigt (hochdosiert; Kombination mit liposomalem AmB anfangs verbreitet, später bei Patienten ohne ZNS-Beteiligung auf Monotherapie reduziert). Frühere Entwurfsdosis (6 mg/kg Tag 1, dann 4 mg/kg) ersetzt. AmB-Dosis und Therapiedauer nicht verifiziert – bleibt Entwurf.
+- **Weitere Mucorales:** Label Leitlinie (ECMM/MSG 2019: liposomales AmB hochdosiert stark empfohlen, Isavuconazol/Posaconazol mäßig, Chirurgie stark). Dosen unverändert vom bestehenden Mucor/Rhizopus-Eintrag übernommen und hier nicht neu am Volltext geprüft; Besonderheiten einzelner Gattungen (z. B. Cunninghamella) nicht belegt.
