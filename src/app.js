@@ -11,7 +11,7 @@ catch(dbErr){
     +'</div>';
   return;
 }
-var GCSETS={"light": {"Gram-positiv": "#AF52DE", "Gram-negativ": "#0A84FF", "Anaerobier": "#8E8E93", "Atypisch": "#FF9500", "Mykobakterien": "#FF3B30", "Pilze": "#FF375F", "Multiresistenz-Kategorien": "#FF6B22", "Kulturnegativ": "#32ADE6"}, "dark": {"Gram-positiv": "#BF5AF2", "Gram-negativ": "#0A84FF", "Anaerobier": "#98989D", "Atypisch": "#FF9F0A", "Mykobakterien": "#FF453A", "Pilze": "#FF375F", "Multiresistenz-Kategorien": "#FF9F0A", "Kulturnegativ": "#64D2FF"}};
+var GCSETS={"light": {"Gram-positiv": "#8E3BB8", "Gram-negativ": "#0057B8", "Anaerobier": "#636366", "Atypisch": "#A35200", "Mykobakterien": "#D70015", "Pilze": "#C4003F", "Multiresistenz-Kategorien": "#B34700", "Kulturnegativ": "#00689A"}, "dark": {"Gram-positiv": "#D08BFF", "Gram-negativ": "#5CAEFF", "Anaerobier": "#98989D", "Atypisch": "#FF9F0A", "Mykobakterien": "#FF453A", "Pilze": "#FF375F", "Multiresistenz-Kategorien": "#FF9F0A", "Kulturnegativ": "#64D2FF"}};
 /* ---------- Einstellungen (localStorage, pro Gerät) ---------- */
 var SETDEF={theme:'auto',font:'1',start:'suche',syn:'PJI',vanco:'auc',ebjis:'orig',unit:'mgdl'};
 var SET={};(function(){var s={};try{s=JSON.parse(localStorage.getItem('ari_settings')||'{}')||{};}catch(e){s={};}
@@ -28,12 +28,12 @@ var RESERVE=['quinupristin','dalfopristin','colistin','tigecyclin','cefiderocol'
 var RENAL=['vancomycin','teicoplanin','gentamicin','tobramycin','amikacin','streptomycin','kanamycin','meropenem','imipenem','ertapenem','piperacillin','cefepim','ceftazidim','cefazolin','cefuroxim','ampicillin','amoxicillin','penicillin g','fluconazol','flucytosin','ciprofloxacin','levofloxacin','tmp/smx','cotrimoxazol','trimethoprim','colistin','daptomycin','ethambutol','fosfomycin','aciclovir','ganciclovir','clarithromycin'];
 function isRenal(name){var n=name.toLowerCase();for(var i=0;i<RENAL.length;i++){if(n.indexOf(RENAL[i])>-1)return true;}return false;}
 function anyRenal(e){var all=(e.f||[]).concat(e.a||[]).concat(e.o||[]);for(var i=0;i<all.length;i++){if(isRenal(all[i][0]))return true;}return false;}
-function evLevel(e){ var EVM={'PIF':{t:'PIF-Protokoll',c:'var(--teal)'},'Leitlinie':{t:'Leitlinie',c:'var(--ok)'},'Fallserien':{t:'Fallserien',c:'var(--mid)'},'Fallbericht':{t:'Fallbericht',c:'var(--off)'},'Entwurf':{t:'Entwurf – PIF prüfen',c:'var(--bad)'}}; if(e.ev&&EVM[e.ev])return EVM[e.ev];
-  if(hasPif(e))return {t:'PIF-Protokoll',c:'var(--teal)'};
+function evLevel(e){ var EVM={'PIF':{t:'PIF-Protokoll',c:'var(--teal-tx)'},'Leitlinie':{t:'Leitlinie',c:'var(--ok-tx)'},'Fallserien':{t:'Fallserien',c:'var(--mid-tx)'},'Fallbericht':{t:'Fallbericht',c:'var(--off-tx)'},'Entwurf':{t:'Entwurf – PIF prüfen',c:'var(--bad-tx)'}}; if(e.ev&&EVM[e.ev])return EVM[e.ev];
+  if(hasPif(e))return {t:'PIF-Protokoll',c:'var(--teal-tx)'};
   var n=e.note||'';
-  if(/Fallbericht/i.test(n))return {t:'Fallbericht',c:'var(--off)'};
-  if(/Fallserien/i.test(n))return {t:'Fallserien',c:'var(--mid)'};
-  return {t:'Leitlinie',c:'var(--ok)'};
+  if(/Fallbericht/i.test(n))return {t:'Fallbericht',c:'var(--off-tx)'};
+  if(/Fallserien/i.test(n))return {t:'Fallserien',c:'var(--mid-tx)'};
+  return {t:'Leitlinie',c:'var(--ok-tx)'};
 }
 var RECENT=[];try{RECENT=JSON.parse(localStorage.getItem('ari_recent')||'[]');}catch(e){RECENT=[];}
 var FAV=[];try{FAV=JSON.parse(localStorage.getItem('ari_fav')||'[]');}catch(e){FAV=[];}
