@@ -290,13 +290,15 @@ function filtSummary(){var p=[];
   if(FILT.dair)p.push({moeglich:'möglich',dtt:'DTT',wechsel:'Wechsel'}[FILT.dair]);
   if(FILT.rif)p.push('Rifampicin');if(FILT.pif)p.push('PIF');if(FILT.wu)p.push('Abklärung');if(FILT.mp)p.push('Meldepflicht');
   return p.join(' · ');}
+function dirSeg(a){return '<div class="dseg" role="tablist"><button data-d="erreger" class="'+(a==='erreger'?'on':'')+'" role="tab" aria-selected="'+(a==='erreger')+'">Erreger</button><button data-d="klassen" class="'+(a==='klassen'?'on':'')+'" role="tab" aria-selected="'+(a==='klassen')+'">Wirkstoffklassen</button></div>';}
+document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;if(b.dataset.d==='klassen')classes();else{FOPEN=false;browse();}window.scrollTo(0,0);});
 var COLL={};
 function browse(){LAST=browse;go('#/filter');
   var anyFilt=FILT.g||FILT.pji||FILT.dair||FILT.rif||FILT.pif||FILT.wu||FILT.mp;
   var items=DB.filter(passes);
   function tier(e){return (e.w||1)>=3?0:1;}
   items.sort(function(a,b){return tier(a)-tier(b)||GORDER.indexOf(a.g)-GORDER.indexOf(b.g)||(b.w||1)-(a.w||1)||a.n.localeCompare(b.n);});
-  var h='';
+  var h=dirSeg('erreger');
   if(FOPEN){
     h+='<div class="fbar">';
     h+='<div class="frow"><span class="frow-lbl">Gruppe</span><div class="fchips">'+fchip(!FILT.g,'Alle','g','');
@@ -370,7 +372,7 @@ function classes(){LAST=classes;setActiveTab('Klassen');go('#/klassen');
     main='<div class="kl-t">Suche: '+esc(q)+'</div>'+(results.length?results.map(function(r){return card(r.d,r.cls);}).join(''):'<div class="cls-empty">Keine Substanz gefunden.</div>');}
   else{main='<div class="kl-t">'+esc(arr[sel][0])+' <span>'+arr[sel][1].length+'</span></div>'+arr[sel][1].map(function(d){return card(d,'');}).join('');}
   var bar=CLSCMP.length?'<div class="kl-bar"><span>'+CLSCMP.length+' im Vergleich</span><button class="kl-bar-x" id="cmpClr">Leeren</button><button class="fdone" id="cmpGo"'+(CLSCMP.length<2?' disabled':'')+'>Vergleichen</button></div>':'';
-  document.getElementById('view').innerHTML='<input class="cls-search" id="clsq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Substanz oder Klasse suchen …" value="'+esc(CLSQ)+'">'
+  document.getElementById('view').innerHTML=dirSeg('klassen')+'<input class="cls-search" id="clsq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Substanz oder Klasse suchen …" value="'+esc(CLSQ)+'">'
     +'<div class="kl">'+side+'<div class="kl-main">'+main+'</div></div>'+bar;
   var inp=document.getElementById('clsq');
   inp.addEventListener('input',function(){CLSQ=inp.value;var pos=inp.selectionStart;classes();var el=document.getElementById('clsq');if(el){el.focus();el.selectionStart=el.selectionEnd=pos;}});
@@ -419,7 +421,7 @@ q.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefaul
 q.addEventListener('focus',function(){if(cur.length)ac.className='on';});
 document.addEventListener('click',function(e){if(!ac.contains(e.target)&&e.target!==q)ac.className='';});
 clr.addEventListener('click',function(){q.value='';clr.hidden=true;cur=[];ac.className='';q.focus();home();});
-function setActiveTab(n){['Suche','Filter','Klassen','Tools','Info','Einstellungen'].forEach(function(x){var t=document.getElementById('tab'+x);if(t)t.classList.toggle('on',x===n);});
+function setActiveTab(n){['Suche','Filter','Klassen','Tools','Info','Einstellungen'].forEach(function(x){var t=document.getElementById('tab'+x);if(t)t.classList.toggle('on',x===n||(x==='Filter'&&n==='Klassen'));});
   var sb=document.querySelector('.searchbox'),ks=document.getElementById('ksec');
   if(sb)sb.hidden=(n==='Klassen'||n==='Tools'||n==='Info'||n==='Einstellungen');
   if(ks)ks.hidden=(n!=='Klassen');
@@ -430,8 +432,7 @@ document.querySelectorAll('#ksec .stab').forEach(function(b){b.addEventListener(
   classes();
 });});
 document.getElementById('tabSuche').addEventListener('click',function(){home();window.scrollTo(0,1);});
-document.getElementById('tabFilter').addEventListener('click',function(){if(LAST===browse){FOPEN=!FOPEN;}else{FOPEN=false;}browse();window.scrollTo(0,1);});
-document.getElementById('tabKlassen').addEventListener('click',function(){classes();window.scrollTo(0,1);});
+document.getElementById('tabFilter').addEventListener('click',function(){if(LAST===browse){FOPEN=!FOPEN;}else if(LAST===classes){FOPEN=false;}else{FOPEN=false;}browse();window.scrollTo(0,1);});
 document.getElementById('tabTools').addEventListener('click',function(){tools();window.scrollTo(0,1);});
 document.getElementById('tabInfo').addEventListener('click',function(){info();window.scrollTo(0,1);});
 function setTheme(t){THEME=t;GC=GCSETS[t];document.documentElement.dataset.theme=t;

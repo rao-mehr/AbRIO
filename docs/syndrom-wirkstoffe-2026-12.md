@@ -36,3 +36,9 @@ Prüfung, ob CoNS, Acinetobacter, Enterobacter/Serratia und ESBL eigene Syndrom-
 - **ESBL (E. coli / Klebsiella):** ja. Die allgemeine Oral-Spalte enthielt Fosfomycin, Nitrofurantoin und Pivmecillinam (nur Zystitis) und wurde auch im Knochen-/Gelenk-Tab gezeigt. Neu: `lines` FRI/SA/SI mit Carbapenem (IDSA 2024: außerhalb des Harntrakts) und oralem Step-down nur mit TMP/SMX, Ciprofloxacin oder Levofloxacin bei nachgewiesener Sensibilität. **Extrapolation** der IDSA-Aussage auf Knochen/Gelenk, nicht aus dem Lehrbuch; Dosen von Ciprofloxacin analog PJI/E. coli, Levofloxacin und TMP/SMX Standarddosis (nicht an einer Quelle für Knochen belegt).
 - **`olabel`** bei ESBL und 3MRGN: weist darauf hin, dass Fosfomycin/Nitrofurantoin/Pivmecillinam nur bei HWI gelten (gilt auch im PJI-Tab).
 - **CoNS, Acinetobacter, Enterobacter, Serratia:** keine neuen Zeilen. Ihre allgemeinen Linien enthalten bereits keine Ceftriaxon-/HWI-Zuordnung, die im Knochen-Tab falsch wäre; das Lehrbuch gibt dafür keine abweichenden Wirkstoffe an. Serratia hat in der allgemeinen Zeile Ceftriaxon „wenn sensibel" – AmpC-Risiko dort nur gering bis mäßig; bei invasiver Knocheninfektion bleibt das eine offene Frage für die Freigabe.
+
+## UX-Prüfung Dezember 2026 (v2026.12.25.26)
+- **Kontrast (WCAG 2.1 AA, Textfarben auf Karte/Hintergrund):** hell 4,8-6,9:1, dunkel 4,7-11,3:1 – alle Textfarben ≥ 4,5:1. Dunkelmodus am knappsten: Blau (--alt) 4,66:1 und Rot (--bad-tx) 4,99:1 auf Karte. Keine Änderung nötig.
+- **Farbenblindheit:** Rot/Grün/Orange tragen immer ein Wort (ja/selten/nein, Meldepflicht-Ausrufezeichen, Evidenz-Text) – keine reine Farbcodierung. Gruppenpunkte (Gram+/Gram−) sind zusätzlich durch Gruppenköpfe benannt.
+- **Navigation:** Tabs Filter und Klassen zu „Verzeichnis“ zusammengelegt, Umschalter Erreger / Wirkstoffklassen. Alte Routen (#/filter, #/klassen) bleiben gültig.
+- **Datenstand:** Fußzeile auf jeder Seite (Datenstand, Version, Hinweis); Info-Tab auf 12/2026.
