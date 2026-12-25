@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "erreger.json"
 
-OPTIONAL = ["ev", "wu", "lk", "mp"]
+OPTIONAL = ["ev", "wu", "lk", "mp", "lines"]
 REQUIRED = ["n", "g", "impl", "route", "f", "a", "o", "olabel", "dur", "note",
             "pi", "pig", "syn", "syns", "w", "det"]
 PIG_KEYS = {"head", "iv", "bio", "oral", "surg", "dur", "cave", "extra"}
@@ -29,6 +29,7 @@ IMPL = {
     "rif": {"ja", "bedingt", "nein", "—"},
 }
 EV = {None, "PIF", "Leitlinie", "Fallserien", "Fallbericht", "Entwurf"}
+LINES_SYN = {"FRI", "SA", "SI"}  # syndromspezifische Wirkstoff-Linien (Feld "lines")
 MP_STATUS = {"ja", "bedingt"}  # Meldepflicht (Oesterreich): ja = gelistet, bedingt = nur unter Bedingung/Zuordnung pruefen
 
 
@@ -74,6 +75,19 @@ def main():
         if mp is not None:
             if not (isinstance(mp, dict) and set(mp) == {"s", "t"} and mp["s"] in MP_STATUS and isinstance(mp["t"], str) and mp["t"].strip()):
                 errors.append(f"{tag}: 'mp' braucht {{s: ja|bedingt, t: Rechtsgrundlage/Frist}}: {mp!r}")
+        lines = e.get("lines")
+        if lines is not None:
+            if not isinstance(lines, dict) or not lines or set(lines) - LINES_SYN:
+                errors.append(f"{tag}: 'lines' braucht Schluessel aus {sorted(LINES_SYN)}: {lines!r}")
+            else:
+                for syn_k, L in lines.items():
+                    if not isinstance(L, dict) or not (set(L) <= {"f", "a", "o", "olabel", "src", "note"}) or not str(L.get("src", "")).strip() or not any(k in L for k in ("f", "a", "o")):
+                        errors.append(f"{tag}: lines.{syn_k} braucht src und mind. eines von f/a/o: {sorted(L) if isinstance(L, dict) else L!r}")
+                        continue
+                    for key in ("f", "a", "o"):
+                        for item in L.get(key, []):
+                            if not (isinstance(item, list) and len(item) == 2 and all(isinstance(x, str) for x in item)):
+                                errors.append(f"{tag}: lines.{syn_k}.{key} enthaelt kein [Wirkstoff, Dosis]-Paar: {item!r}")
         if set(e.get("pig", {}).keys()) != PIG_KEYS:
             errors.append(f"{tag}: pig-Schluessel weichen ab: {sorted(e.get('pig', {}).keys())}")
         for key in ("f", "a", "o"):

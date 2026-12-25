@@ -1,0 +1,27 @@
+# Syndromspezifische Wirkstoff-Linien (Stand 25.12.2026)
+
+Neues optionales Feld `lines` in `data/erreger.json`: `lines.<FRI|SA|SI> = {src, f?, a?, o?, olabel?, note?}`.
+Ist im gewählten Syndrom-Tab ein Eintrag vorhanden, ersetzen `f`/`a`/`o` die allgemeinen Linien (fehlende Schlüssel fallen auf den allgemeinen Eintrag zurück); `src`/`note` erscheinen als Hinweisbox. PJI-Tab und Erreger ohne `lines` bleiben unverändert.
+
+## Befüllt: nur septische Arthritis (SA), Lehrbuch Tab. 16.8 (nach PIF SA v2)
+| Erreger | SA 1. Linie i.v. | Oral | Dauer |
+|---|---|---|---|
+| S. aureus (MSSA) | Flucloxacillin 4×2 g ± Fosfomycin 3×5 g | Cotrimoxazol 3×960 mg oder Levofloxacin + Rifampicin* | 4 Wo. |
+| S. aureus (MRSA) | Daptomycin 1×8 mg/kg (off-label) oder Vancomycin 2×15 mg/kg | analog oral, biofilmwirksam bei Fremdmaterial | 4 Wo. |
+| S. pyogenes / agalactiae / dysgalactiae | Penicillin G 4×5 Mio. IE oder Ceftriaxon 1×2 g | Amoxicillin 3×1 g oder Levofloxacin | 1–2 Wo.; 3–4 Wo. bei Komorbidität/langsamem Ansprechen |
+| E. faecalis | Ampicillin/Amoxicillin 4×2 g + Gentamicin; bei HLAR Ceftriaxon 2×2 g statt Gentamicin | Amoxicillin 3×1 g | 4 Wo. |
+| E. coli, K. pneumoniae (sensibel), P. mirabilis | Ceftriaxon 1×2 g oder Piperacillin/Tazobactam | Ciprofloxacin 2×750 mg | 4 Wo. |
+| P. aeruginosa | Piperacillin/Tazobactam 4×4,5 g, Meropenem 3×2 g oder Ceftazidim/Cefepim 3×2 g (2 Wo.); + Tobramycin nur bei Multiresistenz | Ciprofloxacin 2×750 mg | 4 Wo. |
+
+\* Rifampicin im nativen Gelenk nur an großen, lasttragenden Gelenken und nur, wenn in 12 Monaten keine Prothese geplant ist.
+
+## Bewusst nicht geändert
+- **FRI:** Lehrbuch 18.8 – „Abweichungen betreffen ausschließlich die Therapiedauer"; die Wirkstoffe folgen dem PJI-Schema. Die Staphylokokken-Abweichung (Flucloxacillin als PIF-Primärwahl) steht bereits im Hinweis.
+- **SI:** Lehrbuch 21.4 enthält keine erregerspezifische Wirkstofftabelle, nur Dauer und die längere i.v.-Phase (3–4 Wo.) bei GBS, S. dysgalactiae und Enterokokken – beides steht bereits im Syndrom-Hinweis.
+- **S. epidermidis/CoNS:** Tab. 16.8 nennt MSSE/MRSE, aber ohne Antibiogramm ist die Zuordnung zu Linie 1 oder 2 nicht sicher → keine Zeile.
+- **Acinetobacter:** Tab. 16.8 fasst mit Pseudomonas zusammen, Multiresistenz ist häufig → keine pauschale Zeile.
+- **N. gonorrhoeae, Candida, kulturnegativ:** bestehende Einträge decken Tab. 16.8 bereits ab.
+- Enterobacter/Serratia (AmpC) und ESBL-Bildner: Ceftriaxon-Linie nicht übertragbar.
+
+## Zur Freigabe
+Bitte prüfen: (1) Doseneinträge ohne Zahl (Levofloxacin p.o. bei Streptokokken/MSSA, „analog oral" bei MRSA) – im Buch nur so angegeben; (2) ob die Ceftriaxon-Linie für Enterobacterales auch bei K. oxytoca etc. gelten soll (derzeit nicht).
