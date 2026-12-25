@@ -16722,32 +16722,32 @@
   "f": [
    [
     "Ceftriaxon",
-    "2 g i.v. 1x/d (Dosis nicht belegt)"
+    "2 g i.v. 1x/d (Standarddosis laut Fachinformation, erregerspezifisch nicht belegt)"
    ],
    [
     "Ciprofloxacin",
-    "400 mg i.v. alle 8-12 h (Dosis nicht belegt)"
+    "400 mg i.v. alle 8-12 h (Standarddosis laut Fachinformation, erregerspezifisch nicht belegt)"
    ]
   ],
   "a": [
    [
     "Meropenem",
-    "1 g i.v. alle 8 h – bei Resistenz (Dosis nicht belegt)"
+    "1 g i.v. alle 8 h – bei Resistenz (Standarddosis laut Fachinformation, erregerspezifisch nicht belegt)"
    ]
   ],
   "o": [
    [
     "Ciprofloxacin",
-    "500-750 mg p.o. alle 12 h (Dosis nicht belegt)"
+    "500-750 mg p.o. alle 12 h (Standarddosis laut Fachinformation, erregerspezifisch nicht belegt)"
    ],
    [
     "TMP/SMX",
-    "160/800 mg p.o. alle 12 h (Dosis nicht belegt)"
+    "160/800 mg p.o. alle 12 h (Standarddosis laut Fachinformation, erregerspezifisch nicht belegt)"
    ]
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Weichteil/Gelenk 2-4 Wochen, Knochen 6 Wochen (Entwurf, Fallberichte)",
-  "note": "Wasser-/Tierassoziierte Enterobacterales/Vibrionaceae: Edwardsiella tarda (Reptilien, Fisch, Süßwasser; Weichteil/Gasbildung), Plesiomonas shigelloides (Süßwasser, Reiseanamnese; Ampicillin-resistent). Meist gut empfindlich für Ceftriaxon, Fluorchinolone, TMP/SMX. Osteoartikulär Einzelfälle. Bakteriämie meist hepatobiliär (Cholangitis, Leberabszess), häufig bei Leberzirrhose/Malignom; 30-Tage-Letalität 12 %, 90-Tage 27 % (Serie Japan, EID 2019). Neonatal: Ceftriaxon-Versagen bei ZNS-Abszessen, Wechsel auf Meropenem + TMP/SMX berichtet. Plesiomonas: keine Quelle geprüft. Plesiomonas: intrinsische Ampicillin-Resistenz, sonst gegen mehrere Klassen empfindlich (Scoping-Review 2026). Bei E. tarda ist Chinolon- und TMP/SMX-Resistenz im Einzelfall beschrieben – Antibiogramm abwarten. Alle Dosen dieses Eintrags sind nicht an einer Primärquelle belegt – Therapie nach Antibiogramm und mit Infektiologie. Empfindlichkeit laut Bugs & Drugs: meist empfindlich gegen Ampicillin, Cephalosporine, Aminoglykoside, Chinolone, Tetrazykline und TMP/SMX, resistent gegen Colistin; Ampicillin empirisch nicht empfohlen (häufige Mischinfektion mit Aeromonas/Shewanella).",
+  "note": "Wasser-/Tierassoziierte Enterobacterales/Vibrionaceae: Edwardsiella tarda (Reptilien, Fisch, Süßwasser; Weichteil/Gasbildung), Plesiomonas shigelloides (Süßwasser, Reiseanamnese; Ampicillin-resistent). Meist gut empfindlich für Ceftriaxon, Fluorchinolone, TMP/SMX. Osteoartikulär Einzelfälle. Bakteriämie meist hepatobiliär (Cholangitis, Leberabszess), häufig bei Leberzirrhose/Malignom; 30-Tage-Letalität 12 %, 90-Tage 27 % (Serie Japan, EID 2019). Neonatal: Ceftriaxon-Versagen bei ZNS-Abszessen, Wechsel auf Meropenem + TMP/SMX berichtet. Plesiomonas: keine Quelle geprüft. Plesiomonas: intrinsische Ampicillin-Resistenz, sonst gegen mehrere Klassen empfindlich (Scoping-Review 2026). Bei E. tarda ist Chinolon- und TMP/SMX-Resistenz im Einzelfall beschrieben – Antibiogramm abwarten. Alle Dosen dieses Eintrags sind Standarddosen laut Fachinformation, erregerspezifisch an keiner Primärquelle belegt – Therapie nach Antibiogramm und mit Infektiologie. Empfindlichkeit laut Bugs & Drugs: meist empfindlich gegen Ampicillin, Cephalosporine, Aminoglykoside, Chinolone, Tetrazykline und TMP/SMX, resistent gegen Colistin; Ampicillin empirisch nicht empfohlen (häufige Mischinfektion mit Aeromonas/Shewanella).",
   "pi": "",
   "pig": {
    "head": "Wasser-/Tier-Exposition",
@@ -17262,13 +17262,13 @@
   "f": [
    [
     "Meropenem",
-    "1-2 g i.v. alle 8 h (Dosis nicht belegt; Isolate in Fallberichten meropenemempfindlich) – nach Antibiogramm"
+    "1-2 g i.v. alle 8 h (Standarddosis laut Fachinformation, erregerspezifisch nicht belegt; Isolate in Fallberichten meropenemempfindlich) – nach Antibiogramm"
    ]
   ],
   "a": [
    [
     "Ceftazidim",
-    "2 g i.v. alle 8 h – nur bei dokumentierter Empfindlichkeit (Fallbericht: Isolate intermediär, MHK 16 mg/L; Dosis nicht belegt)"
+    "2 g i.v. alle 8 h – nur bei dokumentierter Empfindlichkeit (Fallbericht: Isolate intermediär, MHK 16 mg/L; Standarddosis, erregerspezifisch nicht belegt)"
    ],
    [
     "TMP/SMX",
@@ -17276,7 +17276,7 @@
    ],
    [
     "Piperacillin/Tazobactam oder Ciprofloxacin",
-    "nach Antibiogramm (in der Kinderserie bei B. gladioli häufig empfindlich; Dosen nicht belegt)"
+    "nach Antibiogramm (in der Kinderserie bei B. gladioli häufig empfindlich; Standarddosen, erregerspezifisch nicht belegt)"
    ]
   ],
   "o": [
@@ -18165,7 +18165,7 @@
    ],
    [
     "Meropenem",
-    "1 g i.v. alle 8 h (Dosis nicht belegt)"
+    "1 g i.v. alle 8 h (Standarddosis laut Fachinformation, erregerspezifisch nicht belegt)"
    ]
   ],
   "o": [
@@ -18175,7 +18175,7 @@
    ],
    [
     "Doxycyclin",
-    "100 mg p.o. alle 12 h – nur nach Antibiogramm, nicht belegt"
+    "100 mg p.o. alle 12 h – nur nach Antibiogramm (Standarddosis laut Fachinformation, erregerspezifisch nicht belegt)"
    ]
   ],
   "olabel": "nach Antibiogramm",
@@ -18771,7 +18771,7 @@
   ],
   "olabel": "Spiegelkontrolle; lange Therapie",
   "dur": "Spinal/paraspinal: Monate (Ausbruchskohorten), Dauer nach Bildgebung/Klinik – nicht belegt (Entwurf)",
-  "note": "Pilzkontaminierte Methylprednisolon-Injektionen (USA 2012): Meningitis, Wirbelsäulen-/paraspinale Abszesse, Arthritis. Dematiaceous Schimmelpilz (Exserohilum), Voriconazol als Mittel der Wahl, anfangs oft mit liposomalem AmB kombiniert (später bei Patienten ohne ZNS-Beteiligung auf Voriconazol-Monotherapie reduziert); Débridement bei Abszess. Heute sehr selten (Kontaminationsausbruch).",
+  "note": "Pilzkontaminierte Methylprednisolon-Injektionen (USA 2012): Meningitis, Wirbelsäulen-/paraspinale Abszesse, Arthritis. Dematiaceous Schimmelpilz (Exserohilum), Voriconazol als Mittel der Wahl, anfangs oft mit liposomalem AmB kombiniert (später bei Patienten ohne ZNS-Beteiligung auf Voriconazol-Monotherapie reduziert); Débridement bei Abszess. Heute sehr selten (Kontaminationsausbruch). Ausbruch 2012 (Kainer, NEJM): 66 Fälle in Tennessee, Voriconazol bei 92 %, zusätzlich liposomales Amphotericin B bei 53 %, Letalität 12 % (7 von 8 Todesfällen mit Schlaganfall); Übersicht 2013: Voriconazol 6 mg/kg alle 12 h, danach liposomales Amphotericin B. Dosis von L-AmB und Dauer bleiben ohne Quelle.",
   "pi": "",
   "pig": {
    "head": "Exserohilum – Injektionsausbruch",
