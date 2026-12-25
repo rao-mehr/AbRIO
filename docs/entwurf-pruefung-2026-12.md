@@ -13,3 +13,12 @@ Gelesen wurden die Primärquellen bzw. deren offizielle Tabellen; nicht gelesen 
 - ECMM/ISHAM/ASM 2025: Anhang S. 126–136 (Knochen/Gelenk) lesen, bevor das Label bei C. parapsilosis fällt.
 - Dosis von Amoxicillin/Clavulansäure für die Rotz-Eradikation aus der Originaltabelle des HHS-Workshops nachtragen.
 - Nicht-toxigene C. diphtheriae (Endokarditis, Knochen): Fallserien/ESCMID-Quelle suchen.
+
+
+## Nachtrag 2026-12-25: C. parapsilosis
+
+- ECMM/ISHAM/ASM 2025 (Lancet Infect Dis 25(5):e280): Der Hauptartikel enthält keine Knochen-/Gelenkempfehlung; der Anhang (S. 126-136) ist online nicht frei zugänglich und wurde **nicht** gelesen.
+- Die Kernaussage ist aber über die Lancet-ID-Korrespondenz (Mai 2025, "Navigating treatment duration in osteoarticular Candida infections") belegt: Leitlinie empfiehlt osteoartikulär 6-12 Monate systemisch, Erstlinie liposomales Amphotericin B oder Echinocandin, danach Fluconazol; Individualisierung laut Anhang S. 129. Die Korrespondenz (PJI-Kohorte, n=269) kritisiert die lange Dauer.
+- IDSA 2016 bestätigt unabhängig: Osteomyelitis Fluconazol 400 mg 6-12 Mo.; septische Arthritis ≥6 Wochen; Prothese nicht entfernbar -> Dauersuppression mit Fluconazol.
+- Korrektur: "mind. 3 Mo. nach Prothesenwechsel" stammt aus PIF v11, nicht aus ECMM (war in pig.dur falsch zugeordnet). Dauer-Texte neu zugeordnet.
+- Label Entwurf -> Leitlinie (Medikamente/Dauer stimmen mit IDSA 2016 + ECMM 2025 überein). Die PIF-v11-Dosen selbst wurden am PIF-Original nicht geprüft.
