@@ -251,8 +251,10 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
   var evl=evLevel(e),evk=(e.ev&&EVT[e.ev])?e.ev:'PIF';
   var nb=[];[['1. Linie',LF],['2. Linie',LA],['Oral',LO]].forEach(function(g){(g[1]||[]).forEach(function(x){if(x&&x[1]&&String(x[1]).indexOf('nicht belegt')>-1)nb.push(g[0]+': '+x[0]);});});
   var srcBox='<details class="qsrc"><summary>Quelle &amp; Evidenz · <b style="color:'+evl.c+'">'+esc(evl.t)+'</b>'+(nb.length?' · <span class="qsrc-w">'+nb.length+'× nicht erregerspezifisch belegt</span>':'')+'</summary><div class="qsrc-b">'+esc(EVT[evk])+(nb.length?'<ul class="blist">'+nb.map(function(x){return '<li>'+esc(x)+' – ohne erregerspezifische Quelle</li>';}).join('')+'</ul>':'')+'</div></details>';
+  var stk='';if(LF&&LF.length){var _d=LF[0],_o=(LO&&LO.length)?LO[0]:null;function _sh(t){return String(t||'').split(/ [-–(]| alle /)[0];}
+    stk='<div class="qa-sticky" id="qaSticky" hidden><span><b>1. Wahl</b> '+esc(_d[0])+(_d[1]?' '+esc(_sh(_d[1])):'')+'</span>'+(_o?'<span>Oral '+esc(_o[0])+'</span>':'')+((e.impl.pji!=='nein'&&e.impl.rif&&e.impl.rif!=='—')?'<span>Rif '+esc(e.impl.rif)+'</span>':'')+'</div>';}
   var slNote=SL?'<div class="pi-flag"><b>'+esc(SYND[CSYN].label)+'-spezifische Wirkstoffe:</b> '+esc(SL.src||'')+(SL.note?'<br>'+esc(SL.note):'')+'</div>':'';
-  h+='<div class="body">'+qa+srcBox+piPanel(e,CSYN)+slNote+'<div class="cols">'+col('1. LINIE · '+((e.route||'ERSTLINIE I.V.').replace(/^ERSTLINIE\s*/i,'')||'I.V.'),'var(--teal)',LF,'')+col('2. LINIE · ALTERNATIVEN','var(--alt)',LA,'')+col('ORAL · STEP-DOWN','var(--oral)',LO,SL?(SL.olabel||''):e.olabel)+'</div>';
+  h+='<div class="body">'+stk+qa+srcBox+piPanel(e,CSYN)+slNote+'<div class="cols">'+col('1. LINIE · '+((e.route||'ERSTLINIE I.V.').replace(/^ERSTLINIE\s*/i,'')||'I.V.'),'var(--teal)',LF,'')+col('2. LINIE · ALTERNATIVEN','var(--alt)',LA,'')+col('ORAL · STEP-DOWN','var(--oral)',LO,SL?(SL.olabel||''):e.olabel)+'</div>';
   if(anyRenal(e))h+='<div class="renal-note"><span class="tag tag-ren">Niere</span> Dosis/Intervall nach GFR anpassen (v.a. Vancomycin – '+(SET.vanco==='tal'?'Talspiegel 15–20 µg/ml':'AUC 400–600 mg·h/l')+', Aminoglykoside, Carbapeneme, Azole).</div>';
   if(e.dur){var db=bulletList(e.dur);
     h+='<details class="fold"><summary>Therapiedauer</summary><div class="fold-b">'+(e.syn[CSYN]?'<span class="dur-cur">'+esc(e.syn[CSYN])+'</span>':'')+(db||'<span class="dur-txt">'+esc(e.dur)+'</span>')+'</div></details>';}
@@ -263,6 +265,10 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
   h+='</div></div>'+cmpBar();
   var v=document.getElementById('view');v.innerHTML=h;
   var bb=document.getElementById('backBtn');if(bb)bb.addEventListener('click',goBack);
+  if(QAO){QAO.disconnect();QAO=null;}
+  var _qa=v.querySelector('.qa'),_st=document.getElementById('qaSticky');
+  if(_qa&&_st&&window.IntersectionObserver){QAO=new IntersectionObserver(function(en){var gone=!en[0].isIntersecting&&en[0].boundingClientRect.top<0;
+      if(gone){var hd=document.getElementById('hdr');_st.style.top=(hd?Math.round(hd.getBoundingClientRect().bottom):0)+'px';}_st.hidden=!gone;},{threshold:0});QAO.observe(_qa);}
   var cb=document.getElementById('cmpBtn');if(cb)cb.addEventListener('click',function(){var k=ECMP.indexOf(e.n);if(k>-1)ECMP.splice(k,1);else{if(ECMP.length>=3)ECMP.shift();ECMP.push(e.n);}detail(e,CSYN);});
   var ecg=document.getElementById('ecGo');if(ecg)ecg.addEventListener('click',compareE);var ecc=document.getElementById('ecClr');if(ecc)ecc.addEventListener('click',function(){ECMP=[];detail(e,CSYN);});
   var fb=document.getElementById('favBtn');if(fb)fb.addEventListener('click',function(){toggleFav(e.n);var on=isFav(e.n);fb.setAttribute('aria-pressed',on);fb.setAttribute('aria-label',on?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen');});
@@ -388,7 +394,7 @@ function classes(){LAST=classes;setActiveTab('Klassen');go('#/klassen');
   var cc=document.getElementById('cmpClr');if(cc)cc.addEventListener('click',function(){CLSCMP=[];classes();});
   var cg=document.getElementById('cmpGo');if(cg)cg.addEventListener('click',compare);
 }
-var ECMP=[];
+var ECMP=[],QAO=null;
 function cmpBar(){return ECMP.length?'<div class="kl-bar" id="ecBar"><span>'+ECMP.length+' im Vergleich</span><button class="kl-bar-x" id="ecClr">Leeren</button><button class="fdone" id="ecGo"'+(ECMP.length<2?' disabled':'')+'>Vergleichen</button></div>':'';}
 function compareE(){LAST=compareE;go('#/vergleich');
   var items=ECMP.map(function(nm){return DB.filter(function(x){return x.n===nm;})[0];}).filter(Boolean);
