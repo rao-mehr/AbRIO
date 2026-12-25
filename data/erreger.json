@@ -13308,7 +13308,7 @@
   ],
   "olabel": "als Kombination",
   "dur": "lang (mind. 12 Monate), bis Immunrekonstitution",
-  "note": "Braucht EISEN/HÄMIN zum Wachstum - im Labor ausdrücklich anfordern (sonst KULTURNEGATIV!), Wachstum bei 30-32°C. V.a. Immunsupprimierte (Transplant, HIV, Anti-TNF): Haut, Gelenke, Tenosynovitis, Knochen, disseminiert. Evidenz: Fallserien.",
+  "note": "Braucht EISEN/HÄMIN zum Wachstum - im Labor ausdrücklich anfordern (sonst KULTURNEGATIV!), Wachstum bei 30-32°C. V.a. Immunsupprimierte (Transplant, HIV, Anti-TNF): Haut, Gelenke, Tenosynovitis, Knochen, disseminiert. Evidenz: Fallserien. ATS/IDSA 2007: Isolate meist empfindlich für Erstlinien-Antituberkulotika außer Ethambutol sowie Clarithromycin und Sulfonamide; disseminiert: Clarithromycin, Rifampicin, Rifabutin, Ciprofloxacin berichtet wirksam; Lymphadenitis bei Immunkompetenten: Exzision allein meist ausreichend.",
   "wu": "Labor auf hämin-supplementierte Kultur bei 30-32°C hinweisen (sonst übersehen!). Immunstatus abklären. Referenzlabor.",
   "syns": [
    "haemophilum",
@@ -13333,7 +13333,8 @@
   },
   "pi": "",
   "w": 1,
-  "lk": "myko"
+  "lk": "myko",
+  "ev": "Fallserien"
  },
  {
   "n": "Mycobacterium terrae complex (Tenosynovitis der Hand)",
@@ -15957,38 +15958,46 @@
   "route": "ERSTLINIE (Mehrfachkombination)",
   "f": [
    [
-    "Makrolid + Rifampicin + Ethambutol",
-    "Azithromycin 250-500 mg bzw. Clarithromycin 500 mg alle 12 h + Rifampicin 600 mg 1x/d + Ethambutol 15 mg/kg 1x/d – M. malmoense; M. szulgai analog; Antibiogramm"
+    "M. malmoense",
+    "Isoniazid + Rifampicin + Ethambutol ± Makrolid/Fluorchinolon (ATS/IDSA 2007: Kombinationen mit teilweiser mikrobiologischer Besserung; keine Dosen/Dauer genannt – Standarddosen, nach Antibiogramm)"
+   ],
+   [
+    "M. szulgai",
+    "3-4 Wirkstoffe einer antituberkulösen Kombination nach Antibiogramm (ATS/IDSA 2007)"
+   ],
+   [
+    "M. simiae",
+    "Clarithromycin + Moxifloxacin + TMP/SMX (ATS/IDSA 2007: 'kann erfolgreich sein'; Clarithromycin 500 mg alle 12 h, Moxifloxacin 400 mg 1x/d, TMP/SMX 160/800 mg alle 12 h = Standarddosen); oft multiresistent"
    ]
   ],
   "a": [
    [
-    "Moxifloxacin / Amikacin i.v. / Clofazimin",
-    "anstelle einzelner Komponenten nach Antibiogramm (ATS/ERS/ESCMID/IDSA 2020, pulmonal)"
+    "Amikacin / Clofazimin / Linezolid",
+    "nur nach Antibiogramm und mit Mykobakteriologen – keine Leitlinienempfehlung für diese Arten"
    ]
   ],
   "o": [
    [
-    "Makrolid + Rifampicin + Ethambutol",
-    "oral wie oben"
+    "Kombination wie links",
+    "oral nach Antibiogramm; Isoniazid/Rifampicin/Ethambutol für M. malmoense, Clarithromycin + Moxifloxacin + TMP/SMX für M. simiae"
    ]
   ],
   "olabel": "Antibiogramm und Mehrfachkombination obligat; M. simiae oft multiresistent – Infektiologie",
-  "dur": "Pulmonal: 12 Monate nach Kulturkonversion (Konsens 2020); Knochen/Gelenk/Implantat: ≥12 Monate + chirurgisches Debridement, kaum Daten",
-  "note": "Seltene NTM-Arten (M. malmoense v. a. Nordeuropa, M. szulgai ähnlich M. tuberculosis, M. simiae oft multiresistent). Skelettbefall nur in Einzelfällen; die Leitlinien betreffen Lungenerkrankung, Übertragung auf Knochen/Gelenk ist Extrapolation.",
+  "dur": "M. szulgai extrapulmonal 4-6 Monate (ATS/IDSA 2007), pulmonal 12 Monate Kultur-negativ; für M. malmoense und M. simiae keine Dauer angegeben; Knochen/Gelenk/Implantat: keine Daten – individuell mit Débridement",
+  "note": "Seltene NTM-Arten (M. malmoense v. a. Nordeuropa, M. szulgai ähnlich M. tuberculosis, M. simiae oft multiresistent). Skelettbefall nur in Einzelfällen. Grundlage ist die ATS/IDSA-Stellungnahme 2007 (artspezifische Abschnitte ohne Dosen); die Leitlinie 2020 (MAC, M. kansasii, M. xenopi, M. abscessus) behandelt diese Arten nicht.",
   "pi": "",
   "pig": {
    "head": "Seltene langsam wachsende NTM – Implantat/Knochen",
    "iv": [],
    "bio": [],
    "oral": [
-    "Makrolid + Rifampicin + Ethambutol nach Antibiogramm"
+    "M. malmoense: INH + Rifampicin + Ethambutol ± Makrolid/FQ; M. simiae: Clarithromycin + Moxifloxacin + TMP/SMX – nach Antibiogramm"
    ],
    "surg": [
     "Chirurgisches Debridement/Implantatentfernung bevorzugt (Biofilm)"
    ],
    "dur": [
-    "≥12 Monate (Extrapolation aus Lungenleitlinie)"
+    "M. szulgai extrapulmonal 4-6 Monate; sonst nicht etabliert"
    ],
    "cave": [],
    "extra": []
@@ -16032,38 +16041,42 @@
   "route": "ERSTLINIE (Kombination + Chirurgie)",
   "f": [
    [
-    "Clarithromycin + Ethambutol + Rifabutin",
-    "Clarithromycin 500 mg alle 12 h + Ethambutol 15 mg/kg 1x/d + Rifabutin 300 mg 1x/d (M. genavense, meist Immunsupprimierte; ggf. + Amikacin)"
+    "M. genavense",
+    "Clarithromycin-haltige Mehrfachkombination (ATS/IDSA 2007: wirksamer als Regime ohne Clarithromycin), z. B. + Rifabutin ± Amikacin/Fluorchinolon; Ethambutol nur begrenzt aktiv; Clarithromycin 500 mg alle 12 h, Rifabutin 300 mg 1x/d (Standarddosen)"
+   ],
+   [
+    "M. scrofulaceum",
+    "Therapie kontrovers (ATS/IDSA 2007); Empfindlichkeitstestung bestätigter Isolate; bei Lymphadenitis chirurgische Exzision (analog MAC-Lymphadenitis, Heilungsrate >90 %)"
    ]
   ],
   "a": [
    [
     "Chirurgische Exzision",
-    "M. scrofulaceum (Lymphadenitis): komplette Exzision ist Therapie der Wahl, Makrolid-Kombination bei Residuen/Rezidiv"
+    "bei Lymphadenitis; Makrolid-Kombination bei ausgedehntem Befund oder Residuen nach Antibiogramm"
    ]
   ],
   "o": [
    [
-    "Clarithromycin + Ethambutol + Rifabutin",
-    "oral wie oben"
+    "Clarithromycin + Rifabutin (± Fluorchinolon)",
+    "oral nach Antibiogramm; Ethambutol nur eingeschränkt wirksam (M. genavense)"
    ]
   ],
   "olabel": "Antibiogramm; M. genavense wächst nur auf speziellen Medien/PCR",
-  "dur": "M. genavense: mehrere Monate bis Jahre, solange Immunsuppression; M. scrofulaceum: Exzision, Antibiotika individuell",
-  "note": "Sehr seltene NTM; M. genavense v. a. bei AIDS/Transplantation, in-vitro-Empfindlichkeit schwer testbar (Wachstumsbedürfnisse). Knochen/Gelenk-Einzelfälle. Therapieangaben beruhen auf Fallberichten und Expertenempfehlungen (ATS/IDSA 2007).",
+  "dur": "M. genavense disseminiert: Dauer wie disseminierte MAC-Infektion (ATS/IDSA 2007), solange Immunsuppression; M. scrofulaceum: Exzision, Antibiotika individuell",
+  "note": "Sehr seltene NTM; M. genavense v. a. bei AIDS/Transplantation, in-vitro-Empfindlichkeit schwer testbar (Wachstumsbedürfnisse). Knochen/Gelenk nur Einzelfälle. Grundlage: ATS/IDSA 2007 (ohne Dosen) und Fallberichte.",
   "pi": "",
   "pig": {
    "head": "Seltene NTM – Fallberichte",
    "iv": [],
    "bio": [],
    "oral": [
-    "Clarithromycin + Ethambutol + Rifabutin"
+    "Clarithromycin + Rifabutin (± Fluorchinolon) nach Antibiogramm"
    ],
    "surg": [
     "M. scrofulaceum: komplette Exzision"
    ],
    "dur": [
-    "Individuell, M. genavense solange Immunsuppression"
+    "M. genavense: wie disseminierte MAC; M. scrofulaceum: Exzision"
    ],
    "cave": [],
    "extra": []
@@ -16102,7 +16115,7 @@
   "f": [
    [
     "Amikacin + Clarithromycin",
-    "Amikacin 15 mg/kg i.v. 1x/d + Clarithromycin 500 mg alle 12 h – nach Antibiogramm"
+    "Amikacin 15 mg/kg i.v. 1x/d + Clarithromycin 500 mg alle 12 h – nach Antibiogramm (ATS/IDSA 2007: M. mucogenicum empfindlich für Aminoglykoside, Cefoxitin, Clarithromycin, Tetracycline, Chinolone, TMP/SMX, Imipenem; keine Dosen/Dauer genannt)"
    ]
   ],
   "a": [
@@ -16130,8 +16143,8 @@
    ]
   ],
   "olabel": "Antibiogramm obligat",
-  "dur": "Katheter-assoziiert 2-4 Wochen nach Entfernung; Haut/Weichteil 4-6 Monate; Knochen/Implantat ≥6 Monate",
-  "note": "Rapid-growing Mycobacteria, Wasser/Leitungswasser-Reservoir; meist leichter behandelbar als M. abscessus (M. mucogenicum meist sensibel auf Amikacin, Clarithromycin, Doxycyclin, Fluorchinolone, TMP/SMX). Fremdmaterial/Katheter entfernen.",
+  "dur": "Keine artspezifische Dauer in der Leitlinie; RGM-Knochenbefall 6 Monate (ATS/IDSA 2007 für M. abscessus/chelonae/fortuitum), Katheter: Entfernung und kürzere Therapie nach Verlauf (nicht belegt)",
+  "note": "Rapid-growing Mycobacteria, Wasser/Leitungswasser-Reservoir; meist leichter behandelbar als M. abscessus (ATS/IDSA 2007: M. mucogenicum empfindlich für Aminoglykoside, Cefoxitin, Clarithromycin, Tetracycline, Chinolone, TMP/SMX, Imipenem). M. peregrinum gehört zur Fortuitum-Gruppe – Makrolid nur nach Resistenztestung (erm-Induktion bei M. fortuitum-Gruppe, für M. peregrinum hier nicht belegt). Fremdmaterial/Katheter entfernen.",
   "pi": "",
   "pig": {
    "head": "RGM – Katheter/Implantat",
@@ -16146,7 +16159,7 @@
     "Implantatentfernung bevorzugt"
    ],
    "dur": [
-    "Knochen/Implantat ≥6 Monate"
+    "Knochen/Implantat ≥6 Monate (RGM-Analogie)"
    ],
    "cave": [],
    "extra": []
@@ -18352,25 +18365,25 @@
   "route": "ERSTLINIE (nur bei echter Infektion)",
   "f": [
    [
-    "Clarithromycin + Rifampicin + Ethambutol",
-    "Clarithromycin 500 mg alle 12 h + Rifampicin 600 mg 1x/d + Ethambutol 15 mg/kg 1x/d (analog MAC; Entwurf, nach Antibiogramm)"
+    "Kein empfohlenes Regime",
+    "ATS/IDSA 2007: M. gordonae meist apathogener Kontaminant; in vitro am häufigsten aktiv: Ethambutol, Rifabutin, Clarithromycin, Linezolid, Fluorchinolone – Therapie nur bei gesicherter Infektion, nach Antibiogramm"
    ]
   ],
   "a": [
    [
-    "Moxifloxacin oder Linezolid",
-    "nach Antibiogramm, mit Mykobakteriologen"
+    "Mykobakteriologen/Infektiologie",
+    "für M. flavescens, M. lentiflavum und M. celatum keine Therapieangaben in der ATS/IDSA-Stellungnahme 2007 (hier nicht belegt)"
    ]
   ],
   "o": [
    [
-    "Clarithromycin + Ethambutol",
-    "oral nach Antibiogramm"
+    "Nach Antibiogramm",
+    "z. B. Clarithromycin + Ethambutol (± Rifabutin) – nur bei gesicherter Infektion"
    ]
   ],
   "olabel": "Echte Infektion selten; Antibiogramm zwingend",
-  "dur": "Mind. 12 Monate nach Kulturkonversion bei nachgewiesener Infektion (ATS/IDSA 2020 Extrapolation)",
-  "note": "M. gordonae ist die häufigste Leitungswasser-Kontamination; echte Knochen-/Gelenkinfektion extrem selten (Immunsuppression, Fremdmaterial). Vor Therapie klinische Relevanz klären (mehrere Proben, histologisches Korrelat). M. celatum und M. lentiflavum ähneln MAC.",
+  "dur": "Nicht etabliert (keine Leitlinienangabe); bei gesicherter Infektion individuell",
+  "note": "M. gordonae ist die häufigste Leitungswasser-Kontamination; echte Knochen-/Gelenkinfektion extrem selten (Immunsuppression, Fremdmaterial). Vor Therapie klinische Relevanz klären (mehrere Proben, histologisches Korrelat). Zu M. flavescens, M. lentiflavum, M. celatum fehlen Angaben in der geprüften Quelle.",
   "pi": "",
   "pig": {
    "head": "Seltene NTM – meist Kontaminanten",
@@ -18383,7 +18396,7 @@
    ],
    "surg": [],
    "dur": [
-    "Mind. 12 Monate nach Konversion"
+    "Nicht etabliert"
    ],
    "cave": [],
    "extra": []
@@ -18423,8 +18436,8 @@
   "route": "ERSTLINIE (Kombination)",
   "f": [
    [
-    "Amikacin + Imipenem + Clarithromycin",
-    "Amikacin 15 mg/kg 1x/d + Imipenem 1 g alle 8 h (Initialphase 2-6 Wochen) + Clarithromycin 500 mg alle 12 h (Entwurf; nach Antibiogramm; M. immunogenum wie M. chelonae, Makrolid oft wirksam; M. senegalense/porcinum erm-Gen/Fortuitum-Gruppe)"
+    "Amikacin + Clarithromycin (± Imipenem)",
+    "Amikacin 15 mg/kg 1x/d + Clarithromycin 500 mg alle 12 h (M. immunogenum: ATS/IDSA 2007 empfindlich für Amikacin und Clarithromycin; optimale Therapie unbekannt); M. senegalense/porcinum (Fortuitum-Gruppe): Imipenem 1 g alle 8 h + Amikacin, Makrolid nur nach Resistenztestung (erm)"
    ]
   ],
   "a": [
@@ -18439,13 +18452,13 @@
   ],
   "o": [
    [
-    "Doxycyclin / TMP-SMX / Ciprofloxacin",
-    "nur nach Antibiogramm, Kombination"
+    "Clarithromycin ± Linezolid",
+    "nach Antibiogramm; M. immunogenum ist resistent gegen Ciprofloxacin, Doxycyclin, Cefoxitin, Tobramycin und Sulfonamide (ATS/IDSA 2007) – diese nicht verwenden. M. senegalense/porcinum: Ciprofloxacin/Doxycyclin/TMP-SMX nur nach Antibiogramm"
    ]
   ],
   "olabel": "Kombination nach Antibiogramm",
-  "dur": "Haut/Weichteil 4-6 Monate, Knochen/Fremdmaterial 6-12 Monate + Implantatentfernung (ATS/IDSA 2020 Extrapolation)",
-  "note": "M. immunogenum (Metallbearbeitungsflüssigkeiten, Kontamination/Pseudoausbrüche), M. senegalense (Rind/Wunden), M. porcinum (Wundinfektionen nach Trauma/OP) – Fortuitum-/Chelonae-nahe Gruppen. Induzierbare Makrolid-Resistenz bei erm-positiven Stämmen beachten; Implantatentfernung meist nötig.",
+  "dur": "RGM: Knochen 6 Monate, schwere Haut-/Weichteilinfektion mind. 4 Monate (ATS/IDSA 2007 für M. abscessus/chelonae/fortuitum, hier übertragen); Fremdmaterial entfernen",
+  "note": "M. immunogenum (Metallbearbeitungsflüssigkeiten, Kontamination/Pseudoausbrüche), M. senegalense (Rind/Wunden), M. porcinum (Wundinfektionen nach Trauma/OP) – Fortuitum-/Chelonae-nahe Gruppen. Induzierbare Makrolid-Resistenz bei erm-positiven Stämmen beachten; Implantatentfernung meist nötig. Grundlage: ATS/IDSA 2007 (Resistenzmuster M. immunogenum).",
   "pi": "",
   "pig": {
    "head": "Seltene RGM",
@@ -18454,13 +18467,13 @@
    ],
    "bio": [],
    "oral": [
-    "Nach Antibiogramm"
+    "Clarithromycin ± Linezolid nach Antibiogramm"
    ],
    "surg": [
     "Implantatentfernung/Débridement"
    ],
    "dur": [
-    "Knochen 6-12 Monate"
+    "Knochen 6 Monate (Analogie RGM)"
    ],
    "cave": [],
    "extra": []
