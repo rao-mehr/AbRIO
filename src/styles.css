@@ -425,3 +425,12 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .lgh.shut::after{transform:rotate(-45deg)}
 .lgh span:first-child{flex:1}
 .li.gh-hide{display:none}
+
+.fopen{font:600 14px var(--sans);color:var(--teal);background:var(--card);border:1px solid var(--qa-bd);border-radius:999px;padding:6px 14px;margin-left:8px;cursor:pointer}
+.qsrc{margin:8px 16px 0;background:var(--card);border:1px solid var(--qa-bd);border-radius:12px;padding:0 14px}
+.qsrc summary{cursor:pointer;list-style:none;padding:11px 0;font:500 13.5px var(--sans);color:var(--tx2)}
+.qsrc summary::-webkit-details-marker{display:none}
+.qsrc summary::after{content:'▾';float:right;color:var(--tx2)}
+.qsrc[open] summary::after{content:'▴'}
+.qsrc-w{color:var(--bad-tx);font-weight:600}
+.qsrc-b{padding:0 0 12px;font:400 13.5px var(--sans);line-height:1.5;color:var(--tx)}
