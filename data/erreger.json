@@ -3373,7 +3373,7 @@
     "400 mg p.o. alle 8 h x 3 Tage (unkomplizierte Zystitis)"
    ]
   ],
-  "olabel": "",
+  "olabel": "Fosfomycin, Nitrofurantoin, Pivmecillinam nur bei HWI (Zystitis) – nicht für Knochen/Gelenk",
   "dur": "HWI 7-10 Tage - Pyelonephritis 10-14 Tage - Bakteriämie 7-14 Tage - PJI 12 Wo. (PIF v11) - Cholangitis 7-14 Tage",
   "note": "Oral: Nitrofurantoin/Fosfomycin (nur E. coli)/Pivmecillinam nur für unkomplizierte Zystitis; TMP/SMX, Ciprofloxacin, Levofloxacin auch bei kompliziertem HWI, wenn sensibel. Außerhalb des Harntrakts Carbapenem (kritisch krank/Hypoalbuminämie: Meropenem/Imipenem statt Ertapenem); Piperacillin/Tazobactam nicht für invasive Infektionen.",
   "pi": "ESBL-PJI - eingeschränkte Oral-Optionen: | IV-Phase: Ertapenem 1 g 1x/d oder Meropenem | Oral-Switch: Ciprofloxacin/Levofloxacin nur wenn noch sensibel! | (ESBL-Stämme oft auch fluoroquinolon-resistent) | Fosfomycin oral: nur HWI-Prophylaxe, nicht PJI | Zwei-Stufen-Wechsel oft bevorzugt da oraler Switch schwierig | Pro-Implant: bei fehlendem oralem Switch -> IV-Langzeittherapie oder Suppression | Dauer: 3 Monate",
@@ -3421,7 +3421,126 @@
    "e. coli / klebsiella esbl",
    "esbl"
   ],
-  "lk": "esbl"
+  "lk": "esbl",
+  "lines": {
+   "FRI": {
+    "src": "IDSA 2024 AMR-Guidance (ESBL-E): außerhalb des Harntrakts Carbapenem; oraler Step-down mit TMP/SMX, Ciprofloxacin oder Levofloxacin nur bei nachgewiesener Sensibilität. Extrapolation auf Knochen/Gelenk – nicht aus dem Lehrbuch (Tab. 16.8 nennt ESBL nicht).",
+    "f": [
+     [
+      "Meropenem",
+      "1-2 g i.v. alle 8 h (bei Knochen/Gelenk eher 2 g)"
+     ],
+     [
+      "Ertapenem",
+      "1 g i.v. 1x/d – Stabilität/OPAT"
+     ],
+     [
+      "Imipenem/Cilastatin",
+      "500 mg i.v. alle 6 h"
+     ]
+    ],
+    "a": [
+     [
+      "Tigecyclin",
+      "100 mg Loading, dann 50 mg i.v. alle 12 h – nur Reserve, geringe Knochengängigkeit"
+     ]
+    ],
+    "o": [
+     [
+      "Ciprofloxacin",
+      "750 mg p.o. alle 12 h – nur wenn sensibel"
+     ],
+     [
+      "Levofloxacin",
+      "750 mg p.o. 1x/d – nur wenn sensibel"
+     ],
+     [
+      "TMP/SMX",
+      "160/800 mg p.o. alle 12 h – nur wenn sensibel"
+     ]
+    ],
+    "olabel": "nur nach Antibiogramm",
+    "note": "Piperacillin/Tazobactam und Cephalosporine werden bei ESBL-Bakteriämie/invasiver Infektion nicht empfohlen. Ohne sensibles orales Mittel: Ertapenem-OPAT oder Chirurgie/Suppression mit Infektiologie."
+   },
+   "SA": {
+    "src": "IDSA 2024 AMR-Guidance (ESBL-E): außerhalb des Harntrakts Carbapenem; oraler Step-down mit TMP/SMX, Ciprofloxacin oder Levofloxacin nur bei nachgewiesener Sensibilität. Extrapolation auf Knochen/Gelenk – nicht aus dem Lehrbuch (Tab. 16.8 nennt ESBL nicht).",
+    "f": [
+     [
+      "Meropenem",
+      "1-2 g i.v. alle 8 h (bei Knochen/Gelenk eher 2 g)"
+     ],
+     [
+      "Ertapenem",
+      "1 g i.v. 1x/d – Stabilität/OPAT"
+     ],
+     [
+      "Imipenem/Cilastatin",
+      "500 mg i.v. alle 6 h"
+     ]
+    ],
+    "a": [
+     [
+      "Tigecyclin",
+      "100 mg Loading, dann 50 mg i.v. alle 12 h – nur Reserve, geringe Knochengängigkeit"
+     ]
+    ],
+    "o": [
+     [
+      "Ciprofloxacin",
+      "750 mg p.o. alle 12 h – nur wenn sensibel"
+     ],
+     [
+      "Levofloxacin",
+      "750 mg p.o. 1x/d – nur wenn sensibel"
+     ],
+     [
+      "TMP/SMX",
+      "160/800 mg p.o. alle 12 h – nur wenn sensibel"
+     ]
+    ],
+    "olabel": "nur nach Antibiogramm",
+    "note": "Piperacillin/Tazobactam und Cephalosporine werden bei ESBL-Bakteriämie/invasiver Infektion nicht empfohlen. Ohne sensibles orales Mittel: Ertapenem-OPAT oder Chirurgie/Suppression mit Infektiologie."
+   },
+   "SI": {
+    "src": "IDSA 2024 AMR-Guidance (ESBL-E): außerhalb des Harntrakts Carbapenem; oraler Step-down mit TMP/SMX, Ciprofloxacin oder Levofloxacin nur bei nachgewiesener Sensibilität. Extrapolation auf Knochen/Gelenk – nicht aus dem Lehrbuch (Tab. 16.8 nennt ESBL nicht).",
+    "f": [
+     [
+      "Meropenem",
+      "1-2 g i.v. alle 8 h (bei Knochen/Gelenk eher 2 g)"
+     ],
+     [
+      "Ertapenem",
+      "1 g i.v. 1x/d – Stabilität/OPAT"
+     ],
+     [
+      "Imipenem/Cilastatin",
+      "500 mg i.v. alle 6 h"
+     ]
+    ],
+    "a": [
+     [
+      "Tigecyclin",
+      "100 mg Loading, dann 50 mg i.v. alle 12 h – nur Reserve, geringe Knochengängigkeit"
+     ]
+    ],
+    "o": [
+     [
+      "Ciprofloxacin",
+      "750 mg p.o. alle 12 h – nur wenn sensibel"
+     ],
+     [
+      "Levofloxacin",
+      "750 mg p.o. 1x/d – nur wenn sensibel"
+     ],
+     [
+      "TMP/SMX",
+      "160/800 mg p.o. alle 12 h – nur wenn sensibel"
+     ]
+    ],
+    "olabel": "nur nach Antibiogramm",
+    "note": "Piperacillin/Tazobactam und Cephalosporine werden bei ESBL-Bakteriämie/invasiver Infektion nicht empfohlen. Ohne sensibles orales Mittel: Ertapenem-OPAT oder Chirurgie/Suppression mit Infektiologie."
+   }
+  }
  },
  {
   "n": "Klebsiella pneumoniae (sensibel)",
@@ -10919,7 +11038,7 @@
     "960 mg p.o. alle 8-12 h - nur wenn sensibel (PJI/Knochen: 3x960 mg, PIF)"
    ]
   ],
-  "olabel": "",
+  "olabel": "Fosfomycin p.o. und Nitrofurantoin nur bei unkompliziertem HWI – nicht für Knochen/Gelenk",
   "dur": "Standard wie sensible Erreger der jeweiligen Spezies - PJI 12 Wochen (mit Fluorchinolon-Switch) - Bakteriämie 7 Tage (unkompliziert, Fokus saniert, klinisch stabil), sonst 14 Tage - Hygienemaßnahmen obligat",
   "note": "3MRGN = resistent gegen 3 der 4 Gruppen: Acylaminopenicilline, 3./4.-Gen.-Cephalosporine, Carbapeneme, Fluorchinolone - Hygienemaßnahmen - Infektiologie",
   "pi": "3MRGN auf Implantat: | Wenn Fluoroquinolon noch sensibel: | IV Induktionsphase -> Ciprofloxacin 750 mg alle 12 h oral (PJI-Standard) | DAIR möglich wenn Cipro-sensibel + frühe Infektion | Wenn Fluoroquinolon resistent: | IV-Langzeittherapie oder Zwei-Stufen-Wechsel | Kein verlässlicher oraler Switch bei Pan-Resistenz | Pro-Implant: Fluoroquinolon-Sensibilität ist entscheidend für orale Therapiemöglichkeit | Dauer: 3 Monate",
