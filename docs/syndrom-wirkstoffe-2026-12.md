@@ -56,3 +56,8 @@ Ergebnis der Design-Kritik (Handy, 390 px):
 - **Klassenseite:** Wörter wurden mitten im Wort getrennt („Cephalospo-rine“) und die Einträge waren 34 px hoch → Spalte 104 → 124 px, keine automatische Silbentrennung, Mindesthöhe 44 px.
 - **Gut:** klare Hierarchie in der Erregerkarte („Auf einen Blick“), konsistente Farbsemantik (Evidenz, Meldepflicht), gute Kontraste (siehe Prüfung oben).
 - **Offen:** horizontaler Überlauf der Erregerkarte bei sehr schmalen Viewports (≈ 200 % Zoom); Schriftgrößen der Mono-Kürzel (9,5-10 px) sind klein.
+
+## Design-Vorschläge 1-3 umgesetzt (v2026.12.25.46)
+1. **Kernblock fixiert:** Beim Scrollen unter „Auf einen Blick“ erscheint eine Leiste mit 1. Wahl, Oral und Rifampicin (eine Zeile, abgeschnitten bei langen Namen); verschwindet beim Zurückscrollen.
+2. **Vergleich als Bottom-Sheet:** „Vergleichen“ öffnet über der Erregerkarte ein Sheet (Schließen-Schaltfläche, Esc, Zurück-Taste, Klick auf den Hintergrund); die Seite `#/vergleich` bleibt für Direktlinks erhalten.
+3. **Listendichte:** Einstellung „Komfortabel/Kompakt“; kompakt macht einzeilige Listenzeilen 34 statt 46 px hoch (bewusst unter 44 px, in den Einstellungen so beschrieben).
