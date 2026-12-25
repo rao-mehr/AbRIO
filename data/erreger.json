@@ -16745,7 +16745,7 @@
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Weichteil/Gelenk 2-4 Wochen, Knochen 6 Wochen (Entwurf, Fallberichte)",
-  "note": "Wasser-/Tierassoziierte Enterobacterales/Vibrionaceae: Edwardsiella tarda (Reptilien, Fisch, Süßwasser; Weichteil/Gasbildung), Plesiomonas shigelloides (Süßwasser, Reiseanamnese; Ampicillin-resistent). Meist gut empfindlich für Ceftriaxon, Fluorchinolone, TMP/SMX. Osteoartikulär Einzelfälle.",
+  "note": "Wasser-/Tierassoziierte Enterobacterales/Vibrionaceae: Edwardsiella tarda (Reptilien, Fisch, Süßwasser; Weichteil/Gasbildung), Plesiomonas shigelloides (Süßwasser, Reiseanamnese; Ampicillin-resistent). Meist gut empfindlich für Ceftriaxon, Fluorchinolone, TMP/SMX. Osteoartikulär Einzelfälle. Bakteriämie meist hepatobiliär (Cholangitis, Leberabszess), häufig bei Leberzirrhose/Malignom; 30-Tage-Letalität 12 %, 90-Tage 27 % (Serie Japan, EID 2019). Neonatal: Ceftriaxon-Versagen bei ZNS-Abszessen, Wechsel auf Meropenem + TMP/SMX berichtet. Plesiomonas: keine Quelle geprüft.",
   "pi": "",
   "pig": {
    "head": "Wasser-/Tier-Exposition",
@@ -17360,8 +17360,8 @@
    ]
   ],
   "olabel": "Antibiogramm (langsames Wachstum, bis 14 Tage bebrüten)",
-  "dur": "Abszess/Fremdmaterial: Drainage/Entfernung + 6-12 Wochen, Implantat ggf. länger (Entwurf, Fallberichte)",
-  "note": "Langsam wachsender, teilweise säurefester grampositiver Stäbchenerreger; Abszesse (Wirbelsäule, Brust, Implantate), oft Monate nach OP. Kultur bis 14 Tage, 16S-PCR/MALDI-TOF. Nach Fallberichten meist empfindlich für Beta-Laktame, Doxycyclin, Clindamycin, TMP/SMX.",
+  "dur": "Abszess/Fremdmaterial: Drainage/Entfernung + Antibiotikum; Fallberichte: 4 Wochen (Leberabszess, Amoxicillin/Clavulansäure), 6 Wochen i.v. + Dauersuppression Doxycyclin/Cefadroxil (Gefäßprothese) – keine Standarddauer",
+  "note": "Langsam wachsender, teilweise säurefester grampositiver Stäbchenerreger; Abszesse (Wirbelsäule, Brust, Implantate), oft Monate nach OP. Kultur bis 14 Tage, 16S-PCR/MALDI-TOF. Nach Fallberichten meist empfindlich für Beta-Laktame, Doxycyclin, Clindamycin, TMP/SMX. Bis 2020 nur ca. 8 dokumentierte Infektionen; Diagnose meist nur per 16S-PCR/NGS; Drainage plus verlängerte Antibiose berichtet als erfolgreich.",
   "pi": "",
   "pig": {
    "head": "Lawsonella – Implantat/Abszess",
@@ -17394,7 +17394,7 @@
    "lawsonella clevelandensis"
   ],
   "lk": "gpos",
-  "ev": "Entwurf",
+  "ev": "Fallbericht",
   "wu": "Bebrütung verlängern (14 Tage), 16S-PCR bei Kulturnegativität."
  },
  {
@@ -17437,8 +17437,8 @@
    ]
   ],
   "olabel": "Konsolidierung oral über Monate",
-  "dur": "Aktinomykose: 2-6 Wochen i.v., dann oral bis 6-12 Monate (Entwurf; Dauer nach Fokus/Chirurgie)",
-  "note": "Weitere Actinomyces/Schaalia-Arten (neben A. israelii, eigener Eintrag): S. meyeri (hämatogene Streuung, Hirnabszess), S. odontolyticus (Mundflora), S. turicensis/radingae (Haut/Genital). Alle penicillinempfindlich; chirurgische Sanierung wichtig; anaerobe Kultur, Bebrütung bis 14 Tage.",
+  "dur": "Aktinomykose klassisch: Penicillin G 18-24 Mio. IE/d i.v. über 2-6 Wochen, dann oral (Penicillin V/Amoxicillin) 6-12 Monate; bei optimaler chirurgischer Resektion kürzer (bis ca. 3 Monate, Review 2014); Dauer nach Fokus und Ansprechen",
+  "note": "Weitere Actinomyces/Schaalia-Arten (neben A. israelii, eigener Eintrag): S. meyeri (hämatogene Streuung, Hirnabszess), S. odontolyticus (Mundflora), S. turicensis/radingae (Haut/Genital). Alle penicillinempfindlich; chirurgische Sanierung wichtig; anaerobe Kultur, Bebrütung bis 14 Tage. Quellenprüfung: Standarddauer 6-12 Monate hochdosiert nach Review (Valour 2014); eine Verkürzung ist nicht durch Studien abgesichert. Speziesspezifische Daten zu S. meyeri (Dissemination) nur beschreibend.",
   "pi": "",
   "pig": {
    "head": "Schaalia/Actinomyces non-israelii",
@@ -17480,7 +17480,7 @@
    "schaalia"
   ],
   "lk": "apos",
-  "ev": "Entwurf",
+  "ev": "Fallserien",
   "wu": "Anaerobe Kultur, lange Bebrütung; Fokus Mund/Zahn/Abdomen suchen."
  },
  {
@@ -17524,7 +17524,7 @@
   ],
   "olabel": "Antibiogramm (Rifampicin-Kombination wie C. acnes)",
   "dur": "Analog C. acnes: Fremdmaterial 12 Wochen (PIF v11); Bebrütung 14 Tage",
-  "note": "Seltener als C. acnes/avidum bei Schulter-/Wirbelsäulen-PJI und Neurochirurgie-Implantaten; Therapie und Biofilm-Verhalten analog C. acnes (Extrapolation, kein eigenes PIF-Protokoll). Bebrütung 14 Tage, Mehrfachproben.",
+  "note": "Seltener als C. acnes/avidum bei Schulter-/Wirbelsäulen-PJI und Neurochirurgie-Implantaten; Therapie und Biofilm-Verhalten analog C. acnes (Extrapolation, kein eigenes PIF-Protokoll). Bebrütung 14 Tage, Mehrfachproben. Review zu C. acnes: meist 3-6 Monate Antibiotika inkl. 2-6 Wochen i.v. Beta-Laktam plus Chirurgie (Extrapolation auf C. granulosum).",
   "pi": "",
   "pig": {
    "head": "C. granulosum – analog C. acnes",
@@ -17604,7 +17604,7 @@
   ],
   "olabel": "nach Antibiogramm; Einzelnachweis oft Kontamination",
   "dur": "Tiefer Nachweis mit Fremdmaterial 12 Wochen, Knochen 6 Wochen (Entwurf, Fallberichte)",
-  "note": "B. subtilis, B. licheniformis, B. pumilus, Paenibacillus u. a. sind häufige Umwelt-Kontaminanten; echte Infektionen bei Fremdmaterial, i.v.-Drogengebrauch, Immunsuppression. Beta-Laktamase-Bildner (Penicillin/Cephalosporin oft resistent), Vancomycin, Carbapenem, Fluorchinolone, Clindamycin meist wirksam. B. cereus/B. anthracis eigene Einträge.",
+  "note": "B. subtilis, B. licheniformis, B. pumilus, Paenibacillus u. a. sind häufige Umwelt-Kontaminanten; echte Infektionen bei Fremdmaterial, i.v.-Drogengebrauch, Immunsuppression. Beta-Laktamase-Bildner (Penicillin/Cephalosporin oft resistent), Vancomycin, Carbapenem, Fluorchinolone, Clindamycin meist wirksam. B. cereus/B. anthracis eigene Einträge. Fallberichte: Septische Hüftarthritis durch B. pumilus/Paenibacillus unter Langzeit-Linezolid behandelt (2023); B.-endophyticus-Fremdmaterialinfektion unter Vancomycin, später Daptomycin, Doxycyclin als Ergänzung; Resistenz teils nur gegen Penicillin. Dauer nicht artspezifisch belegt.",
   "pi": "",
   "pig": {
    "head": "Bacillus spp./Paenibacillus",
@@ -18099,7 +18099,7 @@
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Weichteil 7-14 Tage, Knochen/Gelenk 6 Wochen (Entwurf, Fallberichte)",
-  "note": "Pharyngitis mit Exanthem, selten Weichteil-/Knochen-/Gelenkinfektionen und Fremdmaterial. In vitro penicillinempfindlich, klinisch Versager durch Tolerance beschrieben; Makrolide/Clindamycin/Doxycyclin meist wirksam. Verwechslung mit Corynebacterium im Labor möglich.",
+  "note": "Pharyngitis mit Exanthem, selten Weichteil-/Knochen-/Gelenkinfektionen und Fremdmaterial. In vitro penicillinempfindlich, klinisch Versager durch Tolerance beschrieben; Makrolide/Clindamycin/Doxycyclin meist wirksam. Verwechslung mit Corynebacterium im Labor möglich. Penicillin-Toleranz bei 38 von 40 Isolaten (JID 1990) – Phenoxymethylpenicillin eradiziert im Pharynx nicht sicher. In Einzelisolaten Resistenz gegen Erythromycin, Clindamycin und Linezolid beschrieben: Makrolide/Clindamycin daher nur nach Antibiogramm. Invasive Fälle: 4 Wochen (ZNS-Abszess) bis 6 Wochen (Bakteriämie/Sepsis) in Fallberichten.",
   "pi": "",
   "pig": {
    "head": "Arcanobacterium – selten",
@@ -18131,7 +18131,7 @@
    "arcanobacterium haemolyticum"
   ],
   "lk": "gpos",
-  "ev": "Entwurf"
+  "ev": "Fallbericht"
  },
  {
   "n": "Seltene Aktinobakterien (Microbacterium, Brevibacterium, Dermacoccus, Cellulosimicrobium, Arthrobacter)",
