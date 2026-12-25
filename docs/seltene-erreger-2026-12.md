@@ -95,3 +95,13 @@ Quellen: Renz 2019 (enterokokkale PJI), Übersichten Cellulosimicrobium (2024) u
 - **Seltene Enterobacterales:** Antibiogramm-Pflicht und ESBL/Carbapenemase-Hinweis belegt; kaum Knochen-/Gelenkdaten; Label Fallserien.
 - **Diphtherie:** Dosen und Dauer gegen UKHSA-Tabellen 1a/1b bestätigt. Korrigiert: Vancomycin/Linezolid steht in der UKHSA-Leitlinie nur bei extrem schwerem Verlauf, nicht bei Resistenz. Nicht-toxigene Infektion: Hinweise aus Abschnitt 2.10 ergänzt. Anhang 3 (Kontakte) nicht gelesen.
 Alle Entwurf-Einträge sind damit mindestens einmal gegen eine Quelle geprüft; Dosen einzelner seltener Erreger bleiben ohne Primärquelle.
+
+## Quellenprüfung Block 5 (v2026.12.25.21)
+Quellen: CDC-Fachinformation Vibrio (Therapie, Erwachsene), Kim et al. 2019 (PLoS NTD, Kohorte) und Tiermodell (PMC5700324), Fallberichte B. gladioli (Keratitis, COVID-Pneumonie, Hautabszess/Bakteriämie), UKHSA-Diphtherie-Leitlinie Juli 2025 (Anhänge 1, 3, 4), ECMM-2025-Leitlinie (Cornely, Lancet Infect Dis 2025), Buch Kap. 11.13.
+- **V. vulnificus:** CDC-Standard Doxycyclin 100 mg alle 12 h + Ceftazidim 1-2 g alle 8 h (7-14 Tage); Alternative 3.-Gen.-Cephalosporin + Ciprofloxacin 500 mg p.o. Ceftriaxon steht nicht auf der CDC-Seite; Dosis 2 g 1x/d als nicht belegt markiert. Frühe Chirurgie ergänzt.
+- **V. alginolyticus/P. damselae:** Dosen aus dem V.-vulnificus-Regime übernommen und als nicht spezies-belegt gekennzeichnet.
+- **B. gladioli:** Ceftazidim aus der Erstlinie genommen (Isolate in Fallberichten intermediär, MHK 16); Meropenem-Dosis nicht belegt; Empfindlichkeitsmuster aus drei Fallberichten ergänzt.
+- **Edwardsiella/Plesiomonas, Aktinobakterien (Daptomycin/Meropenem):** keine Primärquelle für Dosen gefunden – ausdrücklich als „Dosis nicht belegt“ markiert.
+- **Diphtherie:** UKHSA Anhang 4 (Kontakte/Träger) und Anhang 1 (Freimachungsabstriche) ergänzt; Anhang 3 deckt sich mit dem bestehenden Eintrag.
+- **ECMM 2025 (Candida):** Haupttext verweist für Knochen/Gelenk auf den Anhang (S. 126-136) und enthält keine osteoartikulären Empfehlungen; der Anhang war nicht abrufbar. Zitat bleibt entfernt, Basis ist IDSA 2016.
+- **PIF-Stichprobe (Buch Kap. 11.13 und Referenz-PDF v10):** Gentamicin 1×120 mg (E. faecalis), Pseudomonas-Kombination mit Gentamicin 1×240 mg/Tobramycin 1×300 mg, Cotrimoxazol 3×960 mg, Daptomycin 1×8 mg/kg, Rifampicin 2×450 mg (>75 J. 2×300 mg), Fosfomycin 3×5 g stimmen mit dem Buch überein. Abweichungen zur Referenz-PDF v10 sind bewusste Aktualisierungen (u. a. Ceftriaxon bei Staph. 2 g alle 12 h, PJI-Dauer 12 Wochen statt „3 Monate“, Vancomycin AUC-geführt).

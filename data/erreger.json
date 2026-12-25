@@ -6329,12 +6329,12 @@
   "route": "ERSTLINIE I.V.",
   "f": [
    [
-    "Doxycyclin",
-    "100 mg i.v. alle 12 h + Ceftriaxon 2 g i.v. 1x/d - V. vulnificus Sepsis"
+    "Doxycyclin + Ceftazidim",
+    "Doxycyclin 100 mg i.v./p.o. alle 12 h + Ceftazidim 1-2 g i.v. alle 8 h – CDC-Standard bei V.-vulnificus-Wundinfektion/Sepsis (7-14 Tage). Ceftriaxon 2 g 1x/d wird als 3.-Generation-Cephalosporin in Kohorten/Tiermodell verwendet (Kim 2019; Dosis nicht an der CDC-Seite belegt)"
    ],
    [
-    "Ciprofloxacin",
-    "400 mg i.v. alle 8 h + Ceftriaxon 2 g 1x/d"
+    "3.-Gen.-Cephalosporin + Ciprofloxacin",
+    "Ciprofloxacin 500 mg p.o. alle 12 h (CDC-Alternative; i.v.-Dosis 400 mg alle 8-12 h nicht an der Quelle belegt) + Cephalosporin 3. Gen."
    ]
   ],
   "a": [
@@ -6358,13 +6358,13 @@
    ]
   ],
   "olabel": "",
-  "dur": "V. vulnificus Sepsis 14 Tage + chirurg. - V. parahaem. GI 3-5 Tage - Wundinfektion 7-14 Tage",
-  "note": "V. vulnificus: rapid fatal bei Lebererkrankung/Hämochromatose nach Meeresfrüchten/Meerwasser! Mortalität 25-50 %. Nekrotisierende Fasziitis möglich -> chirurgische Exploration sofort. V. parahaemolyticus: meist selbstlimitierende GI-Infektion.",
+  "dur": "V. vulnificus: Doxycyclin-Kombination 7-14 Tage (CDC), Sepsis eher 14 Tage + frühe chirurg. Sanierung (Debridement/Fasziotomie) - V. parahaem. GI 3-5 Tage - Wundinfektion 7-14 Tage",
+  "note": "V. vulnificus: rapid fatal bei Lebererkrankung/Hämochromatose nach Meeresfrüchten/Meerwasser! Mortalität 25-50 %. Nekrotisierende Fasziitis möglich -> chirurgische Exploration sofort. V. parahaemolyticus: meist selbstlimitierende GI-Infektion. Therapie sofort beginnen, nicht auf Labor/Konsil warten (CDC); frühe chirurgische Intervention verbessert das Überleben. Quelle: CDC-Fachinformation Vibrio (Erwachsene, Wundinfektion); weitere Evidenz v. a. Kohorte (Kim 2019) und Tiermodell.",
   "pi": "Meeresfrüchte/Meerwasser-Wundinfektionen - Nekrotisierende Fasziitis: | CHIRURGISCHE EXPLORATION SOFORT - kein Implantat-Erhalt möglich | IV: Doxycyclin 100 mg alle 12 h + Ceftriaxon 2 g 1x/d | Keine orale Therapie bei nekrotisierender Fasziitis",
   "pig": {
    "head": "Meeresfrüchte/Meerwasser-Wundinfektionen - Nekrotisierende Fasziitis",
    "iv": [
-    "IV: Doxycyclin 100 mg alle 12 h + Ceftriaxon 2 g 1x/d"
+    "Doxycyclin 100 mg alle 12 h + Ceftazidim 1-2 g alle 8 h (CDC); Ceftriaxon als Alternative 3. Gen."
    ],
    "bio": [],
    "oral": [],
@@ -15841,7 +15841,7 @@
   ],
   "olabel": "Amoxicillin steht nicht in der UKHSA-Tabelle; nur bei nicht-toxigenen Stämmen nach Antibiogramm erwägen",
   "dur": "Toxigene Diphtherie 14 Tage (UKHSA 2025). Invasive nicht-toxigene Infektion (Endokarditis/Osteomyelitis/Fremdmaterial): in der UKHSA-Leitlinie nicht geregelt – individuell nach Antibiogramm, analog grampositiver Fremdmaterialinfektion (PJI 12 Wo.) – nur Fallberichte/Fallserien (u. a. septische Arthritis 2025, Prothesen-Isolate 1999), keine Therapieleitlinie",
-  "note": "Toxigene Stämme: Diphtherie-Antitoxin (frühzeitig, bei klinischem Verdacht nicht auf Bestätigung warten), Isolierung, Kontaktprophylaxe. Als „Diphtheroid“ fehlgedeutet; nicht-toxigene Stämme verursachen selten invasive Infektionen (Endokarditis, Osteomyelitis, septische Arthritis, Fremdmaterial). Toxinnachweis (PCR/Elek) am Referenzlabor. Anzeigepflichtig (EpiG): Erkrankungs- und Todesfälle. UKHSA 2025 (Abschnitt 2.10, nicht-toxigen): Therapie nach lokalem Antibiogramm; niedrige Schwelle für Abklärung tiefer/systemischer Infektion, frühe Echokardiographie erwägen, Endokarditis mit Kardiologie/Herzchirurgie besprechen.",
+  "note": "Toxigene Stämme: Diphtherie-Antitoxin (frühzeitig, bei klinischem Verdacht nicht auf Bestätigung warten), Isolierung, Kontaktprophylaxe. Als „Diphtheroid“ fehlgedeutet; nicht-toxigene Stämme verursachen selten invasive Infektionen (Endokarditis, Osteomyelitis, septische Arthritis, Fremdmaterial). Toxinnachweis (PCR/Elek) am Referenzlabor. Anzeigepflichtig (EpiG): Erkrankungs- und Todesfälle. UKHSA 2025 (Abschnitt 2.10, nicht-toxigen): Therapie nach lokalem Antibiogramm; niedrige Schwelle für Abklärung tiefer/systemischer Infektion, frühe Echokardiographie erwägen, Endokarditis mit Kardiologie/Herzchirurgie besprechen. Kontaktpersonen/asymptomatische Träger (UKHSA 2025, Anhang 4, Erwachsene): Clarithromycin 500 mg alle 12 h 7 Tage ODER Azithromycin 500 mg 1x/d 6 Tage ODER Erythromycin 500 mg alle 6 h 7 Tage; Alternative Benzathin-Penicillin 1,2 Mio. IE i.m. einmalig (nie i.v.). Freimachungsabstriche (Nase, Rachen, ggf. Wunde): erster Abstrich frühestens 24 h nach Therapieende, zweiter ≥24 h danach; bei toxigenem Befund weitere 10 Tage alternatives Antibiotikum nach Rücksprache mit Mikrobiologie.",
   "pi": "",
   "pig": {
    "head": "Corynebacterium diphtheriae",
@@ -15852,7 +15852,7 @@
    "dur": [],
    "cave": [
     "Toxigen? Toxin-PCR/Elek-Test am Referenzlabor – bei Verdacht Antitoxin nicht verzögern",
-    "Impfstatus erfragen, Kontaktpersonen"
+    "Impfstatus erfragen; Kontaktpersonen: Makrolid 6-7 Tage oder Benzathin-Penicillin 1,2 Mio. IE i.m. (UKHSA 2025 Anh. 4)"
    ],
    "extra": []
   },
@@ -16720,32 +16720,32 @@
   "f": [
    [
     "Ceftriaxon",
-    "2 g i.v. 1x/d"
+    "2 g i.v. 1x/d (Dosis nicht belegt)"
    ],
    [
     "Ciprofloxacin",
-    "400 mg i.v. alle 8-12 h"
+    "400 mg i.v. alle 8-12 h (Dosis nicht belegt)"
    ]
   ],
   "a": [
    [
     "Meropenem",
-    "1 g i.v. alle 8 h – bei Resistenz"
+    "1 g i.v. alle 8 h – bei Resistenz (Dosis nicht belegt)"
    ]
   ],
   "o": [
    [
     "Ciprofloxacin",
-    "500-750 mg p.o. alle 12 h"
+    "500-750 mg p.o. alle 12 h (Dosis nicht belegt)"
    ],
    [
     "TMP/SMX",
-    "160/800 mg p.o. alle 12 h"
+    "160/800 mg p.o. alle 12 h (Dosis nicht belegt)"
    ]
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Weichteil/Gelenk 2-4 Wochen, Knochen 6 Wochen (Entwurf, Fallberichte)",
-  "note": "Wasser-/Tierassoziierte Enterobacterales/Vibrionaceae: Edwardsiella tarda (Reptilien, Fisch, Süßwasser; Weichteil/Gasbildung), Plesiomonas shigelloides (Süßwasser, Reiseanamnese; Ampicillin-resistent). Meist gut empfindlich für Ceftriaxon, Fluorchinolone, TMP/SMX. Osteoartikulär Einzelfälle. Bakteriämie meist hepatobiliär (Cholangitis, Leberabszess), häufig bei Leberzirrhose/Malignom; 30-Tage-Letalität 12 %, 90-Tage 27 % (Serie Japan, EID 2019). Neonatal: Ceftriaxon-Versagen bei ZNS-Abszessen, Wechsel auf Meropenem + TMP/SMX berichtet. Plesiomonas: keine Quelle geprüft. Plesiomonas: intrinsische Ampicillin-Resistenz, sonst gegen mehrere Klassen empfindlich (Scoping-Review 2026). Bei E. tarda ist Chinolon- und TMP/SMX-Resistenz im Einzelfall beschrieben – Antibiogramm abwarten. Regimen weiterhin nicht an Primärquelle geprüft.",
+  "note": "Wasser-/Tierassoziierte Enterobacterales/Vibrionaceae: Edwardsiella tarda (Reptilien, Fisch, Süßwasser; Weichteil/Gasbildung), Plesiomonas shigelloides (Süßwasser, Reiseanamnese; Ampicillin-resistent). Meist gut empfindlich für Ceftriaxon, Fluorchinolone, TMP/SMX. Osteoartikulär Einzelfälle. Bakteriämie meist hepatobiliär (Cholangitis, Leberabszess), häufig bei Leberzirrhose/Malignom; 30-Tage-Letalität 12 %, 90-Tage 27 % (Serie Japan, EID 2019). Neonatal: Ceftriaxon-Versagen bei ZNS-Abszessen, Wechsel auf Meropenem + TMP/SMX berichtet. Plesiomonas: keine Quelle geprüft. Plesiomonas: intrinsische Ampicillin-Resistenz, sonst gegen mehrere Klassen empfindlich (Scoping-Review 2026). Bei E. tarda ist Chinolon- und TMP/SMX-Resistenz im Einzelfall beschrieben – Antibiogramm abwarten. Alle Dosen dieses Eintrags sind nicht an einer Primärquelle belegt – Therapie nach Antibiogramm und mit Infektiologie.",
   "pi": "",
   "pig": {
    "head": "Wasser-/Tier-Exposition",
@@ -17260,14 +17260,14 @@
   "f": [
    [
     "Meropenem",
-    "1-2 g i.v. alle 8 h (B. gladioli)"
-   ],
-   [
-    "Ceftazidim",
-    "2 g i.v. alle 8 h"
+    "1-2 g i.v. alle 8 h (Dosis nicht belegt; Isolate in Fallberichten meropenemempfindlich) – nach Antibiogramm"
    ]
   ],
   "a": [
+   [
+    "Ceftazidim",
+    "2 g i.v. alle 8 h – nur bei dokumentierter Empfindlichkeit (Fallbericht: Isolate intermediär, MHK 16 mg/L; Dosis nicht belegt)"
+   ],
    [
     "TMP/SMX",
     "hochdosiert i.v. in 3-4 Dosen, nach Antibiogramm – Dosis mit Infektiologie/Mikrobiologie festlegen (15-20 mg/kg/d ist die PJP-Dosis, für B. gladioli nicht belegt)"
@@ -17281,12 +17281,12 @@
   ],
   "olabel": "Resistenz häufig (Colistin intrinsisch resistent) – Antibiogramm obligat",
   "dur": "Individuell; Fremdmaterial 12 Wochen (Entwurf, Fallberichte)",
-  "note": "Selten, v. a. Mukoviszidose/Immunsuppression, kontaminierte Lösungen; Burkholderia gladioli: Carbapenem/Ceftazidim/TMP-SMX nach Testung (Colistin- und Aminoglykosid-Resistenz häufig). Evidenz: Fallberichte; Therapie in Analogie zu B.-cepacia-Komplex (bereits eigener Eintrag). IDSA 2024 deckt Burkholderia nicht ab (nur S. maltophilia, CRAB, DTR-P. aeruginosa, AmpC, ESBL, CRE); Dosen daher nicht leitlinienbasiert.",
+  "note": "Selten, v. a. Mukoviszidose/Immunsuppression, kontaminierte Lösungen; Burkholderia gladioli: Carbapenem/Ceftazidim/TMP-SMX nach Testung (Colistin- und Aminoglykosid-Resistenz häufig). Evidenz: Fallberichte; Therapie in Analogie zu B.-cepacia-Komplex (bereits eigener Eintrag). IDSA 2024 deckt Burkholderia nicht ab (nur S. maltophilia, CRAB, DTR-P. aeruginosa, AmpC, ESBL, CRE); Dosen daher nicht leitlinienbasiert. Fallberichte (Keratitis, COVID-Pneumonie, Hautabszess/Bakteriämie): Isolate empfindlich gegen Meropenem, Levofloxacin, Ciprofloxacin, TMP/SMX, Pip/Tazo, Aminoglykoside, aber Ceftazidim intermediär und Cefotaxim resistent – daher Ceftazidim nicht Erstlinie. Bakteriämie-Fall: Meropenem + Etimicin + TMP/SMX 27 Tage.",
   "pi": "",
   "pig": {
    "head": "Burkholderia gladioli/Pandoraea",
    "iv": [
-    "Meropenem oder Ceftazidim nach Antibiogramm"
+    "Meropenem nach Antibiogramm; Ceftazidim nur bei dokumentierter Empfindlichkeit"
    ],
    "bio": [],
    "oral": [
@@ -18155,11 +18155,11 @@
    ],
    [
     "Daptomycin",
-    "6-8 mg/kg i.v. 1x/d"
+    "6-8 mg/kg i.v. 1x/d (Dosis nicht belegt)"
    ],
    [
     "Meropenem",
-    "1 g i.v. alle 8 h"
+    "1 g i.v. alle 8 h (Dosis nicht belegt)"
    ]
   ],
   "o": [
@@ -18961,8 +18961,8 @@
   "route": "ERSTLINIE I.V.",
   "f": [
    [
-    "Doxycyclin + Ceftriaxon",
-    "Doxycyclin 100 mg alle 12 h + Ceftriaxon 2 g 1x/d (analog V. vulnificus; Entwurf)"
+    "Doxycyclin + Cephalosporin 3. Gen.",
+    "Doxycyclin 100 mg alle 12 h + Ceftazidim 1-2 g alle 8 h (analog CDC-Regime für V. vulnificus; für diese Spezies keine eigene Quelle - Entwurf). Ceftriaxon-Dosis nicht belegt"
    ]
   ],
   "a": [
@@ -18987,12 +18987,12 @@
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Weichteil 7-14 Tage, Knochen/Gelenk 4-6 Wochen + Débridement (Entwurf)",
-  "note": "Salzwasser-/Meeresfrüchte-Exposition, Wundinfektionen (Otitis externa, Zellulitis, selten Osteomyelitis/Arthritis); P. damselae kann nekrotisierende Fasziitis verursachen (V.-vulnificus-ähnlich). Fluorchinolone und Doxycyclin wirksam; Débridement. MSD-Manual: Ciprofloxacin oder Doxycyclin, bei Wundinfektion Antibiotika plus oft Débridement; für V. vulnificus Ceftriaxon plus Tetrazyklin oder Fluorchinolon (Review 2023). Ceftriaxon-Dosis (hier 2 g 1x/d) nicht an der Quelle geprüft.",
+  "note": "Salzwasser-/Meeresfrüchte-Exposition, Wundinfektionen (Otitis externa, Zellulitis, selten Osteomyelitis/Arthritis); P. damselae kann nekrotisierende Fasziitis verursachen (V.-vulnificus-ähnlich). Fluorchinolone und Doxycyclin wirksam; Débridement. MSD-Manual: Ciprofloxacin oder Doxycyclin, bei Wundinfektion Antibiotika plus oft Débridement; für V. vulnificus Ceftriaxon plus Tetrazyklin oder Fluorchinolon (Review 2023). Dosen der Cephalosporine aus dem CDC-Regime für V. vulnificus übernommen, für diese Spezies nicht belegt.",
   "pi": "",
   "pig": {
    "head": "Marine Vibrionen",
    "iv": [
-    "Doxycyclin + Ceftriaxon oder Fluorchinolon"
+    "Doxycyclin + Cephalosporin 3. Gen. oder Fluorchinolon"
    ],
    "bio": [],
    "oral": [
