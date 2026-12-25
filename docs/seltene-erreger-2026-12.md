@@ -23,3 +23,14 @@ Dosen der Gram-negativ-, Gram-positiv-, Pilz- und NTM-Zeilen außer M. ulcerans 
 ## Nachtrag (v2026.12.25.12): Quellenprüfung Exserohilum/Mucorales
 - **Exserohilum:** Voriconazol 6 mg/kg alle 12 h als CDC-Empfehlung im Ausbruch 2012 bestätigt (hochdosiert; Kombination mit liposomalem AmB anfangs verbreitet, später bei Patienten ohne ZNS-Beteiligung auf Monotherapie reduziert). Frühere Entwurfsdosis (6 mg/kg Tag 1, dann 4 mg/kg) ersetzt. AmB-Dosis und Therapiedauer nicht verifiziert – bleibt Entwurf.
 - **Weitere Mucorales:** Label Leitlinie (ECMM/MSG 2019: liposomales AmB hochdosiert stark empfohlen, Isavuconazol/Posaconazol mäßig, Chirurgie stark). Dosen unverändert vom bestehenden Mucor/Rhizopus-Eintrag übernommen und hier nicht neu am Volltext geprüft; Besonderheiten einzelner Gattungen (z. B. Cunninghamella) nicht belegt.
+
+## Nachtrag (v2026.12.25.13): Quellenprüfung NTM
+Quelle: ATS/IDSA-Stellungnahme 2007 (Griffith et al., AJRCCM 175:367; Volltext am ATS-PDF gelesen). Wichtigster Befund: Die Leitlinie 2020 (Daley et al.) behandelt nur **Lungenerkrankung** durch MAC, M. kansasii, M. xenopi, M. abscessus – die früher verwendete Angabe „ATS/IDSA 2020 Extrapolation, 12 Monate nach Konversion" war für die seltenen Arten nicht tragfähig und wurde entfernt.
+- **M. malmoense/szulgai/simiae:** jetzt je Art: malmoense INH + RIF + EMB ± Makrolid/FQ; szulgai 3-4 Wirkstoffe, extrapulmonal 4-6 Monate; simiae Clarithromycin + Moxifloxacin + TMP/SMX. Keine Dosen in der Quelle (Standarddosen), keine Dauer für malmoense/simiae.
+- **M. scrofulaceum/genavense:** genavense Clarithromycin-haltig (Ethambutol nur begrenzt aktiv – Ethambutol aus der Kombination entfernt); scrofulaceum Therapie kontrovers, Exzision bei Lymphadenitis (Analogie MAC).
+- **M. mucogenicum/peregrinum:** Empfindlichkeitsmuster bestätigt; Dauer nicht artspezifisch angegeben (RGM-Knochen 6 Monate). Katheter-Dauer „2-4 Wochen" entfernt (nicht belegt).
+- **M. immunogenum/senegalense/porcinum:** M. immunogenum resistent gegen Ciprofloxacin, Doxycyclin, Cefoxitin, Tobramycin, Sulfonamide – diese aus der Oral-Spalte entfernt; Dauer RGM Knochen 6 Monate, schwere Weichteilinfektion mind. 4 Monate (aus Daten zu M. abscessus/chelonae/fortuitum übertragen).
+- **M. gordonae u. a.:** kein empfohlenes Regime in der Quelle; Therapie nur bei gesicherter Infektion. Zu flavescens/lentiflavum/celatum keine Angaben in der geprüften Quelle.
+- **M. haemophilum:** Label Fallserien, Quellenhinweis ergänzt (Ethambutol unwirksam; Lymphadenitis: Exzision).
+- M. fortuitum, M. chelonae: bestehende Einträge stimmen mit der Quelle überein (Knochen 6 Monate, ≥2 Wirkstoffe, erm(39)-Makrolidwarnung bei fortuitum, Fremdkörperentfernung) – keine Änderung.
+Nicht geprüft: Abschnitt M. celatum (nicht im gelesenen Text), ATS-Volltext Seiten ab 300.000 Zeichen.
