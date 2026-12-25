@@ -120,3 +120,9 @@ Quellen (PubMed/Consensus): Jenks 2020 (Clin Microbiol Infect, FungiScope, n=41)
 - **Aktinomykose:** Dauer als Gesamtdauer 6-12 Monate (statt i.v. 4-6 Wochen + oral 6-12 Monate); kürzere Therapie je nach Lokalisation/Ansprechen möglich.
 - **Nocardia:** Dauer 6 Monate nur für Lunge (nicht schwer: Monotherapie ausreichend), disseminiert länger; 12 Monate bei ZNS/Immunsuppression bleiben als Standardangabe ohne neue Quelle.
 Consensus war wegen Ratenlimit nur teilweise nutzbar; Pilz-Blöcke Candida/Aspergillus/Mucor stehen noch aus.
+
+## Gegenprüfung Block 7: Mucormykose und Aspergillose (v2026.12.25.36)
+Quellen (PubMed): Cornely 2019 (ECMM/MSG-Globalleitlinie Mukormykose, doi 10.1016/S1473-3099(19)30312-3); Patterson/Ullmann, Executive Summary ESCMID-ECMM-ERS 2017 (Clin Microbiol Infect 2018).
+- **Mucor/Rhizopus:** Regime (L-AmB 5-10 mg/kg Erstlinie, Isavuconazol/Posaconazol Alternativen, Operation) durch die Leitlinie bestätigt; Evidenzstufe von „ohne Angabe“ auf Leitlinie gesetzt.
+- **Aspergillus fumigatus:** Voriconazol/Isavuconazol als Erstlinie bestätigt; Kombination bei Azolresistenz >10 % stammt nicht aus dieser Leitlinie (dort Kombinationen als Primärtherapie nicht empfohlen) – im Eintrag vermerkt; Evidenzstufe Leitlinie.
+- **Fusarium, Candida (non-albicans):** PubMed ohne Treffer bzw. IDSA 2016 als Basis; keine Änderung.
