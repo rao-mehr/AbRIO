@@ -15822,7 +15822,7 @@
   "a": [
    [
     "Vancomycin oder Linezolid",
-    "zusätzlich bei extrem schwerem Verlauf bzw. Makrolid-/Penicillinresistenz (UKHSA 2025): Linezolid 600 mg alle 12 h, Vancomycin nach Spiegel – nach Antibiogramm, mit Infektiologie"
+    "zusätzlich bei extrem schwerem Verlauf (UKHSA 2025: zusätzlich zu Penicillin + Makrolid, 14 Tage; Dosierung laut BNF). Bei Makrolid-/Penicillinresistenz: Therapie mit UKHSA/Infektiologie abstimmen: Linezolid 600 mg alle 12 h, Vancomycin nach Spiegel – nach Antibiogramm, mit Infektiologie"
    ]
   ],
   "o": [
@@ -15841,7 +15841,7 @@
   ],
   "olabel": "Amoxicillin steht nicht in der UKHSA-Tabelle; nur bei nicht-toxigenen Stämmen nach Antibiogramm erwägen",
   "dur": "Toxigene Diphtherie 14 Tage (UKHSA 2025). Invasive nicht-toxigene Infektion (Endokarditis/Osteomyelitis/Fremdmaterial): in der UKHSA-Leitlinie nicht geregelt – individuell nach Antibiogramm, analog grampositiver Fremdmaterialinfektion (PJI 12 Wo.) – nur Fallberichte/Fallserien (u. a. septische Arthritis 2025, Prothesen-Isolate 1999), keine Therapieleitlinie",
-  "note": "Toxigene Stämme: Diphtherie-Antitoxin (frühzeitig, bei klinischem Verdacht nicht auf Bestätigung warten), Isolierung, Kontaktprophylaxe. Als „Diphtheroid“ fehlgedeutet; nicht-toxigene Stämme verursachen selten invasive Infektionen (Endokarditis, Osteomyelitis, septische Arthritis, Fremdmaterial). Toxinnachweis (PCR/Elek) am Referenzlabor. Anzeigepflichtig (EpiG): Erkrankungs- und Todesfälle.",
+  "note": "Toxigene Stämme: Diphtherie-Antitoxin (frühzeitig, bei klinischem Verdacht nicht auf Bestätigung warten), Isolierung, Kontaktprophylaxe. Als „Diphtheroid“ fehlgedeutet; nicht-toxigene Stämme verursachen selten invasive Infektionen (Endokarditis, Osteomyelitis, septische Arthritis, Fremdmaterial). Toxinnachweis (PCR/Elek) am Referenzlabor. Anzeigepflichtig (EpiG): Erkrankungs- und Todesfälle. UKHSA 2025 (Abschnitt 2.10, nicht-toxigen): Therapie nach lokalem Antibiogramm; niedrige Schwelle für Abklärung tiefer/systemischer Infektion, frühe Echokardiographie erwägen, Endokarditis mit Kardiologie/Herzchirurgie besprechen.",
   "pi": "",
   "pig": {
    "head": "Corynebacterium diphtheriae",
@@ -16819,7 +16819,7 @@
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Individuell; Fremdmaterial analog Enterobacterales 12 Wochen (Entwurf, Fallberichte)",
-  "note": "Sammeleintrag für kaum beschriebene Enterobacterales (Cronobacter sakazakii v. a. Neugeborene/Immunsupprimierte; Leclercia adecarboxylata, Kluyvera, Rahnella, Ewingella: Einzelfallberichte bei Immunsuppression/Fremdmaterial). Keine erregerspezifischen Leitlinien; Therapie streng nach Antibiogramm, Resistenzmechanismen (AmpC/ESBL) beachten.",
+  "note": "Sammeleintrag für kaum beschriebene Enterobacterales (Cronobacter sakazakii v. a. Neugeborene/Immunsupprimierte; Leclercia adecarboxylata, Kluyvera, Rahnella, Ewingella: Einzelfallberichte bei Immunsuppression/Fremdmaterial). Keine erregerspezifischen Leitlinien; Therapie streng nach Antibiogramm, Resistenzmechanismen (AmpC/ESBL) beachten. Quellen: CDC (Cronobacter: Antibiogramm wegen MDR-Stämmen, Meningitis v. a. <2 Monate), Kluyvera-Review 2025 (häufig Bakteriämie, Harnwege, intraabdominell, Weichteile; ESBL-Gene, Carbapenemasen möglich; günstiger Verlauf 89 %, Mortalität 4,3 %). Osteoartikuläre Daten kaum vorhanden, Dosen/Dauer nicht quellenbasiert.",
   "pi": "",
   "pig": {
    "head": "Seltene Enterobacterales – nur Fallberichte",
@@ -16856,7 +16856,7 @@
    "rahnella"
   ],
   "lk": "gn",
-  "ev": "Entwurf"
+  "ev": "Fallserien"
  },
  {
   "n": "Acinetobacter non-baumannii (lwoffii, pittii, nosocomialis, ursingii)",
@@ -17678,7 +17678,7 @@
   ],
   "olabel": "oraler Switch praktisch nur Linezolid",
   "dur": "PJI 12 Wochen, Gelenk 4 Wochen (Entwurf, analog PIF Enterokokken)",
-  "note": "Typischer Krankenhaus-Enterokokkus: ampicillin-resistent, Vancomycin noch wirksam. Eigener Eintrag E. faecium (VRE) beschreibt die Vancomycin-resistente Variante. Aminoglykosid-Synergismus nur bei Endokarditis. Rifampicin nur selektiv.",
+  "note": "Typischer Krankenhaus-Enterokokkus: ampicillin-resistent, Vancomycin noch wirksam. Eigener Eintrag E. faecium (VRE) beschreibt die Vancomycin-resistente Variante. Aminoglykosid-Synergismus nur bei Endokarditis. Rifampicin nur selektiv. Quelle: Renz et al. 2019 (BMC Infect Dis, 75 enterokokkale PJI, davon 10 E. faecium): 97 % der Isolate Vancomycin-sensibel, 100 % Daptomycin-sensibel; Aminopenicillin bei Ampicillin-sensiblen, Vancomycin/Linezolid bei resistenten Isolaten gängige Empfehlung (Übersichtsangabe der Autoren). Dosen und Dauer nicht an Primärquelle geprüft.",
   "pi": "",
   "pig": {
    "head": "E. faecium Ampicillin-R / Vanco-S",
@@ -18169,12 +18169,12 @@
    ],
    [
     "Doxycyclin",
-    "100 mg p.o. alle 12 h – nach Antibiogramm"
+    "100 mg p.o. alle 12 h – nur nach Antibiogramm, nicht belegt"
    ]
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Fremdmaterial 12 Wochen, Katheter entfernen, Knochen 6 Wochen (Entwurf, Fallberichte)",
-  "note": "Umwelt-/Hautkeime, Katheter- und Fremdmaterial-assoziiert bei Immunsuppression; Einzelnachweis oft Kontamination. Meist Vancomycin-empfindlich, Beta-Laktam-Empfindlichkeit variabel. Identifikation per MALDI-TOF/16S.",
+  "note": "Umwelt-/Hautkeime, Katheter- und Fremdmaterial-assoziiert bei Immunsuppression; Einzelnachweis oft Kontamination. Meist Vancomycin-empfindlich, Beta-Laktam-Empfindlichkeit variabel (Brevibacterium: in der Übersicht hohe Resistenz gegen TMP/SMX, Clindamycin und gängige Beta-Laktame). Identifikation per MALDI-TOF/16S. Quellen: Übersichten 2024/2025 (Cellulosimicrobium: 40 Fälle, v. a. Immunsuppression/Fremdkörper, häufigste Form Katheterbakteriämie, Vancomycin am häufigsten eingesetzt, Resistenz minimal, Fremdkörper entfernen; Brevibacterium: Vancomycin empirisch, Mortalität ca. 10 %). Knochen-/Gelenkdaten nur Einzelfälle; Dauer und Dosen von Daptomycin/Meropenem nicht belegt.",
   "pi": "",
   "pig": {
    "head": "Seltene Aktinobakterien",
@@ -18210,7 +18210,7 @@
    "microbacterium"
   ],
   "lk": "gpos",
-  "ev": "Entwurf"
+  "ev": "Fallserien"
  },
  {
   "n": "Streptococcus iniae (Fisch-Zoonose)",

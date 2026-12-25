@@ -87,3 +87,11 @@ Quellen: MMWR 1996 und EID 2009 (S. iniae), Fallberichte P. stutzeri (PJI), Koho
 - **Alcaligenes/Delftia:** Pip/Tazo und Ciprofloxacin aus Erstlinie in Alternativen (Alcaligenes-Empfindlichkeit <50 %); Delftia-Daten ergänzt. Label Fallserien.
 - **Edwardsiella/Plesiomonas:** Resistenz-Hinweise; Regimen weiter Entwurf.
 Nicht geprüft: Seltene Enterobacterales (Cronobacter u. a.), E. faecium (Vancomycin-sensibel), Seltene Aktinobakterien, Corynebacterium diphtheriae/ulcerans (UKHSA-Bezug unverändert).
+
+## Quellenprüfung Block 4 (v2026.12.25.20)
+Quellen: Renz 2019 (enterokokkale PJI), Übersichten Cellulosimicrobium (2024) und Brevibacterium (2025), CDC Cronobacter, Kluyvera-Review 2025, UKHSA Diphtherie-Leitlinie Juli 2025 (Tabellen 1a/1b, Abschnitt 2.10).
+- **E. faecium (Vanco-sensibel):** Vancomycin-Empfindlichkeit 97 %, Daptomycin 100 % in PJI-Kohorte; Dosen/Dauer weiter Entwurf.
+- **Seltene Aktinobakterien:** Vancomycin bestätigt; Brevibacterium-Resistenzhinweis; Doxycyclin als nicht belegt markiert; Label Fallserien.
+- **Seltene Enterobacterales:** Antibiogramm-Pflicht und ESBL/Carbapenemase-Hinweis belegt; kaum Knochen-/Gelenkdaten; Label Fallserien.
+- **Diphtherie:** Dosen und Dauer gegen UKHSA-Tabellen 1a/1b bestätigt. Korrigiert: Vancomycin/Linezolid steht in der UKHSA-Leitlinie nur bei extrem schwerem Verlauf, nicht bei Resistenz. Nicht-toxigene Infektion: Hinweise aus Abschnitt 2.10 ergänzt. Anhang 3 (Kontakte) nicht gelesen.
+Alle Entwurf-Einträge sind damit mindestens einmal gegen eine Quelle geprüft; Dosen einzelner seltener Erreger bleiben ohne Primärquelle.
