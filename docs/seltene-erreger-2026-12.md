@@ -126,3 +126,9 @@ Quellen (PubMed): Cornely 2019 (ECMM/MSG-Globalleitlinie Mukormykose, doi 10.101
 - **Mucor/Rhizopus:** Regime (L-AmB 5-10 mg/kg Erstlinie, Isavuconazol/Posaconazol Alternativen, Operation) durch die Leitlinie bestätigt; Evidenzstufe von „ohne Angabe“ auf Leitlinie gesetzt.
 - **Aspergillus fumigatus:** Voriconazol/Isavuconazol als Erstlinie bestätigt; Kombination bei Azolresistenz >10 % stammt nicht aus dieser Leitlinie (dort Kombinationen als Primärtherapie nicht empfohlen) – im Eintrag vermerkt; Evidenzstufe Leitlinie.
 - **Fusarium, Candida (non-albicans):** PubMed ohne Treffer bzw. IDSA 2016 als Basis; keine Änderung.
+
+## Gegenprüfung Block 8: Candida-PJI (v2026.12.25.38)
+Quellen (Consensus): Dinh 2024 (Clin Infect Dis, n=269, internationale Kohorte), Saconi 2020 (Medicine, Fallserie n=11), Gamaletsou 2022 (Clin Microbiol Rev, osteoartikuläre Mykosen), Sznajder 2025 (J Clin Med, Review).
+- Vier Candida-Einträge (albicans, glabrata, krusei, tropicalis) um PJI-Dauer und -Prognose ergänzt: Median 92 Tage Antimykotikum (Kohorte), meist 6 Monate (Fallserie); Heilung 58 %, DAIR schlechter (47 % vs. 67-69 %).
+- Die vorhandene Aussage „Wechsel bevorzugt“ bei DAIR wird durch die Kohorte gestützt.
+- Fusarium: PubMed/Consensus ohne passende Leitlinie, keine Änderung. ECMM-2025-Anhang weiter nicht lesbar.
