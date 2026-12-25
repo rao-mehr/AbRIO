@@ -49,3 +49,10 @@ Prüfung, ob CoNS, Acinetobacter, Enterobacter/Serratia und ESBL eigene Syndrom-
 - **Syndrom-Einstieg:** Der Empirie-Assistent existierte bereits; neu sind Schnellzugriffe auf der Startseite (PJI, FRI, septische Arthritis, Spondylodiszitis, diabetischer Fuß) und Querverweise zu Strategie, Dosierung und Oral-Switch.
 - **Rifampicin-Interaktionen:** Tool existierte bereits; ergänzt um Thrombozytenaggregationshemmer, AUC-Werte (MacDougall 2022, PubMed) und Triazol-Hinweis (Lewis 2024, PubMed). Scite war nicht nutzbar (kostenpflichtig).
 - **Accessibility-Scan (Playwright):** Touch-Ziele der neuen Elemente ≥ 44 px, Gruppenköpfe mit aria-expanded, Fokus-Rahmen für neue Schaltflächen, Navigationsleiste bricht bei 200 % Zoom um. Offen: Klassen-Seitenleiste (34 px hoch) und Detail-Kopf bei sehr schmalen Viewports.
+
+## Design-Kritik und Politur (v2026.12.25.37)
+Ergebnis der Design-Kritik (Handy, 390 px):
+- **Startseite:** Die fünf Syndrom-Schnellzugriffe belegten als Listenzeilen fast eine Bildschirmhöhe und schoben „Häufige PJI-Erreger“ nach unten → jetzt umbrechende Pillen (44 px hoch), Leerraum über der Überschrift reduziert.
+- **Klassenseite:** Wörter wurden mitten im Wort getrennt („Cephalospo-rine“) und die Einträge waren 34 px hoch → Spalte 104 → 124 px, keine automatische Silbentrennung, Mindesthöhe 44 px.
+- **Gut:** klare Hierarchie in der Erregerkarte („Auf einen Blick“), konsistente Farbsemantik (Evidenz, Meldepflicht), gute Kontraste (siehe Prüfung oben).
+- **Offen:** horizontaler Überlauf der Erregerkarte bei sehr schmalen Viewports (≈ 200 % Zoom); Schriftgrößen der Mono-Kürzel (9,5-10 px) sind klein.
