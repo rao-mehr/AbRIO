@@ -9493,8 +9493,8 @@
    ]
   ],
   "olabel": "",
-  "dur": "Candidämie: 14 Tage ab erster neg. Blutkultur - Endokarditis ≥6 Wo. nach OP (länger bei Komplikationen/ohne OP) - ZNS 4 Wo. (nach Sx-Auflösung) - Osteomyelitis 6-12 Mo. - Augenbefall verlängern",
-  "note": "CVC-Entfernung empfohlen - Augenhintergrunduntersuchung - Therapie >=14 Tage ab neg. Blutkultur",
+  "dur": "Candidämie: 14 Tage ab erster neg. Blutkultur - Endokarditis ≥6 Wo. nach OP (länger bei Komplikationen/ohne OP) - ZNS 4 Wo. (nach Sx-Auflösung) - Osteomyelitis 6-12 Mo. - Augenbefall verlängern - PJI (Median 92 Tage in internationaler Kohorte n=269 und meist 6 Monate in Fallserie; Heilung nach DAIR 47 % vs. 67-69 % nach Wechsel; Dinh 2024)",
+  "note": "CVC-Entfernung empfohlen - Augenhintergrunduntersuchung - Therapie >=14 Tage ab neg. Blutkultur Candida-PJI (Dinh 2024, Clin Infect Dis, n=269): Heilung 58 % nach 2 Jahren; Misserfolg mit Alter >70 und DAIR assoziiert, C. parapsilosis mit besserem Ergebnis; Misserfolg nicht mit Azolen, Immunsuppression oder Therapiedauer verknüpft.",
   "pi": "Candida auf Implantat (Prothese, Katheter, Herzschrittmacher): | Implantatentfernung DRINGEND empfohlen (ESCMID/Pro-Implant) | IV-Phase: Echinocandin (Caspofungin 70 mg Loading -> 50 mg 1x/d) | Oral Step-down (nach Stabilisierung + sensibel): | Fluconazol 400 mg 1x/d | Therapie: >=14 Tage nach neg. Blutkultur | Bei Implantatretention (nicht möglich): >=6 Wochen | Langzeit-Fluconazol-Suppression wenn Entfernung unmöglich",
   "pig": {
    "head": "Candida auf Implantat (Prothese, Katheter, Herzschrittmacher)",
@@ -9581,8 +9581,8 @@
    ]
   ],
   "olabel": "Step-down nur nach Antimykogramm (dosisabhängig Fluconazol-sensibel, SDD)",
-  "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat",
-  "note": "Echinocandin ist Erstlinie (IDSA 2016). Fluconazol dosisabhängig sensibel (SDD): Umstellung auf Fluconazol 800 mg oder Voriconazol nur bei bestätigter Sensibilität; Echinocandin-Resistenz (FKS-Mutationen) beschrieben → Echinocandin-Testung erwägen. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11).",
+  "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat - PJI (Median 92 Tage in internationaler Kohorte n=269 und meist 6 Monate in Fallserie; Heilung nach DAIR 47 % vs. 67-69 % nach Wechsel; Dinh 2024)",
+  "note": "Echinocandin ist Erstlinie (IDSA 2016). Fluconazol dosisabhängig sensibel (SDD): Umstellung auf Fluconazol 800 mg oder Voriconazol nur bei bestätigter Sensibilität; Echinocandin-Resistenz (FKS-Mutationen) beschrieben → Echinocandin-Testung erwägen. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11). Candida-PJI (Dinh 2024, Clin Infect Dis, n=269): Heilung 58 % nach 2 Jahren; Misserfolg mit Alter >70 und DAIR assoziiert, C. parapsilosis mit besserem Ergebnis; Misserfolg nicht mit Azolen, Immunsuppression oder Therapiedauer verknüpft.",
   "pi": "Candida glabrata auf Implantat: | Implantatentfernung/Wechsel bevorzugt | IV: Echinocandin (Erstlinie) | Step-down nur nach Antimykogramm: Fluconazol 800 mg 1x/d oder Voriconazol 200-300 mg alle 12 h | Dauer: Candidämie ≥14 Tage ab neg. Kultur; osteoartikulär 6-12 Monate (IDSA 2016)",
   "pig": {
    "head": "Candida glabrata auf Implantat",
@@ -9674,8 +9674,8 @@
    ]
   ],
   "olabel": "Fluconazol intrinsisch UNWIRKSAM – nur Voriconazol (nach Antimykogramm)",
-  "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat",
-  "note": "Fluconazol-intrinsisch resistent: nie Fluconazol. Echinocandin, liposomales AmB oder Voriconazol sind laut IDSA 2016 empfohlen; Step-down oral mit Voriconazol bei ausgewählten Fällen. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11).",
+  "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat - PJI (Median 92 Tage in internationaler Kohorte n=269 und meist 6 Monate in Fallserie; Heilung nach DAIR 47 % vs. 67-69 % nach Wechsel; Dinh 2024)",
+  "note": "Fluconazol-intrinsisch resistent: nie Fluconazol. Echinocandin, liposomales AmB oder Voriconazol sind laut IDSA 2016 empfohlen; Step-down oral mit Voriconazol bei ausgewählten Fällen. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11). Candida-PJI (Dinh 2024, Clin Infect Dis, n=269): Heilung 58 % nach 2 Jahren; Misserfolg mit Alter >70 und DAIR assoziiert, C. parapsilosis mit besserem Ergebnis; Misserfolg nicht mit Azolen, Immunsuppression oder Therapiedauer verknüpft.",
   "pi": "Candida krusei auf Implantat: | Implantatentfernung/Wechsel bevorzugt | IV: Echinocandin oder liposomales AmB | Oral Step-down: Voriconazol 200-300 mg alle 12 h | Fluconazol UNWIRKSAM | Dauer: Candidämie ≥14 Tage ab neg. Kultur; osteoartikulär 6-12 Monate (IDSA 2016)",
   "pig": {
    "head": "Candida krusei auf Implantat",
@@ -9773,8 +9773,8 @@
    ]
   ],
   "olabel": "Step-down meist mit Fluconazol möglich – Antimykogramm vor Umstellung",
-  "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat",
-  "note": "Meist azolsensibel (zunehmend Fluconazol-resistente Stämme beschrieben). Hohe Mortalität bei Neutropenie/hämatologischen Patienten. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11).",
+  "dur": "Candidämie 14 Tage ab neg. Blutkultur - Endokarditis 6 Wo. - Augenuntersuchung obligat - PJI (Median 92 Tage in internationaler Kohorte n=269 und meist 6 Monate in Fallserie; Heilung nach DAIR 47 % vs. 67-69 % nach Wechsel; Dinh 2024)",
+  "note": "Meist azolsensibel (zunehmend Fluconazol-resistente Stämme beschrieben). Hohe Mortalität bei Neutropenie/hämatologischen Patienten. Biofilmbildner auf Fremdmaterial: Implantatentfernung/Wechsel bevorzugt (PIF v11). Candida-PJI (Dinh 2024, Clin Infect Dis, n=269): Heilung 58 % nach 2 Jahren; Misserfolg mit Alter >70 und DAIR assoziiert, C. parapsilosis mit besserem Ergebnis; Misserfolg nicht mit Azolen, Immunsuppression oder Therapiedauer verknüpft.",
   "pi": "Candida tropicalis auf Implantat: | Implantatentfernung/Wechsel bevorzugt | IV: Echinocandin | Oral Step-down: Fluconazol 400-800 mg bei Sensibilität, sonst Voriconazol 200-300 mg alle 12 h | Dauer: Candidämie ≥14 Tage ab neg. Kultur; osteoartikulär 6-12 Monate (IDSA 2016)",
   "pig": {
    "head": "Candida tropicalis auf Implantat",
