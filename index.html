@@ -133,7 +133,7 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 
 /* segmented control (syndrome tabs) */
 .syn{display:flex;background:var(--fill);border-radius:9px;padding:2px;margin:13px 16px 2px;gap:2px;border:0}
-.stab{flex:1;border:0;background:transparent;border-radius:7px;padding:7px 2px;font:600 13px var(--sans);color:var(--tx);cursor:pointer;transition:.12s;white-space:normal;line-height:1.15;letter-spacing:-.2px}
+.stab{flex:1;min-height:44px;border:0;background:transparent;border-radius:7px;padding:7px 2px;font:600 13px var(--sans);color:var(--tx);cursor:pointer;transition:.12s;white-space:normal;line-height:1.15;letter-spacing:-.2px}
 .stab.on{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 1px rgba(0,0,0,.04);color:var(--tx)}
 .stab:not(.on):active{opacity:.5}
 
@@ -281,7 +281,7 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 .upd button{border:0;border-radius:10px;background:var(--teal);color:#fff;font:600 15px var(--sans);padding:10px 14px;min-height:44px;cursor:pointer}
 .upd button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .cls-search{width:calc(100% - 32px - env(safe-area-inset-left) - env(safe-area-inset-right));margin-left:calc(16px + env(safe-area-inset-left));display:block;box-sizing:border-box}
-.navbar{display:flex;align-items:center;justify-content:space-between;margin:2px 8px 2px}
+.navbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:2px 8px 2px}
 .backBtn,.favBtn{background:none;border:0;cursor:pointer;font:400 17px var(--sans);color:var(--teal);padding:8px 8px;min-height:44px;display:inline-flex;align-items:center;gap:4px;-webkit-tap-highlight-color:transparent}
 .backBtn svg{width:12px;height:20px}
 .favBtn svg{width:24px;height:24px}
@@ -435,7 +435,7 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .lgh span:first-child{flex:1}
 .li.gh-hide{display:none}
 
-.fopen{font:600 14px var(--sans);color:var(--teal);background:var(--card);border:1px solid var(--qa-bd);border-radius:999px;padding:6px 14px;margin-left:8px;cursor:pointer}
+.fopen{font:600 14px var(--sans);color:var(--teal);background:var(--card);border:1px solid var(--qa-bd);border-radius:999px;padding:0 14px;min-height:44px;margin-left:8px;cursor:pointer}
 .qsrc{margin:8px 16px 0;background:var(--card);border:1px solid var(--qa-bd);border-radius:12px;padding:0 14px}
 .qsrc summary{cursor:pointer;list-style:none;padding:11px 0;font:500 13.5px var(--sans);color:var(--tx2)}
 .qsrc summary::-webkit-details-marker{display:none}
@@ -445,9 +445,20 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .qsrc-b{padding:0 0 12px;font:400 13.5px var(--sans);line-height:1.5;color:var(--tx)}
 
 .dseg{display:flex;gap:2px;margin:10px 16px 6px;padding:2px;background:var(--fill);border-radius:10px}
-.dseg button{flex:1;border:0;background:transparent;color:var(--tx);font:600 14px var(--sans);padding:8px 6px;border-radius:8px;cursor:pointer}
+.dseg button{flex:1;border:0;background:transparent;color:var(--tx);font:600 14px var(--sans);min-height:44px;padding:0 6px;border-radius:8px;cursor:pointer}
 .dseg button.on{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12);color:var(--head)}
 .dstand{margin:22px 16px 8px;text-align:center;font:400 12px var(--sans);color:var(--tx2);line-height:1.4}
+
+.navr{display:flex;align-items:center;gap:6px}
+.cmpBtn{border:1px solid var(--qa-bd);background:var(--card);color:var(--teal);font:600 13.5px var(--sans);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer}
+.cmpBtn.on{background:var(--teal);color:var(--on-tx);border-color:var(--teal)}
+
+.dxlinks{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.dxlinks .fopen{margin-left:0}
+
+.lgh{min-height:44px}
+.cmpBtn:focus-visible,.fopen:focus-visible,.dseg button:focus-visible,.lgh:focus-visible,.qsrc summary:focus-visible,.stab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.iconBtn{position:relative}.iconBtn::after{content:'';position:absolute;inset:-5px}
 </style>
 </head>
 <body>
@@ -471,7 +482,7 @@ details.fold .col .drug{padding-left:0;padding-right:0}
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.26 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.32 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -712,7 +723,7 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
   var rc={'ja':'var(--ok)','bedingt':'var(--mid)'}[e.impl.rif]||'var(--off)';
   var ev=evLevel(e);
   var fav=isFav(e.n);
-  var h='<div class="navbar"><button class="backBtn" id="backBtn" aria-label="Zurück"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2L2 10l8 8"/></svg>Zurück</button><button class="favBtn" id="favBtn" aria-pressed="'+fav+'" aria-label="'+(fav?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg></button></div>';
+  var h='<div class="navbar"><button class="backBtn" id="backBtn" aria-label="Zurück"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2L2 10l8 8"/></svg>Zurück</button><span class="navr"><button class="cmpBtn'+(ECMP.indexOf(e.n)>-1?' on':'')+'" id="cmpBtn" aria-pressed="'+(ECMP.indexOf(e.n)>-1)+'">'+(ECMP.indexOf(e.n)>-1?'✓ Vergleich':'+ Vergleich')+'</button><button class="favBtn" id="favBtn" aria-pressed="'+fav+'" aria-label="'+(fav?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg></button></span></div>';
   h+='<div class="card"><div class="chd"><div class="cname">'+esc(e.n)+'</div><div class="cgrp" style="color:'+gc+'">'+esc(e.g)+'</div></div>';
   h+='<div class="impl"><span class="evbadge" style="color:'+ev.c+';border-color:'+ev.c+'">'+ev.t+'</span>';
   h+='<span class="ichip"><span class="dot" style="background:'+pc+'"></span><span class="k">PJI</span><span class="v" style="color:'+pc+'">'+esc(e.impl.pji)+'</span></span>';
@@ -743,9 +754,11 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
   if(e.wu){var wb=bulletList(e.wu);h+='<details class="fold" open><summary>Abklärung</summary><div class="fold-b">'+(wb||esc(e.wu))+'</div></details>';}
   var lp=lokalPanel(e);
   if(lp)h+='<details class="fold"><summary>Lokale Antibiotika</summary><div class="fold-b">'+lp.replace('<div class="col-h">LOKALE ANTIBIOTIKA</div>','')+'</div></details>';
-  h+='</div></div>';
+  h+='</div></div>'+cmpBar();
   var v=document.getElementById('view');v.innerHTML=h;
   var bb=document.getElementById('backBtn');if(bb)bb.addEventListener('click',goBack);
+  var cb=document.getElementById('cmpBtn');if(cb)cb.addEventListener('click',function(){var k=ECMP.indexOf(e.n);if(k>-1)ECMP.splice(k,1);else{if(ECMP.length>=3)ECMP.shift();ECMP.push(e.n);}detail(e,CSYN);});
+  var ecg=document.getElementById('ecGo');if(ecg)ecg.addEventListener('click',compareE);var ecc=document.getElementById('ecClr');if(ecc)ecc.addEventListener('click',function(){ECMP=[];detail(e,CSYN);});
   var fb=document.getElementById('favBtn');if(fb)fb.addEventListener('click',function(){toggleFav(e.n);var on=isFav(e.n);fb.setAttribute('aria-pressed',on);fb.setAttribute('aria-label',on?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen');});
   v.querySelectorAll('.stab').forEach(function(b){b.addEventListener('click',function(){detail(e,b.dataset.syn);});});
   window.scrollTo({top:0,behavior:'smooth'});}
@@ -773,8 +786,10 @@ function filtSummary(){var p=[];
   if(FILT.dair)p.push({moeglich:'möglich',dtt:'DTT',wechsel:'Wechsel'}[FILT.dair]);
   if(FILT.rif)p.push('Rifampicin');if(FILT.pif)p.push('PIF');if(FILT.wu)p.push('Abklärung');if(FILT.mp)p.push('Meldepflicht');
   return p.join(' · ');}
-function dirSeg(a){return '<div class="dseg" role="tablist"><button data-d="erreger" class="'+(a==='erreger'?'on':'')+'" role="tab" aria-selected="'+(a==='erreger')+'">Erreger</button><button data-d="klassen" class="'+(a==='klassen'?'on':'')+'" role="tab" aria-selected="'+(a==='klassen')+'">Wirkstoffklassen</button></div>';}
-document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;if(b.dataset.d==='klassen')classes();else{FOPEN=false;browse();}window.scrollTo(0,0);});
+function dirSeg(a){function bt(k,t){return '<button data-d="'+k+'" class="'+(a===k?'on':'')+'" role="tab" aria-selected="'+(a===k)+'">'+t+'</button>';}
+  return '<div class="dseg" role="tablist">'+bt('erreger','Erreger')+bt('ab','Antibiotika')+bt('af','Antimykotika')+'</div>';}
+document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;
+  if(b.dataset.d==='erreger'){FOPEN=false;browse();}else{CLSSEC=b.dataset.d;CLSQ='';CLSEXP=null;classes();}window.scrollTo(0,0);});
 var COLL={};
 function browse(){LAST=browse;go('#/filter');
   var anyFilt=FILT.g||FILT.pji||FILT.dair||FILT.rif||FILT.pif||FILT.wu||FILT.mp;
@@ -806,7 +821,7 @@ function browse(){LAST=browse;go('#/filter');
     if(grouped)items.forEach(function(e){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);cnt[k]=(cnt[k]||0)+1;});
     h+='<div class="lst">';
     items.forEach(function(e){var pc={'ja':'var(--pji-ja)','selten':'var(--mid)'}[e.impl.pji]||'var(--off)';
-      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
+      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" aria-expanded="'+(!shut)+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
       h+='<div class="li'+(grouped&&(((tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))!=='Häufige Erreger')&&!anyFilt&&COLL[tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g)]!==false)?' gh-hide':'')+'" data-gk="'+esc(tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))+'" data-i="'+e._i+'"><span><span class="gdot" style="background:'+(GC[e.g]||'var(--tx2)')+'"></span>'+esc(e.n)+mpMark(e)+'</span><span class="pj" style="color:'+pc+'">PJI '+esc(e.impl.pji)+'</span></div>';});
     h+='</div>';}
   var v=document.getElementById('view');v.innerHTML=h;
@@ -820,7 +835,7 @@ function browse(){LAST=browse;go('#/filter');
     browse();});});
   v.querySelectorAll('.freset').forEach(function(rst){rst.addEventListener('click',function(){FILT={g:null,pji:null,dair:null,rif:false,pif:false,wu:false,mp:false};browse();});});
   v.querySelectorAll('.li').forEach(function(li){li.addEventListener('click',function(){detail(DB[+li.dataset.i],SET.syn);});});
-  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');COLL[k]=!shut;
+  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');hd.setAttribute('aria-expanded',String(!shut));COLL[k]=!shut;
     v.querySelectorAll('.li').forEach(function(li){if(li.dataset.gk===k)li.classList.toggle('gh-hide',shut);});});});
 }
 /* ---------- Tools-Tab: Register, Übersicht, Werkzeugseiten, Info-Seite ---------- */
@@ -866,7 +881,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.26</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.32</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1144,9 +1159,10 @@ regTool({id:'strategie',grp:'dx',t:'DAIR oder Wechsel?',s:'PRO-IMPLANT-Algorithm
 /* Rifampicin ist starker Induktor von CYP3A4, CYP2C9/2C19, P-gp und UGT. */
 var RIX=[
   ['hiv','HIV-Therapie: Proteasehemmer, Doravirin, Etravirin, Nevirapin, Rilpivirin, Bictegravir, Cabotegravir, Cobicistat, Lenacapavir','ki','Kontraindiziert laut Fachinformation. Efavirenz, Dolutegravir, Raltegravir nur mit Dosisanpassung – HIV-Behandler einbinden.'],
-  ['azol','Azol-Antimykotika','ki','Voriconazol kontraindiziert. Itraconazol/Ketoconazol nicht empfohlen. Fluconazol: laut FI alternatives Antimykotikum verwenden. Posaconazol/Isavuconazol nicht in der FI-Tabelle, gleiches Prinzip.'],
-  ['doak','DOAKs (Apixaban, Rivaroxaban, Dabigatran, Edoxaban)','bad','Gleichzeitige Gabe nicht empfohlen (FI). Für die Dauer der Rifampicin-Therapie auf NMH umstellen. Edoxaban nicht in der FI-Tabelle, gleiches Prinzip.'],
-  ['vka','Vitamin-K-Antagonisten (Phenprocoumon, Warfarin)','bad','Sollte vermieden werden (FI). Wenn unumgänglich: INR engmaschig, v. a. bei Beginn und nach Ende – nach Absetzen INR-Anstieg.'],
+  ['azol','Azol-Antimykotika','ki','Voriconazol kontraindiziert. Itraconazol/Ketoconazol nicht empfohlen. Fluconazol: laut FI alternatives Antimykotikum verwenden. Posaconazol/Isavuconazol nicht in der FI-Tabelle, gleiches Prinzip (Isavuconazol-Exposition sinkt, Sang 2025; Rifampicin gehört zu den Wirkstoffen, die mit den meisten Triazolen nicht kombinierbar sind, Lewis 2024).'],
+  ['doak','DOAKs (Apixaban, Rivaroxaban, Dabigatran, Edoxaban)','bad','Gleichzeitige Gabe nicht empfohlen (FI); DOAK-AUC sinkt um 20–67 % je Substanz (MacDougall 2022). Für die Dauer der Rifampicin-Therapie auf NMH umstellen. Edoxaban nicht in der FI-Tabelle, gleiches Prinzip.'],
+  ['vka','Vitamin-K-Antagonisten (Phenprocoumon, Warfarin)','bad','Sollte vermieden werden (FI). Warfarin-AUC sinkt um 15–74 %, Dosis oft auf das 3- bis 5-Fache (Systematic Review, MacDougall 2022). Wenn unumgänglich: INR engmaschig, v. a. bei Beginn und nach Ende – nach Absetzen INR-Anstieg.'],
+  ['tah','Thrombozytenaggregationshemmer (Clopidogrel, Prasugrel, Ticagrelor)','mid','Clopidogrel: Aktivmetabolit steigt deutlich (Blutungsrisiko). Ticagrelor: Spiegel sinkt (Wirkverlust). Prasugrel kaum beeinflusst (MacDougall 2022, Systematic Review). Kardiologie einbinden.'],
   ['tx','Tacrolimus, Ciclosporin, Everolimus, Sirolimus, Mycophenolat, Azathioprin','bad','Nicht empfohlen – Risiko der Transplantatabstoßung. Wenn nötig nur mit Spiegeln und Transplantationszentrum.'],
   ['ctr','Hormonelle Kontrazeption (Pille, Pflaster, Ring, Implantat)','bad','Unwirksam. Zusätzlich nicht-hormonelle Verhütung während und bis 28 Tage nach Rifampicin-Ende (FSRH 2022).'],
   ['cefa','Cefazolin und Cephalosporine mit MTT-Seitenkette','mid','FI: gleichzeitige Gabe sollte vermieden werden (Vitamin-K-abhängige Gerinnungsstörung). In der PIF-Kombination Cefazolin + Rifampicin üblich – dann Gerinnung (Quick/INR) kontrollieren, ggf. Vitamin K.'],
@@ -1202,7 +1218,7 @@ function renderMon(){var el=document.getElementById('dxMo');if(!el)return;
 TOOLKEY.mo=function(v){MOS[v]=!MOS[v];renderMon();};
 
 regTool({id:'rif-ia',grp:'med',t:'Rifampicin-Interaktionen',s:'Komedikation prüfen',c:'#FF6B22',dom:'dxRi',render:renderRif,
-  src:'Fachinformation EREMFAT (Stand 02/2026), Abschn. 4.3–4.5 · FSRH CEU Drug Interactions with Hormonal Contraception 2022 · Niemi M et al. Clin Pharmacokinet 2003',
+  src:'Fachinformation EREMFAT (Stand 02/2026), Abschn. 4.3–4.5 · FSRH CEU Drug Interactions with Hormonal Contraception 2022 · Niemi M et al. Clin Pharmacokinet 2003 · MacDougall C et al. Pharmacotherapy 2022;42:343-361 (doi 10.1002/phar.2672, PubMed) · Lewis R et al. J Antimicrob Chemother 2024;79:1203-1217 (doi 10.1093/jac/dkae103, PubMed)',
   ic:'<circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/>'});
 regTool({id:'monitor',grp:'med',t:'Monitoring',s:'Labor unter Langzeittherapie',c:'var(--pi)',dom:'dxMo',render:renderMon,
   src:'Fachinformationen · IDSA-OPAT-Leitlinie 2018 · Vancomycin-Konsensus ASHP/IDSA 2020 · PIF v11 (Linezolid max. 4 Wochen)',
@@ -1358,8 +1374,9 @@ function renderEm(){var el=document.getElementById('dxEm');if(!el)return;
     h+=thBlock('1. Wahl','var(--teal)',P.f)+thBlock('Zusatz','var(--warn)',P.add)+thBlock('Alternative','var(--alt)',P.alt)
       +thBlock('Kulturnegativ – Fortsetzung','var(--oral)',P.cn)+thBlock('Dauer','var(--tx2)',P.dur)+thBlock('Vorher','var(--tx2)',P.pre)
       +thBlock('Beachten','var(--mid)',P.note);
+    h+='<div class="dxlinks">'+((EM.sit==='pji'||EM.sit==='fri')?'<button class="fopen" data-tool="strategie">DAIR oder Wechsel?</button>':'')+'<button class="fopen" data-tool="dosierung">Dosis anpassen</button><button class="fopen" data-tool="switch">Oraler Switch</button></div>';
     h+='<div class="dxnote">Dosen für normale Nierenfunktion – Anpassung im Tool Dosierung. Standarddosen der Pocket Guides als Einzeldosen ausgeschrieben (z. B. 3 × 3 g = 3 g alle 8 h).</div>';}
-  el.innerHTML=h+'</div>';}
+  el.innerHTML=h+'</div>';el.querySelectorAll('[data-tool]').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);window.scrollTo(0,0);});});}
 TOOLKEY.emsit=function(v){EM.sit=EM.sit===v?'':v;EM.v='';EM.f={};renderEm();};
 TOOLKEY.emv=function(v){EM.v=v;renderEm();};
 TOOLKEY.emall=function(v){EM.all=v;renderEm();};
@@ -1454,7 +1471,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn" data-clr="fav">Favoriten löschen <span>'+FAV.length+'</span></button>'
     +'<button class="set-btn" data-clr="rec">Verlauf löschen <span>'+RECENT.length+'</span></button>'
     +'<button class="set-btn" data-clr="all">Alle Einstellungen zurücksetzen</button></div>'
-    +'<div class="tl-foot">Version 2026.12.25.26 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.32 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1500,7 +1517,7 @@ function classes(){LAST=classes;setActiveTab('Klassen');go('#/klassen');
     main='<div class="kl-t">Suche: '+esc(q)+'</div>'+(results.length?results.map(function(r){return card(r.d,r.cls);}).join(''):'<div class="cls-empty">Keine Substanz gefunden.</div>');}
   else{main='<div class="kl-t">'+esc(arr[sel][0])+' <span>'+arr[sel][1].length+'</span></div>'+arr[sel][1].map(function(d){return card(d,'');}).join('');}
   var bar=CLSCMP.length?'<div class="kl-bar"><span>'+CLSCMP.length+' im Vergleich</span><button class="kl-bar-x" id="cmpClr">Leeren</button><button class="fdone" id="cmpGo"'+(CLSCMP.length<2?' disabled':'')+'>Vergleichen</button></div>':'';
-  document.getElementById('view').innerHTML=dirSeg('klassen')+'<input class="cls-search" id="clsq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Substanz oder Klasse suchen …" value="'+esc(CLSQ)+'">'
+  document.getElementById('view').innerHTML=dirSeg(CLSSEC)+'<input class="cls-search" id="clsq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Substanz oder Klasse suchen …" value="'+esc(CLSQ)+'">'
     +'<div class="kl">'+side+'<div class="kl-main">'+main+'</div></div>'+bar;
   var inp=document.getElementById('clsq');
   inp.addEventListener('input',function(){CLSQ=inp.value;var pos=inp.selectionStart;classes();var el=document.getElementById('clsq');if(el){el.focus();el.selectionStart=el.selectionEnd=pos;}});
@@ -1511,6 +1528,26 @@ function classes(){LAST=classes;setActiveTab('Klassen');go('#/klassen');
     if(i>-1)CLSCMP.splice(i,1);else{if(CLSCMP.length>=3)CLSCMP.shift();CLSCMP.push(d);}classes();});});
   var cc=document.getElementById('cmpClr');if(cc)cc.addEventListener('click',function(){CLSCMP=[];classes();});
   var cg=document.getElementById('cmpGo');if(cg)cg.addEventListener('click',compare);
+}
+var ECMP=[];
+function cmpBar(){return ECMP.length?'<div class="kl-bar" id="ecBar"><span>'+ECMP.length+' im Vergleich</span><button class="kl-bar-x" id="ecClr">Leeren</button><button class="fdone" id="ecGo"'+(ECMP.length<2?' disabled':'')+'>Vergleichen</button></div>':'';}
+function compareE(){LAST=compareE;go('#/vergleich');
+  var items=ECMP.map(function(nm){return DB.filter(function(x){return x.n===nm;})[0];}).filter(Boolean);
+  if(items.length<2){home();return;}
+  var cols='grid-template-columns:repeat('+items.length+',minmax(0,1fr))';
+  function ln(e){var SL=(e.lines&&e.lines[CSYN])||null;return {f:(SL&&SL.f)||e.f||[],o:(SL&&SL.o)||e.o||[]};}
+  function drug(a){return a&&a.length?'<b>'+esc(a[0][0])+'</b>'+(a[0][1]?'<br>'+esc(a[0][1]):''):'–';}
+  var R=[['1. Wahl',function(e){return drug(ln(e).f);}],['Oral',function(e){return drug(ln(e).o);}],
+    ['Rifampicin',function(e){return e.impl.pji==='nein'?'–':esc(e.impl.rif||'–');}],['DAIR',function(e){return e.impl.pji==='nein'?'–':esc(e.impl.dair||'–');}],
+    ['Dauer ('+CSYN+')',function(e){return esc(e.syn[CSYN]||e.dur||'–');}],['Evidenz',function(e){var v=evLevel(e);return '<span style="color:'+v.c+';font-weight:600">'+esc(v.t)+'</span>';}],
+    ['Meldepflicht',function(e){return e.mp?esc(e.mp.s==='ja'?'ja':'bedingt'):'nein';}]];
+  var h='<div class="navbar"><button class="backBtn" id="backBtn"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2L2 10l8 8"/></svg>Zurück</button><span></span></div>'
+    +'<div class="pg-h"><div class="pg-t sm">Erreger-Vergleich</div><div class="pg-s">Syndrom: '+esc(SYND[CSYN].label)+'</div></div><div class="cmp">';
+  h+='<div class="cmp-row cmp-head" style="'+cols+'">'+items.map(function(e){return '<b>'+esc(shortName(e.n))+'</b>';}).join('')+'</div>';
+  R.forEach(function(r){h+='<div class="cmp-k">'+r[0]+'</div><div class="cmp-row" style="'+cols+'">'+items.map(function(e){return '<span>'+r[1](e)+'</span>';}).join('')+'</div>';});
+  h+='</div><div class="dstand" style="margin:14px 16px 70px">Dosen und Evidenz je Erreger siehe Detailseite (Quelle &amp; Evidenz).</div>';
+  document.getElementById('view').innerHTML=h;window.scrollTo(0,0);
+  document.getElementById('backBtn').addEventListener('click',function(){if(NAVDEPTH>0)history.back();else home();});
 }
 function compare(){LAST=compare;go('#/klassen/vergleich');
   var R=[['sp','Spektrum'],['lu','Lücken'],['kn','Knochen/Biofilm'],['bv','Oral'],['do','Dosis'],['cv','Cave']];
@@ -1533,10 +1570,13 @@ function home(){LAST=home;setActiveTab('Suche');go('#/');var _q=document.getElem
   var top=DB.filter(function(x){return x.w===3&&x.impl&&x.impl.pji==='ja'&&!isFav(x.n);});
   var SIT_L=[['empirik','Erreger unbekannt','Empirische Therapie'],['prophylaxe','OP-Prophylaxe','Substanz, Dosis, Dauer'],['allergie','Beta-Laktam-Allergie','Was darf ich geben?'],['dosierung','Niere / Dialyse / Adipositas','Dosis anpassen'],['switch','Oraler Switch','Checkliste'],['strategie','DAIR oder Wechsel?','PJI-Strategie']];
   var SIT='<div class="recent sit"><div class="recent-h">Situation</div><div class="sit-grid">'+SIT_L.filter(function(s){return TOOLS.some(function(t){return t.id===s[0];});}).map(function(s){return '<button class="sitchip" data-tool="'+s[0]+'"><b>'+esc(s[1])+'</b><span>'+esc(s[2])+'</span></button>';}).join('')+'</div></div>';
+  var SYN_L=[['pji','PJI'],['fri','FRI'],['sa','Septische Arthritis'],['si','Spondylodiszitis'],['dfo','Diabetischer Fuß']];
+  var SYN='<div class="recent"><div class="recent-h">Syndrom → Empirie</div><div class="recent-chips">'+SYN_L.map(function(x){return '<button class="rchip synchip" data-syn="'+x[0]+'">'+esc(x[1])+'</button>';}).join('')+'</div></div>';
   var fv=sect('Favoriten',favs);
   if(!favs.length)fv='';
-  document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+fv+rc+sect('Häufige PJI-Erreger',top);
-  document.querySelectorAll('.rchip').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
+  document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+SYN+fv+rc+sect('Häufige PJI-Erreger',top);
+  document.querySelectorAll('.rchip:not(.synchip)').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
+  document.querySelectorAll('.synchip').forEach(function(b){b.addEventListener('click',function(){EM.sit=b.dataset.syn;EM.v='';EM.f={};tool('empirik');});});
   document.querySelectorAll('.sitchip').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);});});}
 var q=document.getElementById('q'),ac=document.getElementById('ac'),clr=document.getElementById('clr'),sel=-1,cur=[];
 function hl(name,term){var plain=esc(name);if(!term)return plain;try{return plain.replace(new RegExp('('+term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i'),'<mark>$1</mark>');}catch(e){return plain;}}
@@ -1552,7 +1592,7 @@ clr.addEventListener('click',function(){q.value='';clr.hidden=true;cur=[];ac.cla
 function setActiveTab(n){['Suche','Filter','Klassen','Tools','Info','Einstellungen'].forEach(function(x){var t=document.getElementById('tab'+x);if(t)t.classList.toggle('on',x===n||(x==='Filter'&&n==='Klassen'));});
   var sb=document.querySelector('.searchbox'),ks=document.getElementById('ksec');
   if(sb)sb.hidden=(n==='Klassen'||n==='Tools'||n==='Info'||n==='Einstellungen');
-  if(ks)ks.hidden=(n!=='Klassen');
+  if(ks)ks.hidden=true;
 }
 document.querySelectorAll('#ksec .stab').forEach(function(b){b.addEventListener('click',function(){
   CLSSEC=b.dataset.s;CLSQ='';CLSEXP=null;
@@ -1571,7 +1611,7 @@ window.addEventListener('scroll',function(){var hd=document.getElementById('hdr'
 var dbIssues=validateDB(DB);if(dbIssues.length)showDataWarning(dbIssues);
 function route(){ROUTING=true;try{var p=(location.hash||'#/').slice(2).split('/');
     if(p[0]==='e'&&p[1]){var nm=decodeURIComponent(p[1]);var e=DB.filter(function(x){return x.n===nm;})[0];if(e){detail(e,p[2]||'PJI');window.scrollTo(0,0);}else home();}
-    else if(p[0]==='filter')browse();else if(p[0]==='klassen'){if(p[1]==='vergleich'&&CLSCMP.length>1)compare();else classes();}else if(p[0]==='tools'||p[0]==='logik'){if(p[1])tool(p[1]);else tools();}else if(p[0]==='info')info();else if(p[0]==='einstellungen')settings();else home();
+    else if(p[0]==='vergleich'){if(ECMP.length>1)compareE();else home();}else if(p[0]==='filter')browse();else if(p[0]==='klassen'){if(p[1]==='vergleich'&&CLSCMP.length>1)compare();else classes();}else if(p[0]==='tools'||p[0]==='logik'){if(p[1])tool(p[1]);else tools();}else if(p[0]==='info')info();else if(p[0]==='einstellungen')settings();else home();
   }finally{ROUTING=false;}}
 window.addEventListener('popstate',function(){if(NAVDEPTH>0)NAVDEPTH--;route();});
 applyFont();ROUTING=true;setTheme(THEME);ROUTING=false;if(location.hash&&location.hash!=="#/")route();else if(SET.start==='tools')tools();else home();
@@ -1588,7 +1628,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.26';
+var APP_VERSION='2026.12.25.32';
 (function(){
   function checkUpdate(){
     if(!navigator.onLine||location.protocol==='file:')return;

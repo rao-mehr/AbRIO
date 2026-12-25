@@ -2,9 +2,10 @@
 /* Rifampicin ist starker Induktor von CYP3A4, CYP2C9/2C19, P-gp und UGT. */
 var RIX=[
   ['hiv','HIV-Therapie: Proteasehemmer, Doravirin, Etravirin, Nevirapin, Rilpivirin, Bictegravir, Cabotegravir, Cobicistat, Lenacapavir','ki','Kontraindiziert laut Fachinformation. Efavirenz, Dolutegravir, Raltegravir nur mit Dosisanpassung – HIV-Behandler einbinden.'],
-  ['azol','Azol-Antimykotika','ki','Voriconazol kontraindiziert. Itraconazol/Ketoconazol nicht empfohlen. Fluconazol: laut FI alternatives Antimykotikum verwenden. Posaconazol/Isavuconazol nicht in der FI-Tabelle, gleiches Prinzip.'],
-  ['doak','DOAKs (Apixaban, Rivaroxaban, Dabigatran, Edoxaban)','bad','Gleichzeitige Gabe nicht empfohlen (FI). Für die Dauer der Rifampicin-Therapie auf NMH umstellen. Edoxaban nicht in der FI-Tabelle, gleiches Prinzip.'],
-  ['vka','Vitamin-K-Antagonisten (Phenprocoumon, Warfarin)','bad','Sollte vermieden werden (FI). Wenn unumgänglich: INR engmaschig, v. a. bei Beginn und nach Ende – nach Absetzen INR-Anstieg.'],
+  ['azol','Azol-Antimykotika','ki','Voriconazol kontraindiziert. Itraconazol/Ketoconazol nicht empfohlen. Fluconazol: laut FI alternatives Antimykotikum verwenden. Posaconazol/Isavuconazol nicht in der FI-Tabelle, gleiches Prinzip (Isavuconazol-Exposition sinkt, Sang 2025; Rifampicin gehört zu den Wirkstoffen, die mit den meisten Triazolen nicht kombinierbar sind, Lewis 2024).'],
+  ['doak','DOAKs (Apixaban, Rivaroxaban, Dabigatran, Edoxaban)','bad','Gleichzeitige Gabe nicht empfohlen (FI); DOAK-AUC sinkt um 20–67 % je Substanz (MacDougall 2022). Für die Dauer der Rifampicin-Therapie auf NMH umstellen. Edoxaban nicht in der FI-Tabelle, gleiches Prinzip.'],
+  ['vka','Vitamin-K-Antagonisten (Phenprocoumon, Warfarin)','bad','Sollte vermieden werden (FI). Warfarin-AUC sinkt um 15–74 %, Dosis oft auf das 3- bis 5-Fache (Systematic Review, MacDougall 2022). Wenn unumgänglich: INR engmaschig, v. a. bei Beginn und nach Ende – nach Absetzen INR-Anstieg.'],
+  ['tah','Thrombozytenaggregationshemmer (Clopidogrel, Prasugrel, Ticagrelor)','mid','Clopidogrel: Aktivmetabolit steigt deutlich (Blutungsrisiko). Ticagrelor: Spiegel sinkt (Wirkverlust). Prasugrel kaum beeinflusst (MacDougall 2022, Systematic Review). Kardiologie einbinden.'],
   ['tx','Tacrolimus, Ciclosporin, Everolimus, Sirolimus, Mycophenolat, Azathioprin','bad','Nicht empfohlen – Risiko der Transplantatabstoßung. Wenn nötig nur mit Spiegeln und Transplantationszentrum.'],
   ['ctr','Hormonelle Kontrazeption (Pille, Pflaster, Ring, Implantat)','bad','Unwirksam. Zusätzlich nicht-hormonelle Verhütung während und bis 28 Tage nach Rifampicin-Ende (FSRH 2022).'],
   ['cefa','Cefazolin und Cephalosporine mit MTT-Seitenkette','mid','FI: gleichzeitige Gabe sollte vermieden werden (Vitamin-K-abhängige Gerinnungsstörung). In der PIF-Kombination Cefazolin + Rifampicin üblich – dann Gerinnung (Quick/INR) kontrollieren, ggf. Vitamin K.'],
@@ -60,7 +61,7 @@ function renderMon(){var el=document.getElementById('dxMo');if(!el)return;
 TOOLKEY.mo=function(v){MOS[v]=!MOS[v];renderMon();};
 
 regTool({id:'rif-ia',grp:'med',t:'Rifampicin-Interaktionen',s:'Komedikation prüfen',c:'#FF6B22',dom:'dxRi',render:renderRif,
-  src:'Fachinformation EREMFAT (Stand 02/2026), Abschn. 4.3–4.5 · FSRH CEU Drug Interactions with Hormonal Contraception 2022 · Niemi M et al. Clin Pharmacokinet 2003',
+  src:'Fachinformation EREMFAT (Stand 02/2026), Abschn. 4.3–4.5 · FSRH CEU Drug Interactions with Hormonal Contraception 2022 · Niemi M et al. Clin Pharmacokinet 2003 · MacDougall C et al. Pharmacotherapy 2022;42:343-361 (doi 10.1002/phar.2672, PubMed) · Lewis R et al. J Antimicrob Chemother 2024;79:1203-1217 (doi 10.1093/jac/dkae103, PubMed)',
   ic:'<circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/>'});
 regTool({id:'monitor',grp:'med',t:'Monitoring',s:'Labor unter Langzeittherapie',c:'var(--pi)',dom:'dxMo',render:renderMon,
   src:'Fachinformationen · IDSA-OPAT-Leitlinie 2018 · Vancomycin-Konsensus ASHP/IDSA 2020 · PIF v11 (Linezolid max. 4 Wochen)',

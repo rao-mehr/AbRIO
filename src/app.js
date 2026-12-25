@@ -229,7 +229,7 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
   var rc={'ja':'var(--ok)','bedingt':'var(--mid)'}[e.impl.rif]||'var(--off)';
   var ev=evLevel(e);
   var fav=isFav(e.n);
-  var h='<div class="navbar"><button class="backBtn" id="backBtn" aria-label="Zurück"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2L2 10l8 8"/></svg>Zurück</button><button class="favBtn" id="favBtn" aria-pressed="'+fav+'" aria-label="'+(fav?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg></button></div>';
+  var h='<div class="navbar"><button class="backBtn" id="backBtn" aria-label="Zurück"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2L2 10l8 8"/></svg>Zurück</button><span class="navr"><button class="cmpBtn'+(ECMP.indexOf(e.n)>-1?' on':'')+'" id="cmpBtn" aria-pressed="'+(ECMP.indexOf(e.n)>-1)+'">'+(ECMP.indexOf(e.n)>-1?'✓ Vergleich':'+ Vergleich')+'</button><button class="favBtn" id="favBtn" aria-pressed="'+fav+'" aria-label="'+(fav?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1L3.2 9.6l6.1-.8z"/></svg></button></span></div>';
   h+='<div class="card"><div class="chd"><div class="cname">'+esc(e.n)+'</div><div class="cgrp" style="color:'+gc+'">'+esc(e.g)+'</div></div>';
   h+='<div class="impl"><span class="evbadge" style="color:'+ev.c+';border-color:'+ev.c+'">'+ev.t+'</span>';
   h+='<span class="ichip"><span class="dot" style="background:'+pc+'"></span><span class="k">PJI</span><span class="v" style="color:'+pc+'">'+esc(e.impl.pji)+'</span></span>';
@@ -260,9 +260,11 @@ function detail(e,syn){CSYN=syn||'PJI';LAST=function(){detail(e,CSYN);};pushRece
   if(e.wu){var wb=bulletList(e.wu);h+='<details class="fold" open><summary>Abklärung</summary><div class="fold-b">'+(wb||esc(e.wu))+'</div></details>';}
   var lp=lokalPanel(e);
   if(lp)h+='<details class="fold"><summary>Lokale Antibiotika</summary><div class="fold-b">'+lp.replace('<div class="col-h">LOKALE ANTIBIOTIKA</div>','')+'</div></details>';
-  h+='</div></div>';
+  h+='</div></div>'+cmpBar();
   var v=document.getElementById('view');v.innerHTML=h;
   var bb=document.getElementById('backBtn');if(bb)bb.addEventListener('click',goBack);
+  var cb=document.getElementById('cmpBtn');if(cb)cb.addEventListener('click',function(){var k=ECMP.indexOf(e.n);if(k>-1)ECMP.splice(k,1);else{if(ECMP.length>=3)ECMP.shift();ECMP.push(e.n);}detail(e,CSYN);});
+  var ecg=document.getElementById('ecGo');if(ecg)ecg.addEventListener('click',compareE);var ecc=document.getElementById('ecClr');if(ecc)ecc.addEventListener('click',function(){ECMP=[];detail(e,CSYN);});
   var fb=document.getElementById('favBtn');if(fb)fb.addEventListener('click',function(){toggleFav(e.n);var on=isFav(e.n);fb.setAttribute('aria-pressed',on);fb.setAttribute('aria-label',on?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen');});
   v.querySelectorAll('.stab').forEach(function(b){b.addEventListener('click',function(){detail(e,b.dataset.syn);});});
   window.scrollTo({top:0,behavior:'smooth'});}
@@ -290,8 +292,10 @@ function filtSummary(){var p=[];
   if(FILT.dair)p.push({moeglich:'möglich',dtt:'DTT',wechsel:'Wechsel'}[FILT.dair]);
   if(FILT.rif)p.push('Rifampicin');if(FILT.pif)p.push('PIF');if(FILT.wu)p.push('Abklärung');if(FILT.mp)p.push('Meldepflicht');
   return p.join(' · ');}
-function dirSeg(a){return '<div class="dseg" role="tablist"><button data-d="erreger" class="'+(a==='erreger'?'on':'')+'" role="tab" aria-selected="'+(a==='erreger')+'">Erreger</button><button data-d="klassen" class="'+(a==='klassen'?'on':'')+'" role="tab" aria-selected="'+(a==='klassen')+'">Wirkstoffklassen</button></div>';}
-document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;if(b.dataset.d==='klassen')classes();else{FOPEN=false;browse();}window.scrollTo(0,0);});
+function dirSeg(a){function bt(k,t){return '<button data-d="'+k+'" class="'+(a===k?'on':'')+'" role="tab" aria-selected="'+(a===k)+'">'+t+'</button>';}
+  return '<div class="dseg" role="tablist">'+bt('erreger','Erreger')+bt('ab','Antibiotika')+bt('af','Antimykotika')+'</div>';}
+document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;
+  if(b.dataset.d==='erreger'){FOPEN=false;browse();}else{CLSSEC=b.dataset.d;CLSQ='';CLSEXP=null;classes();}window.scrollTo(0,0);});
 var COLL={};
 function browse(){LAST=browse;go('#/filter');
   var anyFilt=FILT.g||FILT.pji||FILT.dair||FILT.rif||FILT.pif||FILT.wu||FILT.mp;
@@ -323,7 +327,7 @@ function browse(){LAST=browse;go('#/filter');
     if(grouped)items.forEach(function(e){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);cnt[k]=(cnt[k]||0)+1;});
     h+='<div class="lst">';
     items.forEach(function(e){var pc={'ja':'var(--pji-ja)','selten':'var(--mid)'}[e.impl.pji]||'var(--off)';
-      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
+      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" aria-expanded="'+(!shut)+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
       h+='<div class="li'+(grouped&&(((tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))!=='Häufige Erreger')&&!anyFilt&&COLL[tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g)]!==false)?' gh-hide':'')+'" data-gk="'+esc(tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))+'" data-i="'+e._i+'"><span><span class="gdot" style="background:'+(GC[e.g]||'var(--tx2)')+'"></span>'+esc(e.n)+mpMark(e)+'</span><span class="pj" style="color:'+pc+'">PJI '+esc(e.impl.pji)+'</span></div>';});
     h+='</div>';}
   var v=document.getElementById('view');v.innerHTML=h;
@@ -337,7 +341,7 @@ function browse(){LAST=browse;go('#/filter');
     browse();});});
   v.querySelectorAll('.freset').forEach(function(rst){rst.addEventListener('click',function(){FILT={g:null,pji:null,dair:null,rif:false,pif:false,wu:false,mp:false};browse();});});
   v.querySelectorAll('.li').forEach(function(li){li.addEventListener('click',function(){detail(DB[+li.dataset.i],SET.syn);});});
-  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');COLL[k]=!shut;
+  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');hd.setAttribute('aria-expanded',String(!shut));COLL[k]=!shut;
     v.querySelectorAll('.li').forEach(function(li){if(li.dataset.gk===k)li.classList.toggle('gh-hide',shut);});});});
 }
 /*@TOOLS*/
@@ -372,7 +376,7 @@ function classes(){LAST=classes;setActiveTab('Klassen');go('#/klassen');
     main='<div class="kl-t">Suche: '+esc(q)+'</div>'+(results.length?results.map(function(r){return card(r.d,r.cls);}).join(''):'<div class="cls-empty">Keine Substanz gefunden.</div>');}
   else{main='<div class="kl-t">'+esc(arr[sel][0])+' <span>'+arr[sel][1].length+'</span></div>'+arr[sel][1].map(function(d){return card(d,'');}).join('');}
   var bar=CLSCMP.length?'<div class="kl-bar"><span>'+CLSCMP.length+' im Vergleich</span><button class="kl-bar-x" id="cmpClr">Leeren</button><button class="fdone" id="cmpGo"'+(CLSCMP.length<2?' disabled':'')+'>Vergleichen</button></div>':'';
-  document.getElementById('view').innerHTML=dirSeg('klassen')+'<input class="cls-search" id="clsq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Substanz oder Klasse suchen …" value="'+esc(CLSQ)+'">'
+  document.getElementById('view').innerHTML=dirSeg(CLSSEC)+'<input class="cls-search" id="clsq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Substanz oder Klasse suchen …" value="'+esc(CLSQ)+'">'
     +'<div class="kl">'+side+'<div class="kl-main">'+main+'</div></div>'+bar;
   var inp=document.getElementById('clsq');
   inp.addEventListener('input',function(){CLSQ=inp.value;var pos=inp.selectionStart;classes();var el=document.getElementById('clsq');if(el){el.focus();el.selectionStart=el.selectionEnd=pos;}});
@@ -383,6 +387,26 @@ function classes(){LAST=classes;setActiveTab('Klassen');go('#/klassen');
     if(i>-1)CLSCMP.splice(i,1);else{if(CLSCMP.length>=3)CLSCMP.shift();CLSCMP.push(d);}classes();});});
   var cc=document.getElementById('cmpClr');if(cc)cc.addEventListener('click',function(){CLSCMP=[];classes();});
   var cg=document.getElementById('cmpGo');if(cg)cg.addEventListener('click',compare);
+}
+var ECMP=[];
+function cmpBar(){return ECMP.length?'<div class="kl-bar" id="ecBar"><span>'+ECMP.length+' im Vergleich</span><button class="kl-bar-x" id="ecClr">Leeren</button><button class="fdone" id="ecGo"'+(ECMP.length<2?' disabled':'')+'>Vergleichen</button></div>':'';}
+function compareE(){LAST=compareE;go('#/vergleich');
+  var items=ECMP.map(function(nm){return DB.filter(function(x){return x.n===nm;})[0];}).filter(Boolean);
+  if(items.length<2){home();return;}
+  var cols='grid-template-columns:repeat('+items.length+',minmax(0,1fr))';
+  function ln(e){var SL=(e.lines&&e.lines[CSYN])||null;return {f:(SL&&SL.f)||e.f||[],o:(SL&&SL.o)||e.o||[]};}
+  function drug(a){return a&&a.length?'<b>'+esc(a[0][0])+'</b>'+(a[0][1]?'<br>'+esc(a[0][1]):''):'–';}
+  var R=[['1. Wahl',function(e){return drug(ln(e).f);}],['Oral',function(e){return drug(ln(e).o);}],
+    ['Rifampicin',function(e){return e.impl.pji==='nein'?'–':esc(e.impl.rif||'–');}],['DAIR',function(e){return e.impl.pji==='nein'?'–':esc(e.impl.dair||'–');}],
+    ['Dauer ('+CSYN+')',function(e){return esc(e.syn[CSYN]||e.dur||'–');}],['Evidenz',function(e){var v=evLevel(e);return '<span style="color:'+v.c+';font-weight:600">'+esc(v.t)+'</span>';}],
+    ['Meldepflicht',function(e){return e.mp?esc(e.mp.s==='ja'?'ja':'bedingt'):'nein';}]];
+  var h='<div class="navbar"><button class="backBtn" id="backBtn"><svg viewBox="0 0 12 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2L2 10l8 8"/></svg>Zurück</button><span></span></div>'
+    +'<div class="pg-h"><div class="pg-t sm">Erreger-Vergleich</div><div class="pg-s">Syndrom: '+esc(SYND[CSYN].label)+'</div></div><div class="cmp">';
+  h+='<div class="cmp-row cmp-head" style="'+cols+'">'+items.map(function(e){return '<b>'+esc(shortName(e.n))+'</b>';}).join('')+'</div>';
+  R.forEach(function(r){h+='<div class="cmp-k">'+r[0]+'</div><div class="cmp-row" style="'+cols+'">'+items.map(function(e){return '<span>'+r[1](e)+'</span>';}).join('')+'</div>';});
+  h+='</div><div class="dstand" style="margin:14px 16px 70px">Dosen und Evidenz je Erreger siehe Detailseite (Quelle &amp; Evidenz).</div>';
+  document.getElementById('view').innerHTML=h;window.scrollTo(0,0);
+  document.getElementById('backBtn').addEventListener('click',function(){if(NAVDEPTH>0)history.back();else home();});
 }
 function compare(){LAST=compare;go('#/klassen/vergleich');
   var R=[['sp','Spektrum'],['lu','Lücken'],['kn','Knochen/Biofilm'],['bv','Oral'],['do','Dosis'],['cv','Cave']];
@@ -405,10 +429,13 @@ function home(){LAST=home;setActiveTab('Suche');go('#/');var _q=document.getElem
   var top=DB.filter(function(x){return x.w===3&&x.impl&&x.impl.pji==='ja'&&!isFav(x.n);});
   var SIT_L=[['empirik','Erreger unbekannt','Empirische Therapie'],['prophylaxe','OP-Prophylaxe','Substanz, Dosis, Dauer'],['allergie','Beta-Laktam-Allergie','Was darf ich geben?'],['dosierung','Niere / Dialyse / Adipositas','Dosis anpassen'],['switch','Oraler Switch','Checkliste'],['strategie','DAIR oder Wechsel?','PJI-Strategie']];
   var SIT='<div class="recent sit"><div class="recent-h">Situation</div><div class="sit-grid">'+SIT_L.filter(function(s){return TOOLS.some(function(t){return t.id===s[0];});}).map(function(s){return '<button class="sitchip" data-tool="'+s[0]+'"><b>'+esc(s[1])+'</b><span>'+esc(s[2])+'</span></button>';}).join('')+'</div></div>';
+  var SYN_L=[['pji','PJI'],['fri','FRI'],['sa','Septische Arthritis'],['si','Spondylodiszitis'],['dfo','Diabetischer Fuß']];
+  var SYN='<div class="recent"><div class="recent-h">Syndrom → Empirie</div><div class="recent-chips">'+SYN_L.map(function(x){return '<button class="rchip synchip" data-syn="'+x[0]+'">'+esc(x[1])+'</button>';}).join('')+'</div></div>';
   var fv=sect('Favoriten',favs);
   if(!favs.length)fv='';
-  document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+fv+rc+sect('Häufige PJI-Erreger',top);
-  document.querySelectorAll('.rchip').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
+  document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+SYN+fv+rc+sect('Häufige PJI-Erreger',top);
+  document.querySelectorAll('.rchip:not(.synchip)').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
+  document.querySelectorAll('.synchip').forEach(function(b){b.addEventListener('click',function(){EM.sit=b.dataset.syn;EM.v='';EM.f={};tool('empirik');});});
   document.querySelectorAll('.sitchip').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);});});}
 var q=document.getElementById('q'),ac=document.getElementById('ac'),clr=document.getElementById('clr'),sel=-1,cur=[];
 function hl(name,term){var plain=esc(name);if(!term)return plain;try{return plain.replace(new RegExp('('+term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i'),'<mark>$1</mark>');}catch(e){return plain;}}
@@ -424,7 +451,7 @@ clr.addEventListener('click',function(){q.value='';clr.hidden=true;cur=[];ac.cla
 function setActiveTab(n){['Suche','Filter','Klassen','Tools','Info','Einstellungen'].forEach(function(x){var t=document.getElementById('tab'+x);if(t)t.classList.toggle('on',x===n||(x==='Filter'&&n==='Klassen'));});
   var sb=document.querySelector('.searchbox'),ks=document.getElementById('ksec');
   if(sb)sb.hidden=(n==='Klassen'||n==='Tools'||n==='Info'||n==='Einstellungen');
-  if(ks)ks.hidden=(n!=='Klassen');
+  if(ks)ks.hidden=true;
 }
 document.querySelectorAll('#ksec .stab').forEach(function(b){b.addEventListener('click',function(){
   CLSSEC=b.dataset.s;CLSQ='';CLSEXP=null;
@@ -443,7 +470,7 @@ window.addEventListener('scroll',function(){var hd=document.getElementById('hdr'
 var dbIssues=validateDB(DB);if(dbIssues.length)showDataWarning(dbIssues);
 function route(){ROUTING=true;try{var p=(location.hash||'#/').slice(2).split('/');
     if(p[0]==='e'&&p[1]){var nm=decodeURIComponent(p[1]);var e=DB.filter(function(x){return x.n===nm;})[0];if(e){detail(e,p[2]||'PJI');window.scrollTo(0,0);}else home();}
-    else if(p[0]==='filter')browse();else if(p[0]==='klassen'){if(p[1]==='vergleich'&&CLSCMP.length>1)compare();else classes();}else if(p[0]==='tools'||p[0]==='logik'){if(p[1])tool(p[1]);else tools();}else if(p[0]==='info')info();else if(p[0]==='einstellungen')settings();else home();
+    else if(p[0]==='vergleich'){if(ECMP.length>1)compareE();else home();}else if(p[0]==='filter')browse();else if(p[0]==='klassen'){if(p[1]==='vergleich'&&CLSCMP.length>1)compare();else classes();}else if(p[0]==='tools'||p[0]==='logik'){if(p[1])tool(p[1]);else tools();}else if(p[0]==='info')info();else if(p[0]==='einstellungen')settings();else home();
   }finally{ROUTING=false;}}
 window.addEventListener('popstate',function(){if(NAVDEPTH>0)NAVDEPTH--;route();});
 applyFont();ROUTING=true;setTheme(THEME);ROUTING=false;if(location.hash&&location.hash!=="#/")route();else if(SET.start==='tools')tools();else home();

@@ -115,8 +115,9 @@ function renderEm(){var el=document.getElementById('dxEm');if(!el)return;
     h+=thBlock('1. Wahl','var(--teal)',P.f)+thBlock('Zusatz','var(--warn)',P.add)+thBlock('Alternative','var(--alt)',P.alt)
       +thBlock('Kulturnegativ – Fortsetzung','var(--oral)',P.cn)+thBlock('Dauer','var(--tx2)',P.dur)+thBlock('Vorher','var(--tx2)',P.pre)
       +thBlock('Beachten','var(--mid)',P.note);
+    h+='<div class="dxlinks">'+((EM.sit==='pji'||EM.sit==='fri')?'<button class="fopen" data-tool="strategie">DAIR oder Wechsel?</button>':'')+'<button class="fopen" data-tool="dosierung">Dosis anpassen</button><button class="fopen" data-tool="switch">Oraler Switch</button></div>';
     h+='<div class="dxnote">Dosen für normale Nierenfunktion – Anpassung im Tool Dosierung. Standarddosen der Pocket Guides als Einzeldosen ausgeschrieben (z. B. 3 × 3 g = 3 g alle 8 h).</div>';}
-  el.innerHTML=h+'</div>';}
+  el.innerHTML=h+'</div>';el.querySelectorAll('[data-tool]').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);window.scrollTo(0,0);});});}
 TOOLKEY.emsit=function(v){EM.sit=EM.sit===v?'':v;EM.v='';EM.f={};renderEm();};
 TOOLKEY.emv=function(v){EM.v=v;renderEm();};
 TOOLKEY.emall=function(v){EM.all=v;renderEm();};

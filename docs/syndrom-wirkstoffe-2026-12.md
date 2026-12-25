@@ -42,3 +42,10 @@ Prüfung, ob CoNS, Acinetobacter, Enterobacter/Serratia und ESBL eigene Syndrom-
 - **Farbenblindheit:** Rot/Grün/Orange tragen immer ein Wort (ja/selten/nein, Meldepflicht-Ausrufezeichen, Evidenz-Text) – keine reine Farbcodierung. Gruppenpunkte (Gram+/Gram−) sind zusätzlich durch Gruppenköpfe benannt.
 - **Navigation:** Tabs Filter und Klassen zu „Verzeichnis“ zusammengelegt, Umschalter Erreger / Wirkstoffklassen. Alte Routen (#/filter, #/klassen) bleiben gültig.
 - **Datenstand:** Fußzeile auf jeder Seite (Datenstand, Version, Hinweis); Info-Tab auf 12/2026.
+
+## Funktionen und Barrierefreiheit (v2026.12.25.32)
+- **Verzeichnis:** ein Umschalter Erreger | Antibiotika | Antimykotika (Kopfzeilen-Umschalter entfällt).
+- **Erreger-Vergleich:** „+ Vergleich“ auf der Erregerkarte (bis 3), Vergleichsansicht mit 1. Wahl, Oral, Rifampicin, DAIR, Dauer, Evidenz, Meldepflicht.
+- **Syndrom-Einstieg:** Der Empirie-Assistent existierte bereits; neu sind Schnellzugriffe auf der Startseite (PJI, FRI, septische Arthritis, Spondylodiszitis, diabetischer Fuß) und Querverweise zu Strategie, Dosierung und Oral-Switch.
+- **Rifampicin-Interaktionen:** Tool existierte bereits; ergänzt um Thrombozytenaggregationshemmer, AUC-Werte (MacDougall 2022, PubMed) und Triazol-Hinweis (Lewis 2024, PubMed). Scite war nicht nutzbar (kostenpflichtig).
+- **Accessibility-Scan (Playwright):** Touch-Ziele der neuen Elemente ≥ 44 px, Gruppenköpfe mit aria-expanded, Fokus-Rahmen für neue Schaltflächen, Navigationsleiste bricht bei 200 % Zoom um. Offen: Klassen-Seitenleiste (34 px hoch) und Detail-Kopf bei sehr schmalen Viewports.
