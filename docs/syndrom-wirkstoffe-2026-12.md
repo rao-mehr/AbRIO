@@ -29,3 +29,10 @@ Bitte prüfen: (1) Doseneinträge ohne Zahl (Levofloxacin p.o. bei Streptokokken
 ## Nachtrag 2026-12-25: K. oxytoca (SA)
 
 Buch Tab. 16.8 nennt K. oxytoca nicht. K. oxytoca zählt nicht zu den Erregern mit klinisch relevanter induzierbarer AmpC (E. cloacae, K. aerogenes, C. freundii), Ceftriaxon ist bei Sensibilität vertretbar. Daher SA-Linie als **Extrapolation** von K. pneumoniae ergänzt (nur Ceftriaxon + Ciprofloxacin oral; Pip/Tazo bewusst weggelassen wegen K1-Hyperproduktion/ESBL). Quelle der Zuordnung zur AmpC-Risikogruppe: Sekundärquellen (IDSA-Guidance-basierte Übersichten), nicht das Buch.
+
+## Nachtrag 2026-12-25 (Runde 2): ESBL und reine HWI-Mittel
+
+Prüfung, ob CoNS, Acinetobacter, Enterobacter/Serratia und ESBL eigene Syndrom-Zeilen brauchen:
+- **ESBL (E. coli / Klebsiella):** ja. Die allgemeine Oral-Spalte enthielt Fosfomycin, Nitrofurantoin und Pivmecillinam (nur Zystitis) und wurde auch im Knochen-/Gelenk-Tab gezeigt. Neu: `lines` FRI/SA/SI mit Carbapenem (IDSA 2024: außerhalb des Harntrakts) und oralem Step-down nur mit TMP/SMX, Ciprofloxacin oder Levofloxacin bei nachgewiesener Sensibilität. **Extrapolation** der IDSA-Aussage auf Knochen/Gelenk, nicht aus dem Lehrbuch; Dosen von Ciprofloxacin analog PJI/E. coli, Levofloxacin und TMP/SMX Standarddosis (nicht an einer Quelle für Knochen belegt).
+- **`olabel`** bei ESBL und 3MRGN: weist darauf hin, dass Fosfomycin/Nitrofurantoin/Pivmecillinam nur bei HWI gelten (gilt auch im PJI-Tab).
+- **CoNS, Acinetobacter, Enterobacter, Serratia:** keine neuen Zeilen. Ihre allgemeinen Linien enthalten bereits keine Ceftriaxon-/HWI-Zuordnung, die im Knochen-Tab falsch wäre; das Lehrbuch gibt dafür keine abweichenden Wirkstoffe an. Serratia hat in der allgemeinen Zeile Ceftriaxon „wenn sensibel" – AmpC-Risiko dort nur gering bis mäßig; bei invasiver Knocheninfektion bleibt das eine offene Frage für die Freigabe.
