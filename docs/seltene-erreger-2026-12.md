@@ -108,3 +108,8 @@ Quellen: CDC-Fachinformation Vibrio (Therapie, Erwachsene), Kim et al. 2019 (PLo
 
 ## Nachtrag Edwardsiella (v2026.12.25.33)
 Bugs & Drugs (Alberta): Empfindlichkeitsmuster und Hinweis, Ampicillin empirisch nicht zu verwenden (Mischinfektion Aeromonas/Shewanella). Dosen weiterhin ohne Primärquelle (PubMed ohne Treffer zu Therapie/Dosis, Websuche nur Fallberichte). eRef-Prüfung steht aus.
+
+## Gegenprüfung mit PubMed und Consensus (v2026.12.25.34)
+- **Vibrio vulnificus:** Kim 2019 (PLoS NTD; TGC+Ciprofloxacin vs. TGC+Doxycyclin ohne signifikanten Unterschied), Kohorte Thailand 2026 (PLoS NTD), NSTI-Algorithmus Napolitano 2026 (J Trauma Acute Care Surg; Typ III Vibrio/Aeromonas, Débridement binnen 6-12 h) – bestätigen das Regime; CDC bleibt Basis für die Ceftazidim-Dosis.
+- **Burkholderia gladioli:** Bedir Demirdag 2020 (Pediatr Infect Dis J, doi 10.1097/INF.0000000000002587): gladioli häufiger empfindlich gegen Aminoglykoside, Pip/Tazo, Carbapeneme, Ciprofloxacin, seltener gegen Ceftazidim als B. cepacia. Der bisherige Satz „Aminoglykosid-Resistenz häufig“ galt für den B.-cepacia-Komplex und wurde korrigiert.
+- **Offen:** Dosen für B. gladioli, Edwardsiella/Plesiomonas und Aktinobakterien weiter ohne Primärquelle (eRef-Prüfung ausstehend).
