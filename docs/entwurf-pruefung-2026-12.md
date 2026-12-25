@@ -22,3 +22,8 @@ Gelesen wurden die Primärquellen bzw. deren offizielle Tabellen; nicht gelesen 
 - IDSA 2016 bestätigt unabhängig: Osteomyelitis Fluconazol 400 mg 6-12 Mo.; septische Arthritis ≥6 Wochen; Prothese nicht entfernbar -> Dauersuppression mit Fluconazol.
 - Korrektur: "mind. 3 Mo. nach Prothesenwechsel" stammt aus PIF v11, nicht aus ECMM (war in pig.dur falsch zugeordnet). Dauer-Texte neu zugeordnet.
 - Label Entwurf -> Leitlinie (Medikamente/Dauer stimmen mit IDSA 2016 + ECMM 2025 überein). Die PIF-v11-Dosen selbst wurden am PIF-Original nicht geprüft.
+
+## Nachtrag 2026-12-25 (2): Rotz und Diphtherie
+
+- **B. mallei:** Co-Amoxiclav-Dosis aus HHS-Workshop 2010 (EID 18(12), Tab. 2) ergänzt: >60 kg 3 Tbl. 500/125 mg alle 8 h, <60 kg 2 Tbl. alle 8 h, Kind 20/5 mg/kg alle 8 h (max. 1000/250 mg). Label bleibt Entwurf: Therapie in Analogie zur Melioidose, keine rotzspezifische Knochen-/Gelenkevidenz.
+- **C. diphtheriae (nicht-toxigen, invasiv):** Es gibt nur Fallberichte (z. B. septische Arthritis, Cureus 2025; Prothesen-Isolate, Funke 1999) und keine Therapieleitlinie. Dauer-Text präzisiert, Label bleibt Entwurf.

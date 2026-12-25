@@ -15276,7 +15276,7 @@
    ],
    [
     "Amoxicillin/Clavulansäure",
-    "alle 8 h, gewichtsadaptiert – Alternative zur Eradikation (HHS-Workshop 2010)"
+    "500/125 mg-Tabletten: 3 Tbl. alle 8 h bei >60 kg, 2 Tbl. alle 8 h bei <60 kg (Kind 20/5 mg/kg alle 8 h, max. 1000/250 mg) – Alternative zur Eradikation; Verhältnis 4:1 bevorzugt (HHS-Workshop 2010, EID 18(12), Tab. 2)"
    ]
   ],
   "olabel": "orale Eradikation Pflicht!",
@@ -15447,7 +15447,7 @@
    ]
   ],
   "olabel": "Amoxicillin steht nicht in der UKHSA-Tabelle; nur bei nicht-toxigenen Stämmen nach Antibiogramm erwägen",
-  "dur": "Toxigene Diphtherie 14 Tage (UKHSA 2025). Invasive nicht-toxigene Infektion (Endokarditis/Osteomyelitis/Fremdmaterial): in der UKHSA-Leitlinie nicht geregelt – individuell nach Antibiogramm, analog grampositiver Fremdmaterialinfektion (PJI 12 Wo.) – nicht an der Primärquelle belegt",
+  "dur": "Toxigene Diphtherie 14 Tage (UKHSA 2025). Invasive nicht-toxigene Infektion (Endokarditis/Osteomyelitis/Fremdmaterial): in der UKHSA-Leitlinie nicht geregelt – individuell nach Antibiogramm, analog grampositiver Fremdmaterialinfektion (PJI 12 Wo.) – nur Fallberichte/Fallserien (u. a. septische Arthritis 2025, Prothesen-Isolate 1999), keine Therapieleitlinie",
   "note": "Toxigene Stämme: Diphtherie-Antitoxin (frühzeitig, bei klinischem Verdacht nicht auf Bestätigung warten), Isolierung, Kontaktprophylaxe. Als „Diphtheroid“ fehlgedeutet; nicht-toxigene Stämme verursachen selten invasive Infektionen (Endokarditis, Osteomyelitis, septische Arthritis, Fremdmaterial). Toxinnachweis (PCR/Elek) am Referenzlabor. Anzeigepflichtig (EpiG): Erkrankungs- und Todesfälle.",
   "pi": "",
   "pig": {
