@@ -138,14 +138,14 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 .stab:not(.on):active{opacity:.5}
 
 /* quick answer */
-.qa{margin:14px 16px 2px;background:var(--qa-bg);border:1px solid var(--qa-bd);border-radius:12px;padding:13px 15px}
+.qa{margin:12px 16px 2px;background:var(--qa-bg);border:1px solid var(--qa-bd);border-radius:12px;padding:11px 14px}
 .qa-row{display:flex;gap:12px;align-items:flex-start}
-.qa-row+.qa-row{border-top:1px solid var(--qa-bd);margin-top:11px;padding-top:11px}
+.qa-row+.qa-row{border-top:1px solid var(--qa-bd);margin-top:8px;padding-top:8px}
 .qa-h{font:700 10px var(--mono);letter-spacing:.8px;text-transform:uppercase;color:var(--tx2);margin:0 0 10px}
 .qa-k{flex:0 0 74px;font:700 10px var(--mono);letter-spacing:.4px;color:var(--teal);padding-top:2px}
 .qa-c{flex:1;min-width:0}
 .qa-v{font:600 15px var(--sans);color:var(--head);letter-spacing:-.2px;line-height:1.3}
-.qa-dose{display:block;font:400 12.5px var(--mono);color:var(--tx2);margin-top:2px}
+.qa-dose{display:block;font:400 13.5px var(--sans);color:var(--tx2);margin-top:2px;line-height:1.35}
 .qa .blist{margin-top:0}
 
 /* PIF panel */
@@ -427,6 +427,13 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .sitchip b{font:600 14px/1.25 var(--sans);color:var(--head)}
 .sitchip span{font:400 12px/1.3 var(--sans);color:var(--tx2)}
 .sitchip:active{opacity:.6}
+
+.lgh{display:flex;justify-content:space-between;align-items:center;width:100%;padding:11px 16px;margin:0;border:0;border-bottom:1px solid var(--qa-bd);background:var(--bg);color:var(--head);font:700 13px var(--sans);letter-spacing:.3px;text-transform:uppercase;position:sticky;top:0;z-index:2;cursor:pointer;text-align:left}
+.lgh .lgn{font:600 12px var(--mono);color:var(--tx2)}
+.lgh::after{content:'';width:8px;height:8px;border-right:2px solid var(--tx2);border-bottom:2px solid var(--tx2);transform:rotate(45deg);margin-left:10px;flex:none}
+.lgh.shut::after{transform:rotate(-45deg)}
+.lgh span:first-child{flex:1}
+.li.gh-hide{display:none}
 </style>
 </head>
 <body>
@@ -439,7 +446,7 @@ details.fold .col .drug{padding-left:0;padding-right:0}
       </div>
     </div>
     <div class="searchbox">
-      <input id="q" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Keim suchen — z. B. MRSA, C. acnes">
+      <input id="q" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Keim suchen, z. B. MRSA">
       <button class="clr" id="clr" hidden aria-label="Leeren">✕</button>
       <div id="ac" role="listbox"></div>
     </div>
@@ -748,10 +755,12 @@ function filtSummary(){var p=[];
   if(FILT.dair)p.push({moeglich:'möglich',dtt:'DTT',wechsel:'Wechsel'}[FILT.dair]);
   if(FILT.rif)p.push('Rifampicin');if(FILT.pif)p.push('PIF');if(FILT.wu)p.push('Abklärung');if(FILT.mp)p.push('Meldepflicht');
   return p.join(' · ');}
+var COLL={};
 function browse(){LAST=browse;go('#/filter');
   var anyFilt=FILT.g||FILT.pji||FILT.dair||FILT.rif||FILT.pif||FILT.wu||FILT.mp;
   var items=DB.filter(passes);
-  items.sort(function(a,b){return (b.w||1)-(a.w||1)||GORDER.indexOf(a.g)-GORDER.indexOf(b.g)||a.n.localeCompare(b.n);});
+  function tier(e){return (e.w||1)>=3?0:1;}
+  items.sort(function(a,b){return tier(a)-tier(b)||GORDER.indexOf(a.g)-GORDER.indexOf(b.g)||(b.w||1)-(a.w||1)||a.n.localeCompare(b.n);});
   var h='';
   if(FOPEN){
     h+='<div class="fbar">';
@@ -773,9 +782,12 @@ function browse(){LAST=browse;go('#/filter');
   h+='<div class="fcount"><span>'+items.length+' Erreger'+(anyFilt?' <span class="fcount-sum">· '+esc(filtSummary())+'</span>':'')+'</span>'
     +(anyFilt&&!FOPEN?'<button class="freset">Zurücksetzen</button>':'')+'</div>';
   if(!items.length){h+='<div class="empty">Keine Erreger mit dieser Kombination.</div>';}
-  else{h+='<div class="lst">';
+  else{var grouped=items.length>40,lastK=null,cnt={};
+    if(grouped)items.forEach(function(e){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);cnt[k]=(cnt[k]||0)+1;});
+    h+='<div class="lst">';
     items.forEach(function(e){var pc={'ja':'var(--pji-ja)','selten':'var(--mid)'}[e.impl.pji]||'var(--off)';
-      h+='<div class="li" data-i="'+e._i+'"><span><span class="gdot" style="background:'+(GC[e.g]||'var(--tx2)')+'"></span>'+esc(e.n)+mpMark(e)+'</span><span class="pj" style="color:'+pc+'">PJI '+esc(e.impl.pji)+'</span></div>';});
+      if(grouped){var k=tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g);if(k!==lastK){lastK=k;var shut=(k!=='Häufige Erreger')&&!anyFilt&&COLL[k]!==false;h+='<button class="lgh'+(shut?' shut':'')+'" data-k="'+esc(k)+'"><span>'+esc(k)+'</span><span class="lgn">'+cnt[k]+'</span></button>';}}
+      h+='<div class="li'+(grouped&&(((tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))!=='Häufige Erreger')&&!anyFilt&&COLL[tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g)]!==false)?' gh-hide':'')+'" data-gk="'+esc(tier(e)===0?'Häufige Erreger':(GSHORT[e.g]||e.g))+'" data-i="'+e._i+'"><span><span class="gdot" style="background:'+(GC[e.g]||'var(--tx2)')+'"></span>'+esc(e.n)+mpMark(e)+'</span><span class="pj" style="color:'+pc+'">PJI '+esc(e.impl.pji)+'</span></div>';});
     h+='</div>';}
   var v=document.getElementById('view');v.innerHTML=h;
   setActiveTab('Filter');
@@ -787,6 +799,8 @@ function browse(){LAST=browse;go('#/filter');
     browse();});});
   v.querySelectorAll('.freset').forEach(function(rst){rst.addEventListener('click',function(){FILT={g:null,pji:null,dair:null,rif:false,pif:false,wu:false,mp:false};browse();});});
   v.querySelectorAll('.li').forEach(function(li){li.addEventListener('click',function(){detail(DB[+li.dataset.i],SET.syn);});});
+  v.querySelectorAll('.lgh').forEach(function(hd){hd.addEventListener('click',function(){var k=hd.dataset.k,shut=hd.classList.toggle('shut');COLL[k]=!shut;
+    v.querySelectorAll('.li').forEach(function(li){if(li.dataset.gk===k)li.classList.toggle('gh-hide',shut);});});});
 }
 /* ---------- Tools-Tab: Register, Übersicht, Werkzeugseiten, Info-Seite ---------- */
 /* Jedes Werkzeug: regTool({id, grp:'dx'|'med', t:Titel, s:Untertitel, ic:SVG-Pfad, c:Farbe,
@@ -831,7 +845,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.23</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.24</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1419,7 +1433,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn" data-clr="fav">Favoriten löschen <span>'+FAV.length+'</span></button>'
     +'<button class="set-btn" data-clr="rec">Verlauf löschen <span>'+RECENT.length+'</span></button>'
     +'<button class="set-btn" data-clr="all">Alle Einstellungen zurücksetzen</button></div>'
-    +'<div class="tl-foot">Version 2026.12.25.23 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.24 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1499,7 +1513,7 @@ function home(){LAST=home;setActiveTab('Suche');go('#/');var _q=document.getElem
   var SIT_L=[['empirik','Erreger unbekannt','Empirische Therapie'],['prophylaxe','OP-Prophylaxe','Substanz, Dosis, Dauer'],['allergie','Beta-Laktam-Allergie','Was darf ich geben?'],['dosierung','Niere / Dialyse / Adipositas','Dosis anpassen'],['switch','Oraler Switch','Checkliste'],['strategie','DAIR oder Wechsel?','PJI-Strategie']];
   var SIT='<div class="recent sit"><div class="recent-h">Situation</div><div class="sit-grid">'+SIT_L.filter(function(s){return TOOLS.some(function(t){return t.id===s[0];});}).map(function(s){return '<button class="sitchip" data-tool="'+s[0]+'"><b>'+esc(s[1])+'</b><span>'+esc(s[2])+'</span></button>';}).join('')+'</div></div>';
   var fv=sect('Favoriten',favs);
-  if(!favs.length)fv='<div class="recent"><div class="recent-h">Favoriten</div><div class="recent-chips"><div class="rchip rhint" style="white-space:normal;color:var(--tx2);font-size:15px;cursor:default">Mit dem Stern in einer Erregerkarte hier ablegen.</div></div></div>';
+  if(!favs.length)fv='';
   document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+fv+rc+sect('Häufige PJI-Erreger',top);
   document.querySelectorAll('.rchip').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
   document.querySelectorAll('.sitchip').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);});});}
@@ -1554,7 +1568,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.23';
+var APP_VERSION='2026.12.25.24';
 (function(){
   function checkUpdate(){
     if(!navigator.onLine||location.protocol==='file:')return;
