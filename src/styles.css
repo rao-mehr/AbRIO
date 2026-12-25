@@ -443,3 +443,6 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .navr{display:flex;align-items:center;gap:6px}
 .cmpBtn{border:1px solid var(--qa-bd);background:var(--card);color:var(--teal);font:600 13.5px var(--sans);border-radius:999px;padding:7px 12px;cursor:pointer}
 .cmpBtn.on{background:var(--teal);color:var(--on-tx);border-color:var(--teal)}
+
+.dxlinks{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.dxlinks .fopen{margin-left:0}
