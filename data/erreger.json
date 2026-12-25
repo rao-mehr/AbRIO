@@ -15272,16 +15272,16 @@
   "o": [
    [
     "TMP/SMX",
-    "320/1600 mg p.o. alle 12 h bei >60 kg – ERADIKATIONSPHASE"
+    "320/1600 mg p.o. alle 12 h bei >60 kg – ERADIKATIONSPHASE (HHS-Workshop 2010)"
    ],
    [
-    "Doxycyclin",
-    "100 mg p.o. alle 12 h (Eradikation, Alternative/Kombination)"
+    "Amoxicillin/Clavulansäure",
+    "alle 8 h, gewichtsadaptiert – Alternative zur Eradikation (HHS-Workshop 2010)"
    ]
   ],
   "olabel": "orale Eradikation Pflicht!",
-  "dur": "Intensivphase ≥2 Wochen i.v. + Eradikation 3-6 Monate oral (Therapie in Analogie zur Melioidose, kaum Evidenz)",
-  "note": "Rotz: obligat pathogene Zoonose der Einhufer (Pferd, Esel, Maultier), humane Fälle extrem selten (Tierkontakt, Laborinfektion); potenzieller Biowaffen-Erreger. Therapie mangels Studien in Analogie zu B. pseudomallei (zweiphasig). Knochen-/Gelenkbeteiligung nur als Streuherd. Anzeigepflichtig (EpiG, auch Verdacht): Gesundheitsbehörde und Labor (BSL-3) sofort informieren.",
+  "dur": "Intensivphase mind. 10-14 Tage i.v. (länger bei tiefem Fokus: Gelenk ~4 Wo., Osteomyelitis ~6 Wo.; Melioidose-Schema) + Eradikation mind. 3-6 Monate oral. Bei Knochen-/Gelenkbeteiligung TMP/SMX zusätzlich schon in der Intensivphase (CDC/EID 2008). Therapie in Analogie zur Melioidose, für B. mallei kaum eigene Evidenz.",
+  "note": "Rotz: obligat pathogene Zoonose der Einhufer (Pferd, Esel, Maultier), humane Fälle extrem selten (Tierkontakt, Laborinfektion); potenzieller Biowaffen-Erreger. Therapie mangels Studien in Analogie zu B. pseudomallei (zweiphasig). Knochen-/Gelenkbeteiligung nur als Streuherd. Anzeigepflichtig (EpiG, auch Verdacht): Gesundheitsbehörde und Labor (BSL-3) sofort informieren. B. mallei ist – anders als B. pseudomallei – gentamicin- und makrolidempfindlich (HHS-Workshop 2010); die Melioidose-Schemata gelten dennoch als geeignet. Doxycyclin ist in den Konsensus-Empfehlungen keine Eradikationsalternative.",
   "pi": "",
   "pig": {
    "head": "Rotz (B. mallei)",
@@ -15332,36 +15332,48 @@
   "f": [
    [
     "Gentamicin",
-    "5 mg/kg i.v. 1x/d (spiegelgesteuert)"
+    "5 mg/kg i.v. oder i.m. 1x/d (spiegelgesteuert) – CDC: Erstlinie"
    ],
    [
-    "Streptomycin",
-    "1 g i.m. alle 12 h (falls verfügbar)"
+    "Ciprofloxacin",
+    "400 mg i.v. alle 8 h – CDC: Erstlinie"
+   ],
+   [
+    "Levofloxacin",
+    "750 mg i.v. alle 24 h – CDC: Erstlinie (klinische Daten begrenzt)"
    ]
   ],
   "a": [
    [
-    "Doxycyclin",
-    "100 mg i.v./p.o. alle 12 h"
+    "Streptomycin",
+    "1 g i.m. alle 12 h (in den USA/EU schlecht verfügbar)"
    ],
    [
-    "Ciprofloxacin",
-    "400 mg i.v. alle 8 h"
+    "Doxycyclin",
+    "200 mg Loading, dann 100 mg i.v./p.o. alle 12 h (bakteriostatisch)"
+   ],
+   [
+    "Moxifloxacin",
+    "400 mg i.v./p.o. alle 24 h (klinische Daten begrenzt)"
    ]
   ],
   "o": [
    [
-    "Doxycyclin",
-    "100 mg p.o. alle 12 h"
+    "Ciprofloxacin",
+    "750 mg p.o. alle 12 h"
    ],
    [
-    "Ciprofloxacin",
-    "500-750 mg p.o. alle 12 h"
+    "Levofloxacin",
+    "750 mg p.o. alle 24 h"
+   ],
+   [
+    "Doxycyclin",
+    "100 mg p.o. alle 12 h (nach 200 mg Loading)"
    ]
   ],
   "olabel": "",
-  "dur": "10-14 Tage (bis mind. 3 Tage nach Entfieberung)",
-  "note": "Sehr seltene Zoonose (Nagetierflöhe), Lungenpest ist von Mensch zu Mensch übertragbar; potenzieller Biowaffen-Erreger. Sofort Isolierung (Tröpfchen/Kontakt), Infektiologie und Gesundheitsbehörde informieren; Labor (BSL-3) vorwarnen. Knochen-/Gelenkbeteiligung nur als Kasuistik. Anzeigepflichtig (EpiG, auch Verdacht): praktisch sofortige telefonische Meldung.",
+  "dur": "10-14 Tage; bei anhaltendem Fieber oder anderen bedenklichen Zeichen verlängerbar (CDC 2021)",
+  "note": "Sehr seltene Zoonose (Nagetierflöhe), Lungenpest ist von Mensch zu Mensch übertragbar; potenzieller Biowaffen-Erreger. Sofort Isolierung (Tröpfchen/Kontakt), Infektiologie und Gesundheitsbehörde informieren; Labor (BSL-3) vorwarnen. Knochen-/Gelenkbeteiligung nur als Kasuistik. Dosen nach CDC (MMWR RR 70(3), 2021; CDC Clinical Care Plague). Anzeigepflichtig (EpiG, auch Verdacht): praktisch sofortige telefonische Meldung.",
   "pi": "",
   "pig": {
    "head": "Pest (Y. pestis)",
@@ -15392,7 +15404,7 @@
    "y. pestis",
    "yersinia pestis"
   ],
-  "ev": "Entwurf",
+  "ev": "Leitlinie",
   "mp": {
    "s": "ja",
    "t": "Pest · EpiG 1950 §1 Abs. 1 Z 1 (auch Verdachtsfälle) – Meldung binnen 24 h an die Bezirksverwaltungsbehörde"
@@ -15410,32 +15422,32 @@
   "route": "ERSTLINIE I.V.",
   "f": [
    [
-    "Penicillin G",
-    "4 Mio. IE i.v. alle 4-6 h (nach Antibiogramm)"
+    "Benzylpenicillin (Penicillin G) + Makrolid",
+    "1,2–2,4 g (2–4 Mio. IE) i.v. alle 6 h + Makrolid (Azithromycin 500 mg 1x/d oder Clarithromycin 500 mg alle 12 h) – schwere/stationäre toxigene Diphtherie, 14 Tage (UKHSA 2025)"
    ]
   ],
   "a": [
    [
-    "Clarithromycin",
-    "500 mg p.o./i.v. alle 12 h"
-   ],
-   [
-    "Linezolid",
-    "600 mg i.v. alle 12 h (nach Antibiogramm)"
+    "Vancomycin oder Linezolid",
+    "zusätzlich bei extrem schwerem Verlauf bzw. Makrolid-/Penicillinresistenz (UKHSA 2025): Linezolid 600 mg alle 12 h, Vancomycin nach Spiegel – nach Antibiogramm, mit Infektiologie"
    ]
   ],
   "o": [
    [
-    "Amoxicillin",
-    "1 g p.o. alle 8 h (nach Antibiogramm)"
+    "Clarithromycin",
+    "500 mg p.o. alle 12 h, 14 Tage (leichte Erkrankung/Step-down, UKHSA 2025)"
    ],
    [
-    "Clarithromycin",
-    "500 mg p.o. alle 12 h"
+    "Azithromycin",
+    "500 mg p.o. 1x/d, 7-10 Tage (UKHSA 2025)"
+   ],
+   [
+    "Erythromycin",
+    "500 mg p.o. alle 6 h, 14 Tage (UKHSA 2025; in der Schwangerschaft bevorzugt)"
    ]
   ],
-  "olabel": "",
-  "dur": "Toxigene Diphtherie 14 Tage - invasive nicht-toxigene Infektion (Endokarditis/Osteomyelitis/Fremdmaterial): individuell, analog grampositiver Fremdmaterialinfektion (PJI 12 Wo.)",
+  "olabel": "Amoxicillin steht nicht in der UKHSA-Tabelle; nur bei nicht-toxigenen Stämmen nach Antibiogramm erwägen",
+  "dur": "Toxigene Diphtherie 14 Tage (UKHSA 2025). Invasive nicht-toxigene Infektion (Endokarditis/Osteomyelitis/Fremdmaterial): in der UKHSA-Leitlinie nicht geregelt – individuell nach Antibiogramm, analog grampositiver Fremdmaterialinfektion (PJI 12 Wo.) – nicht an der Primärquelle belegt",
   "note": "Toxigene Stämme: Diphtherie-Antitoxin (frühzeitig, bei klinischem Verdacht nicht auf Bestätigung warten), Isolierung, Kontaktprophylaxe. Als „Diphtheroid“ fehlgedeutet; nicht-toxigene Stämme verursachen selten invasive Infektionen (Endokarditis, Osteomyelitis, septische Arthritis, Fremdmaterial). Toxinnachweis (PCR/Elek) am Referenzlabor. Anzeigepflichtig (EpiG): Erkrankungs- und Todesfälle.",
   "pi": "",
   "pig": {
