@@ -37,3 +37,22 @@ Nicht geprüft: Abschnitt M. celatum (nicht im gelesenen Text), ATS-Volltext Sei
 
 ## Nachtrag (v2026.12.25.14): M. celatum / lentiflavum / flavescens
 Gezielte Literatursuche (nur Fallberichte/kleine Serien, keine Leitlinie): M. celatum – Clarithromycin-haltige Regime in Fallberichten wirksam (u. a. Piersimoni, EID 2003; Clarithromycin + Ethambutol + Ciprofloxacin), ein rifabutinresistenter Fall; Fehlidentifikation als MTBC/M. xenopi. M. lentiflavum – 4 getestete Isolate empfindlich für Isoniazid, Ethambutol, Clarithromycin, Amikacin, resistent gegen Rifampicin (Serie bei Krebspatienten, Eur J Clin Microbiol Infect Dis 2005); Lymphadenitis bei Kindern. M. flavescens – Einzelfallberichte (u. a. PJI 2024). Therapiedauer nicht belegt. Eintrag bleibt Entwurf.
+
+## Quellenprüfung Pilze (v2026.12.25.15)
+
+Geprüft gegen: IDSA 2016 Candidiasis (Empf. 19, 74-81), IDSA 2016 Aspergillosis (osteoartikulär), ECMM/ISHAM/ASM 2021 seltene Schimmelpilze (Scopulariopsis), Übersichtsarbeiten zu Emergomyces, Prototheca und Entomophthoromykose.
+
+| Eintrag | Änderung | Label |
+|---|---|---|
+| C. dubliniensis | Dauer/Fluconazol 400 mg (6 mg/kg); L-AmB nur „weniger attraktiv“; Prothese: Entfernung oder Suppression | Entwurf (speziesspezifisch nicht belegt) |
+| C. lusitaniae | AmB „häufig resistent“ (IDSA-Zitat); osteoartikuläre Dauer | Leitlinie |
+| C. guilliermondii / kefyr | Dauer; „voll wirksam“ zu „meist sensibel“ abgeschwächt | Entwurf |
+| Seltene Candida | Dauer; Hinweis auf IDSA Empf. 19 (C. krusei) | Entwurf |
+| Aspergillus flavus/niger/terreus | Dauer ≥8 Wochen, oft >6 Monate; A.-flavus-AmB-Hinweis | Leitlinie |
+| A. nidulans/calidoustus | Dauer korrigiert; A. calidoustus nicht als gesicherte Erstlinie; CGD-Anteil belegt | Entwurf |
+| Scopulariopsis/Acremonium | Neu nach ECMM 2021: L-AmB ± Vori, Vori/Isavu, Salvage Posa ± Micafungin ± Terbinafin; Itra/Fluco/5-FC fast unwirksam; feste Dauer entfernt | Entwurf (Acremonium nicht belegt) |
+| Emergomyces | Induktion 1-2 Wochen (statt 2); keine Konsensus-Leitlinie | Fallserien |
+| Prototheca | Falsche Aussage „kein Ergosterol-Weg“ und „Echinocandine unwirksam“ entfernt (nicht belegt); Azole bei leichten Formen, AmB bei schweren | Fallserien |
+| Basidiobolus/Conidiobolus | KI, Cotrimoxazol, Terbinafin ergänzt; AmB-Resistenz; Dauer 5-18 Monate | Fallserien |
+
+Offen: ESCMID/ECMM 2014 (Acremonium/Sarocladium) und speziesspezifische Daten zu A. calidoustus und C. guilliermondii wurden nicht ausgewertet.

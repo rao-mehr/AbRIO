@@ -16213,22 +16213,22 @@
   "a": [
    [
     "Fluconazol",
-    "800 mg Loading, dann 400 mg i.v. 1x/d – bei nachgewiesener Sensibilität"
+    "800 mg Loading, dann 400 mg (6 mg/kg) i.v. 1x/d – bei nachgewiesener Sensibilität"
    ],
    [
     "Amphotericin B liposomal",
-    "3-5 mg/kg/d i.v."
+    "3-5 mg/kg/d i.v. – laut IDSA nur „weniger attraktive“ Alternative"
    ]
   ],
   "o": [
    [
     "Fluconazol",
-    "400-800 mg p.o. 1x/d – nur bei Sensibilität (unter Dauer-Azol Resistenzentwicklung möglich)"
+    "400 mg (6 mg/kg) p.o. 1x/d – nur bei Sensibilität (unter Dauer-Azol Resistenzentwicklung möglich)"
    ]
   ],
   "olabel": "Antimykogramm vor Step-down",
-  "dur": "Candidämie ≥14 Tage ab neg. Blutkultur; osteoartikulär 6-12 Monate, individualisieren (IDSA 2016/ECMM 2025); Implantat: Wechsel/Entfernung bevorzugt",
-  "note": "Nah verwandt mit C. albicans (v. a. HIV/Mundsoor), meist fluconazolsensibel, unter Langzeit-Azol aber Resistenzentwicklung (CDR1/MDR1-Hochregulation). Verwechslung mit C. albicans in der Routine häufig (MALDI-TOF unterscheidet). Therapie wie C. albicans.",
+  "dur": "Osteomyelitis: Echinocandin ≥2 Wochen, dann Fluconazol 400 mg/d, gesamt 6-12 Monate; septische Arthritis: Echinocandin 2 Wochen + Fluconazol ≥4 Wochen (gesamt ≥6 Wochen) plus chirurgische Drainage; Gelenkprothese: Entfernung, sonst Fluconazol-Dauersuppression 400 mg/d bei Sensibilität (IDSA 2016, Empf. 74-81, artübergreifend); Candidämie ≥14 Tage ab neg. Blutkultur",
+  "note": "Nah verwandt mit C. albicans (v. a. HIV/Mundsoor), meist fluconazolsensibel, unter Langzeit-Azol aber Resistenzentwicklung (CDR1/MDR1-Hochregulation). Verwechslung mit C. albicans in der Routine häufig (MALDI-TOF unterscheidet). Therapie wie C. albicans. Quellenprüfung: Regime entspricht der artübergreifenden IDSA-2016-Empfehlung für osteoartikuläre Candidose; speziesspezifische Daten zu C. dubliniensis nicht geprüft (daher Entwurf).",
   "pi": "",
   "pig": {
    "head": "Candida dubliniensis auf Implantat",
@@ -16240,10 +16240,10 @@
     "Fluconazol bei Sensibilität"
    ],
    "surg": [
-    "Wechsel/Entfernung bevorzugt (Biofilm)"
+    "Prothese: Entfernung empfohlen; sonst Fluconazol-Dauersuppression (IDSA 2016)"
    ],
    "dur": [
-    "Osteoartikulär 6-12 Monate (IDSA 2016/ECMM 2025)"
+    "Osteomyelitis 6-12 Monate; Arthritis ≥6 Wochen + Drainage (IDSA 2016)"
    ],
    "cave": [],
    "extra": []
@@ -16290,18 +16290,18 @@
   "a": [
    [
     "Fluconazol",
-    "800 mg Loading, dann 400 mg i.v. 1x/d – bei Sensibilität"
+    "800 mg Loading, dann 400 mg (6 mg/kg) i.v. 1x/d – bei Sensibilität"
    ]
   ],
   "o": [
    [
     "Fluconazol",
-    "400-800 mg p.o. 1x/d – bei Sensibilität"
+    "400 mg (6 mg/kg) p.o. 1x/d – bei Sensibilität"
    ]
   ],
   "olabel": "Antimykogramm vor Step-down; AMPHOTERICIN B MEIDEN (primäre/sekundäre Resistenz möglich)",
-  "dur": "Candidämie ≥14 Tage ab neg. Blutkultur; osteoartikulär 6-12 Monate, individualisieren (IDSA 2016/ECMM 2025); Implantat: Wechsel/Entfernung bevorzugt",
-  "note": "Entwickelt Amphotericin-B-Resistenz (primär oder unter Therapie) – Amphotericin B daher nicht als Alternative aufführen. Echinocandine und Fluconazol meist wirksam. Seltener Erreger bei Fremdmaterial.",
+  "dur": "Osteomyelitis: Echinocandin ≥2 Wochen, dann Fluconazol 400 mg/d, gesamt 6-12 Monate; septische Arthritis: Echinocandin 2 Wochen + Fluconazol ≥4 Wochen (gesamt ≥6 Wochen) plus chirurgische Drainage; Gelenkprothese: Entfernung, sonst Fluconazol-Dauersuppression 400 mg/d bei Sensibilität (IDSA 2016, Empf. 74-81, artübergreifend); Candidämie ≥14 Tage ab neg. Blutkultur",
+  "note": "IDSA 2016: Amphotericin B hat breite Aktivität gegen alle Candida-Arten mit Ausnahme von C. lusitaniae, die häufig resistent ist – Amphotericin B daher nicht als Alternative aufführen. Echinocandine und Fluconazol meist wirksam. Seltener Erreger bei Fremdmaterial.",
   "pi": "",
   "pig": {
    "head": "Candida lusitaniae – Amphotericin-B-Resistenz beachten",
@@ -16316,10 +16316,10 @@
     "Wechsel/Entfernung bevorzugt"
    ],
    "dur": [
-    "Osteoartikulär 6-12 Monate"
+    "Osteomyelitis 6-12 Monate; Arthritis ≥6 Wochen + Drainage (IDSA 2016)"
    ],
    "cave": [
-    "Amphotericin B kann primär oder sekundär resistent sein"
+    "Amphotericin B häufig resistent (IDSA 2016)"
    ],
    "extra": []
   },
@@ -16337,7 +16337,7 @@
    "candida lusitaniae"
   ],
   "lk": "fungi",
-  "ev": "Entwurf"
+  "ev": "Leitlinie"
  },
  {
   "n": "Candida guilliermondii (Meyerozyma) / kefyr (Kluyveromyces)",
@@ -16351,7 +16351,7 @@
   "f": [
    [
     "Amphotericin B liposomal",
-    "3-5 mg/kg/d i.v. (C. guilliermondii: Echinocandin-MHK erhöht)"
+    "3-5 mg/kg/d i.v. (C. guilliermondii: Echinocandin-MHK erhöht; laut IDSA bei Osteomyelitis nur „weniger attraktiv“)"
    ],
    [
     "Fluconazol",
@@ -16361,7 +16361,7 @@
   "a": [
    [
     "Caspofungin / Micafungin / Anidulafungin",
-    "bei C. kefyr voll wirksam; bei C. guilliermondii höhere MHK – nur nach Antimykogramm"
+    "bei C. kefyr meist wirksam; bei C. guilliermondii höhere MHK – nur nach Antimykogramm"
    ]
   ],
   "o": [
@@ -16371,8 +16371,8 @@
    ]
   ],
   "olabel": "Antimykogramm; bei C. guilliermondii Echinocandin-MHK erhöht",
-  "dur": "Candidämie ≥14 Tage ab neg. Blutkultur; osteoartikulär 6-12 Monate, individualisieren (IDSA 2016/ECMM 2025); Implantat: Wechsel/Entfernung bevorzugt",
-  "note": "Seltene Candida-Spezies: C. guilliermondii (Meyerozyma guilliermondii) hat physiologisch höhere Echinocandin-MHK (ähnlich C. parapsilosis), C. kefyr (Kluyveromyces marxianus) ist gegen alle Klassen sensibel. Therapie nach Antimykogramm.",
+  "dur": "Osteomyelitis: Echinocandin ≥2 Wochen, dann Fluconazol 400 mg/d, gesamt 6-12 Monate; septische Arthritis: Echinocandin 2 Wochen + Fluconazol ≥4 Wochen (gesamt ≥6 Wochen) plus chirurgische Drainage; Gelenkprothese: Entfernung, sonst Fluconazol-Dauersuppression 400 mg/d bei Sensibilität (IDSA 2016, Empf. 74-81, artübergreifend); Candidämie ≥14 Tage ab neg. Blutkultur",
+  "note": "Seltene Candida-Spezies: C. guilliermondii (Meyerozyma guilliermondii) hat nach Literatur höhere Echinocandin-MHK (ähnlich C. parapsilosis; in der IDSA-2016-Passage nicht speziesspezifisch belegt), C. kefyr (Kluyveromyces marxianus) ist meist sensibel. Therapie nach Antimykogramm. Osteoartikuläre Dauer nach IDSA 2016 artübergreifend.",
   "pi": "",
   "pig": {
    "head": "Seltene Candida-Arten auf Implantat",
@@ -16387,7 +16387,7 @@
     "Wechsel/Entfernung bevorzugt"
    ],
    "dur": [
-    "Osteoartikulär 6-12 Monate"
+    "Osteomyelitis 6-12 Monate; Arthritis ≥6 Wochen + Drainage (IDSA 2016)"
    ],
    "cave": [],
    "extra": []
@@ -16437,7 +16437,7 @@
    ],
    [
     "Amphotericin B liposomal",
-    "3-5 mg/kg/d – NICHT bei A. terreus"
+    "3-5 mg/kg/d – NICHT bei A. terreus; bei A. flavus reduzierte AmB-Empfindlichkeit möglich (Hopkins ABX Guide)"
    ]
   ],
   "o": [
@@ -16455,8 +16455,8 @@
    ]
   ],
   "olabel": "Voriconazol-Spiegel (Zielbereich ca. 1-5,5 mg/l)",
-  "dur": "Knochen/Gelenk: chirurgisches Debridement + Antimykotikum mindestens 6-8 Wochen, meist Monate (Entwurf; Infektiologie)",
-  "note": "Nicht-fumigatus-Arten: A. flavus (häufig, Wundinfektionen/Sinus), A. niger (Otomykose, Kolonisation häufig), A. terreus (INTRINSISCH Amphotericin-B-resistent). Voriconazol ist Erstlinie (IDSA 2016). Isolat aus nicht-sterilen Proben oft Kontamination – Wertung bei tiefen Proben/Histologie. Azol-Wechselwirkungen und Hepatotoxizität beachten.",
+  "dur": "Knochen/Gelenk: chirurgisches Debridement + Voriconazol mindestens 8 Wochen, oft >6 Monate (IDSA 2016, osteoartikulär)",
+  "note": "Nicht-fumigatus-Arten: A. flavus (häufig, Wundinfektionen/Sinus), A. niger (Otomykose, Kolonisation häufig), A. terreus (INTRINSISCH Amphotericin-B-resistent). Voriconazol ist Erstlinie (IDSA 2016). Isolat aus nicht-sterilen Proben oft Kontamination – Wertung bei tiefen Proben/Histologie. Azol-Wechselwirkungen und Hepatotoxizität beachten. IDSA 2016: Voriconazol primär, L-AmB Alternative; Salvage: ABLC, Caspofungin, Micafungin, Posaconazol, Itraconazol; bei Aspergillus-Osteoartikulär kaum Erfahrung mit Echinocandinen.",
   "pi": "",
   "pig": {
    "head": "Aspergillus (Nicht-fumigatus) – Knochen/Implantat",
@@ -16469,7 +16469,7 @@
     "Chirurgisches Debridement/Implantatentfernung"
    ],
    "dur": [
-    "Mindestens 6-8 Wochen, meist Monate"
+    "Mindestens 8 Wochen, oft >6 Monate (IDSA 2016)"
    ],
    "cave": [
     "A. terreus intrinsisch Amphotericin-B-resistent",
@@ -16502,7 +16502,7 @@
    "aspergillus terreus"
   ],
   "lk": "fungi",
-  "ev": "Entwurf",
+  "ev": "Leitlinie",
   "wu": "Voriconazol-Spiegel, Leberwerte; Wechselwirkungen (v. a. Rifampicin kontraindiziert)."
  },
  {
@@ -16517,7 +16517,7 @@
   "f": [
    [
     "Amphotericin B liposomal",
-    "3-5 mg/kg/d i.v., Induktion 2 Wochen (Entwurf – Extrapolation aus endemischen Mykosen)"
+    "3-5 mg/kg/d i.v., Induktion 1-2 Wochen (Übersichtsarbeit 2021; keine Konsensus-Leitlinie)"
    ]
   ],
   "a": [
@@ -16533,8 +16533,8 @@
    ]
   ],
   "olabel": "Itraconazol-Spiegel kontrollieren",
-  "dur": "Induktion 2 Wochen L-AmB, dann Itraconazol mind. 12 Monate (Entwurf)",
-  "note": "Dimorpher Pilz, v. a. Südafrika (E. africanus) bei fortgeschrittener HIV-Infektion; Knochen/Haut disseminiert möglich. Evidenz: Fallserien, Therapie in Analogie zu Histoplasmose. In Europa Import-Fälle/Immunsupprimierte.",
+  "dur": "Induktion 1-2 Wochen Amphotericin B, dann Itraconazol mind. 12 Monate (Übersichtsarbeiten, keine Leitlinie)",
+  "note": "Dimorpher Pilz, v. a. Südafrika (E. africanus) bei fortgeschrittener HIV-Infektion; Knochen/Haut disseminiert möglich. Evidenz: Fallserien/Reviews, keine Konsensus-Leitlinie. In vitro sehr niedrige MHK für Itraconazol und Amphotericin B, Echinocandine und Flucytosin kaum aktiv. Mortalität assoziiert mit disseminierter Erkrankung. In Europa Import-Fälle/Immunsupprimierte.",
   "pi": "",
   "pig": {
    "head": "Emergomyces – disseminiert",
@@ -16565,7 +16565,7 @@
    "emmonsia"
   ],
   "lk": "fungi",
-  "ev": "Entwurf",
+  "ev": "Fallserien",
   "wu": "Reise-/Herkunftsanamnese (Südafrika), HIV-Test."
  },
  {
@@ -16580,28 +16580,28 @@
   "f": [
    [
     "Amphotericin B (liposomal oder Deoxycholat)",
-    "3-5 mg/kg/d L-AmB bzw. 0,7-1 mg/kg/d – Entwurf, oft in Kombination mit Chirurgie"
+    "3-5 mg/kg/d L-AmB bzw. 0,7-1 mg/kg/d Deoxycholat – bei schwerer/disseminierter Erkrankung oder Azol-Versagen; oft plus Chirurgie"
    ]
   ],
   "a": [
    [
-    "Voriconazol",
-    "200-300 mg p.o. alle 12 h – nur nach Testung, Ansprechen variabel"
+    "Itraconazol / Fluconazol",
+    "bei leichter lokalisierter Infektion als Initialtherapie vertretbar (Review 160 Fälle); bei Versagen auf Amphotericin B wechseln"
    ],
    [
-    "Fluconazol / Itraconazol",
-    "Einzelfälle, Resistenz häufig"
+    "Amphotericin B + Doxycyclin/Tetrazyklin",
+    "in Einzelfällen kombiniert eingesetzt (Fallberichte)"
    ]
   ],
   "o": [
    [
-    "Itraconazol / Voriconazol",
-    "nach Testung"
+    "Itraconazol",
+    "200 mg p.o. 1-2x/d nach Testung/Ansprechen (Fallberichte)"
    ]
   ],
   "olabel": "Antimykogramm unzuverlässig; Chirurgie primär",
-  "dur": "Bursektomie/Exzision primär; Antimykotikum Wochen bis Monate (individuell)",
-  "note": "Prototheca wickerhamii/zopfii sind achlorophylle Algen (keine Pilze, kein Ergosterol-Weg wie Candida): Echinocandine UNWIRKSAM, Azolwirkung inkonstant, Amphotericin B bestes Ansprechen. Typisch: Olekranonbursitis nach Trauma, Katheter-/Immunsuppression. Evidenz: Fallberichte.",
+  "dur": "Bursektomie/Exzision primär (Olekranonbursitis oft durch einfache Exzision geheilt); Antimykotikum bei Systemtherapie Wochen bis Monate, individuell",
+  "note": "Prototheca wickerhamii/zopfii sind achlorophylle Algen (keine Pilze): Azolwirkung inkonstant, Amphotericin B zeigt in Reviews das beste Ansprechen. Olekranonbursitis und lokale Hautinfektionen eher bei Immunkompetenten, Dissemination bei Immunsuppression. Evidenz: Fallberichte/Reviews, keine Leitlinie; Echinocandin-Wirksamkeit nicht belegt.",
   "pi": "",
   "pig": {
    "head": "Prototheca – Bursitis/Weichteil",
@@ -16613,7 +16613,8 @@
    ],
    "dur": [],
    "cave": [
-    "Echinocandine unwirksam"
+    "Echinocandin-Wirksamkeit nicht belegt",
+    "Azol-Ansprechen inkonstant"
    ],
    "extra": []
   },
@@ -16631,8 +16632,8 @@
    "prototheca"
   ],
   "lk": "fungi",
-  "ev": "Entwurf",
-  "wu": "Echinocandin ist unwirksam; Chirurgie ist die Basis."
+  "ev": "Fallserien",
+  "wu": "Immunstatus klären; Chirurgie (Bursektomie/Exzision) ist die Basis, Amphotericin B bei schwerem Verlauf."
  },
  {
   "n": "Hafnia alvei",
@@ -18541,8 +18542,8 @@
    ]
   ],
   "olabel": "Fluconazol unzuverlässig (C. inconspicua/norvegensis intrinsisch/reduziert)",
-  "dur": "Candida-Osteomyelitis/Arthritis 6-12 Monate, Fremdmaterial entfernen (IDSA 2016, Extrapolation)",
-  "note": "C. inconspicua und C. norvegensis sind fluconazolresistent oder -vermindert empfindlich (C. krusei-ähnlich); C. rugosa reduzierte Fluconazol-/Amphotericin-Empfindlichkeit; C. pelliculosa Katheter-Fungämie bei Frühgeborenen/Intensivpatienten. Echinocandin zunächst, Step-down nur nach Antibiogramm.",
+  "dur": "Osteomyelitis: Echinocandin ≥2 Wochen, dann Fluconazol 400 mg/d, gesamt 6-12 Monate; septische Arthritis: Echinocandin 2 Wochen + Fluconazol ≥4 Wochen (gesamt ≥6 Wochen) plus chirurgische Drainage; Gelenkprothese: Entfernung, sonst Fluconazol-Dauersuppression 400 mg/d bei Sensibilität (IDSA 2016, Empf. 74-81, artübergreifend); Candidämie ≥14 Tage ab neg. Blutkultur; Fremdmaterial entfernen",
+  "note": "C. inconspicua und C. norvegensis sind fluconazolresistent oder -vermindert empfindlich (C. krusei-ähnlich); C. rugosa reduzierte Fluconazol-/Amphotericin-Empfindlichkeit; C. pelliculosa Katheter-Fungämie bei Frühgeborenen/Intensivpatienten. Echinocandin zunächst, Step-down nur nach Antibiogramm. IDSA 2016 nennt für C. krusei Echinocandin, L-AmB oder Voriconazol (Empf. 19); die Einordnung der übrigen Arten ist nicht leitlinienbelegt.",
   "pi": "",
   "pig": {
    "head": "Seltene Candida",
@@ -18555,7 +18556,7 @@
    ],
    "surg": [],
    "dur": [
-    "6-12 Monate Knochen/Gelenk"
+    "Osteomyelitis 6-12 Monate; Arthritis ≥6 Wochen + Drainage (IDSA 2016, artübergreifend)"
    ],
    "cave": [],
    "extra": []
@@ -18598,7 +18599,7 @@
   "f": [
    [
     "Voriconazol",
-    "6 mg/kg i.v. alle 12 h an Tag 1, dann 4 mg/kg alle 12 h (A. nidulans; Entwurf)"
+    "6 mg/kg i.v. alle 12 h an Tag 1, dann 4 mg/kg alle 12 h (A. nidulans; bei A. calidoustus nicht als gesicherte Erstlinie ansehen – nach Antifungigramm)"
    ]
   ],
   "a": [
@@ -18618,8 +18619,8 @@
    ]
   ],
   "olabel": "A. calidoustus: Azole oft unwirksam",
-  "dur": "Mykotische Osteomyelitis 6-12 Monate bei Chirurgie; CGD: Interferon-gamma erwägen (Entwurf)",
-  "note": "A. nidulans: typisch bei septischer Granulomatose (CGD) mit Osteomyelitis (Rippen/Wirbel), invasiv; A. calidoustus: häufig Azol- und Amphotericin-B-resistent (Transplantation), Kombination und Chirurgie mit Infektiologie. Spiegelkontrolle bei Voriconazol, Débridement.",
+  "dur": "Mind. 8 Wochen, meist >6 Monate + Debridement (IDSA 2016, Aspergillus osteoartikulär); CGD: Interferon-gamma erwägen (nur Fallberichte, Entwurf)",
+  "note": "A. nidulans: typisch bei septischer Granulomatose (CGD) mit Osteomyelitis (Rippen/Wirbel), invasiv; A. calidoustus: häufig Azol- und Amphotericin-B-resistent (Transplantation), Kombination und Chirurgie mit Infektiologie. Spiegelkontrolle bei Voriconazol, Débridement. Quellen: A. nidulans verursacht bei CGD etwa 35 % der invasiven Aspergillosen, mit höherem Anteil bei Osteomyelitis (Review 2016); speziesspezifische Regime für A. calidoustus nicht geprüft.",
   "pi": "",
   "pig": {
    "head": "A. nidulans/calidoustus",
@@ -18634,7 +18635,7 @@
     "Débridement"
    ],
    "dur": [
-    "6-12 Monate"
+    "Mind. 8 Wochen, meist >6 Monate (IDSA 2016)"
    ],
    "cave": [],
    "extra": []
@@ -18811,46 +18812,54 @@
   "route": "ERSTLINIE (nach Antibiogramm)",
   "f": [
    [
+    "Amphotericin B liposomal",
+    "3-10 mg/kg/d i.v. (ECMM/ISHAM/ASM 2021, Scopulariopsis: Monotherapie oder Kombination mit Voriconazol)"
+   ],
+   [
     "Voriconazol",
-    "6 mg/kg i.v. alle 12 h Tag 1, dann 4 mg/kg alle 12 h (Entwurf; Scopulariopsis oft multiresistent)"
+    "6 mg/kg i.v. alle 12 h an Tag 1, dann 4 mg/kg alle 12 h, TDM (Monotherapie ebenfalls empfohlen)"
    ]
   ],
   "a": [
    [
-    "Amphotericin B liposomal",
-    "3-5 mg/kg i.v. 1x/d"
+    "Isavuconazol",
+    "200 mg alle 8 h über 2 Tage (6 Dosen), dann 200 mg 1x/d (Monotherapie)"
    ],
    [
-    "Terbinafin",
-    "250 mg p.o. 1x/d – nach Antibiogramm, nur Scopulariopsis-Kombination"
+    "Posaconazol ± Micafungin ± Terbinafin",
+    "Salvage (ECMM 2021)"
    ]
   ],
   "o": [
    [
     "Voriconazol",
     "200-300 mg p.o. alle 12 h, nach Spiegel"
+   ],
+   [
+    "Isavuconazol",
+    "200 mg p.o. 1x/d"
    ]
   ],
-  "olabel": "Antifungigramm; Chirurgie",
-  "dur": "Knochen/Gelenk 6-12 Monate + Débridement (Entwurf, Fallberichte)",
-  "note": "Opportunisten (Traumata, Transplantation, Fremdmaterial). Scopulariopsis brevicaulis oft gegen Azole/AmB resistent; Acremonium/Sarocladium variabel. Therapie nach Antifungigramm mit Infektiologie.",
+  "olabel": "Antifungigramm; Itraconazol, Fluconazol und Flucytosin fast ohne Aktivität; Chirurgie",
+  "dur": "Dauer individuell (Leitlinie nennt keine feste Dauer); Debridement/Exzision nekrotischen Gewebes plus früher Beginn der Systemtherapie sind entscheidend (ECMM 2021)",
+  "note": "Opportunisten (Traumata, Transplantation, Fremdmaterial). ECMM/ISHAM/ASM 2021: Scopulariopsis zeigt typischerweise hohe MHK gegen viele Antimykotika. Der Scopulariopsis-Teil entspricht der Leitlinie (SoR B, QoE III); für Acremonium/Sarocladium/Sagenomella lag die Leitlinie nicht vor (ESCMID/ECMM 2014 nicht ausgewertet) – daher Gesamteintrag Entwurf.",
   "pi": "",
   "pig": {
    "head": "Seltene Hyalohyphomyzeten",
    "iv": [
-    "Voriconazol"
+    "L-AmB und/oder Voriconazol (Scopulariopsis, ECMM 2021)"
    ],
    "bio": [],
    "oral": [
-    "Voriconazol"
+    "Voriconazol oder Isavuconazol"
    ],
    "surg": [
-    "Débridement"
+    "Débridement/Exzision zentral (ECMM 2021)"
    ],
-   "dur": [
-    "6-12 Monate"
+   "dur": [],
+   "cave": [
+    "Itraconazol/Fluconazol/Flucytosin fast unwirksam"
    ],
-   "cave": [],
    "extra": []
   },
   "syn": {},
@@ -18883,17 +18892,21 @@
   "f": [
    [
     "Itraconazol",
-    "200 mg p.o. alle 12 h (Fallserien, Entwurf)"
+    "200 mg p.o. alle 12 h (Fallserien/Reviews; kein Einzelmittel konsistent wirksam)"
    ]
   ],
   "a": [
    [
-    "Voriconazol",
-    "200 mg p.o. alle 12 h"
+    "Voriconazol / Posaconazol",
+    "200 mg p.o. alle 12 h bzw. Posaconazol – Einzelfallberichte erfolgreich"
+   ],
+   [
+    "Kaliumjodid (SSKI), Cotrimoxazol, Terbinafin",
+    "klassische Alternativen/Kombinationen bei subkutaner Form (Fallserien)"
    ],
    [
     "Amphotericin B liposomal",
-    "3-5 mg/kg i.v. – bei schwerem Verlauf"
+    "3-5 mg/kg i.v. – nur bei schwerem Verlauf; Resistenz häufig (z. B. ca. 50 % der B.-ranarum-Isolate in einer Übersicht)"
    ]
   ],
   "o": [
@@ -18903,8 +18916,8 @@
    ]
   ],
   "olabel": "Monate bis 1 Jahr",
-  "dur": "Itraconazol 6-12 Monate + Débridement (Fallserien)",
-  "note": "Subkutane Entomophthoromykose (Tropen, Basidiobolus: Extremität/Gesäß, Conidiobolus: Gesichts-/Nasenraum), selten Knochen/Gastrointestinal. Spricht schlecht auf Amphotericin B an; Azole + Chirurgie. Importfälle.",
+  "dur": "Itraconazol meist 6-12 Monate + Débridement/Resektion (Fallserien; Dauer variiert 5-18 Monate)",
+  "note": "Subkutane Entomophthoromykose (Tropen, Basidiobolus: Extremität/Gesäß, Conidiobolus: Gesichts-/Nasenraum), selten Knochen/Gastrointestinal. Kein einzelnes Antimykotikum zeigt konsistente Wirkung; Conidiobolus-Isolate zeigen hohe MHK gegen Azole und Amphotericin B, Cotrimoxazol in vitro niedriger. Evidenz: Fallserien/Reviews, keine Leitlinie. Importfälle.",
   "pi": "",
   "pig": {
    "head": "Entomophthoromykose",
@@ -18935,7 +18948,7 @@
    "conidiobolus"
   ],
   "lk": "fungi",
-  "ev": "Entwurf"
+  "ev": "Fallserien"
  },
  {
   "n": "Vibrio alginolyticus / Photobacterium damselae / Grimontia (marine Wundinfektionen)",
