@@ -10008,7 +10008,7 @@
   ],
   "olabel": "",
   "dur": "Invasiv pulmonal mindestens 6-12 Wochen - ZNS/disseminiert >=3 Monate - individualisiert bis Immunität wiederhergestellt + radiolog. Auflösung",
-  "note": "TDM obligat: Voriconazol Tal 1-5,5 mg/L - Isavuconazol Tal >1 mg/L - Azol-Resistenz (z. B. TR34/L98H) testen; bei lokaler Resistenzrate >10 % initial L-AmB oder Voriconazol + Echinocandin",
+  "note": "TDM obligat: Voriconazol Tal 1-5,5 mg/L - Isavuconazol Tal >1 mg/L - Azol-Resistenz (z. B. TR34/L98H) testen; bei lokaler Resistenzrate >10 % initial L-AmB oder Voriconazol + Echinocandin ESCMID-ECMM-ERS-Leitlinie 2017 (Patterson/Ullmann, Clin Microbiol Infect 2018): Isavuconazol und Voriconazol bevorzugte Erstlinie bei pulmonaler IA, liposomales Amphotericin B moderat gestützt; Kombinationen als Primärtherapie nicht empfohlen (die Kombinationsstrategie bei lokaler Azolresistenz >10 % stammt aus gesonderten Resistenz-Empfehlungen); TDM für Voriconazol und Posaconazol-Suspension stark empfohlen.",
   "pi": "",
   "pig": {
    "head": "",
@@ -10037,7 +10037,8 @@
    "aspergillus fumigatus"
   ],
   "wu": "Immunsuppression/Neutropenie abklären. Ausbreitung bildgebend (Thorax-CT, ggf. ZNS/NNH). Galactomannan.",
-  "lk": "fungi"
+  "lk": "fungi",
+  "ev": "Leitlinie"
  },
  {
   "n": "Mucor / Rhizopus (Mukormykose)",
@@ -10076,7 +10077,7 @@
   ],
   "olabel": "",
   "dur": "Aggressive Initialphase + Débridement - Gesamtdauer 6-12 Wochen IV - Erhaltung oral Posa/Isavu mind. 6 Monate - oft Monate länger",
-  "note": "Débridement ZWINGEND - Voriconazol UNWIRKSAM!",
+  "note": "Débridement ZWINGEND - Voriconazol UNWIRKSAM! Globale ECMM/MSG-Leitlinie 2019 (Cornely, Lancet Infect Dis, doi 10.1016/S1473-3099(19)30312-3): hochdosiertes liposomales Amphotericin B Erstlinie (starke Empfehlung), Isavuconazol i.v. sowie Posaconazol i.v. oder Retardtablette moderate Empfehlung, beide Triazole starke Empfehlung als Salvage; Operation stark empfohlen; Amphotericin B Deoxycholat nicht empfohlen.",
   "pi": "",
   "pig": {
    "head": "",
@@ -10095,7 +10096,8 @@
   ],
   "w": 1,
   "det": [],
-  "wu": "Diabetes/Ketoazidose und Eisenüberladung/Deferoxamin abklären. Rhino-orbito-zerebrale Ausbreitung (MRT NNH/Orbita/ZNS) — chirurgisches Débridement DRINGLICH."
+  "wu": "Diabetes/Ketoazidose und Eisenüberladung/Deferoxamin abklären. Rhino-orbito-zerebrale Ausbreitung (MRT NNH/Orbita/ZNS) — chirurgisches Débridement DRINGLICH.",
+  "ev": "Leitlinie"
  },
  {
   "n": "Fusarium spp. (Fusariose)",
