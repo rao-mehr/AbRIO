@@ -16647,7 +16647,7 @@
   "f": [
    [
     "Cefepim",
-    "2 g i.v. alle 8 h (chromosomale AmpC: Ceftriaxon/Pip-Tazo bei schweren Infektionen meiden)"
+    "2 g i.v. alle 8 h (chromosomale AmpC; IDSA 2024: bevorzugt bei MHK ≤8 µg/ml, kein ESBL-Gen; Ceftriaxon/Ceftazidim/Cefotaxim meiden)"
    ],
    [
     "Meropenem",
@@ -16672,7 +16672,7 @@
   ],
   "olabel": "nach Antibiogramm",
   "dur": "PJI/Knochen 12 Wochen (analog PIF Enterobacterales, Entwurf); Gelenk 4 Wochen",
-  "note": "Enterobacterales mit chromosomaler AmpC (mäßiges Induktionsrisiko): Cefepim oder Carbapenem statt Ceftriaxon/Piperacillin-Tazobactam bei invasiven Infektionen. Selten bei Knochen/Gelenk, meist Mischinfektion/Immunsuppression.",
+  "note": "Enterobacterales mit chromosomaler AmpC (mäßiges Induktionsrisiko): Cefepim oder Carbapenem statt Ceftriaxon/Piperacillin-Tazobactam bei invasiven Infektionen. Selten bei Knochen/Gelenk, meist Mischinfektion/Immunsuppression. IDSA 2024 (AmpC-Abschnitt): H. alvei kann nach In-vitro-Daten in dieselbe Risikogruppe wie E. cloacae, K. aerogenes und C. freundii eingeordnet werden (klinische Erfahrung begrenzt); Cefotaxim, Ceftazidim und Ceftriaxon meiden, Cefepim bevorzugt bei MHK ≤8 µg/ml ohne ESBL-Gen. Dauer weiterhin nicht erregerspezifisch belegt.",
   "pi": "",
   "pig": {
    "head": "Hafnia alvei – AmpC",
@@ -16870,7 +16870,7 @@
   "f": [
    [
     "Ampicillin/Sulbactam",
-    "9 g i.v. alle 8 h (hochdosiert, bei Sensibilität)"
+    "3 g i.v. alle 6 h (bei Sensibilität; die Hochdosis 9 g alle 8 h ist laut IDSA 2024 nur für CRAB im Kombinationsregime vorgesehen)"
    ],
    [
     "Ceftriaxon",
@@ -16899,7 +16899,7 @@
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Knochen/Gelenk 6 Wochen, Fremdmaterial 12 Wochen (Entwurf)",
-  "note": "Im Gegensatz zu A. baumannii (CRAB) meist gut empfindlich und seltener multiresistent (A. lwoffii, A. pittii, A. nosocomialis, A. ursingii). Häufig Kontaminante bei Einzelnachweis aus Haut/Wunde; bei tiefen Proben mit Fremdmaterial als Erreger werten. Katheter-/Fremdmaterial entfernen.",
+  "note": "Im Gegensatz zu A. baumannii (CRAB) meist gut empfindlich und seltener multiresistent (A. lwoffii, A. pittii, A. nosocomialis, A. ursingii). Häufig Kontaminante bei Einzelnachweis aus Haut/Wunde; bei tiefen Proben mit Fremdmaterial als Erreger werten. Katheter-/Fremdmaterial entfernen. IDSA 2024 behandelt nur Carbapenem-resistente A. baumannii (CRAB); für Nicht-baumannii-Arten gibt es keine leitlinienbasierte Therapie – Wahl nach Antibiogramm.",
   "pi": "",
   "pig": {
    "head": "Acinetobacter non-baumannii",
@@ -17116,7 +17116,7 @@
   "a": [
    [
     "Meropenem",
-    "1 g i.v. alle 8 h"
+    "1 g i.v. alle 8 h – nur nach Antibiogramm (S. algae: chromosomale OXA-55-Carbapenemase möglich)"
    ],
    [
     "Piperacillin/Tazobactam",
@@ -17129,9 +17129,9 @@
     "500-750 mg p.o. alle 12 h"
    ]
   ],
-  "olabel": "nach Antibiogramm (Ampicillin/Aminopenicillin-resistent)",
+  "olabel": "nach Antibiogramm (Aminopenicillin-resistent; S. algae: Carbapenem-Unempfindlichkeit möglich)",
   "dur": "Weichteil/Gelenk 2-4 Wochen, Osteomyelitis 6 Wochen (Entwurf, Fallberichte)",
-  "note": "Marines Bakterium (Salzwasserkontakt, Meeresfrüchte), Weichteil/Osteomyelitis nach Wasserkontakt, Fußulkus/Immunsuppression; Fluorchinolone und Ceftazidim wirksam, Aminopenicillin-Resistenz typisch.",
+  "note": "Marines Bakterium (Salzwasserkontakt, Meeresfrüchte), Weichteil/Osteomyelitis nach Wasserkontakt, Fußulkus/Immunsuppression; Fluorchinolone und Ceftazidim wirksam, Aminopenicillin-Resistenz typisch. Kohorte Hongkong 2010-2020: Isolate meist empfindlich für Ceftazidim (98,7 %), Gentamicin (97,4 %) und Ciprofloxacin (90,3 %); Carbapenem-Resistenz zunehmend. Evidenz: Fallserien/Kohorten, keine Leitlinie; Débridement ist Teil der Therapie.",
   "pi": "",
   "pig": {
    "head": "Shewanella – marin",
@@ -17161,7 +17161,7 @@
    "shewanella putrefaciens"
   ],
   "lk": "gn",
-  "ev": "Entwurf",
+  "ev": "Fallserien",
   "wu": "Salzwasser-/Meeresfrüchte-Exposition erfragen."
  },
  {
@@ -17200,8 +17200,8 @@
    ]
   ],
   "olabel": "intrazelluläre Wirkung entscheidend – kein Beta-Laktam",
-  "dur": "Pneumonie 7-14 Tage; extrapulmonal/Gelenk/Prothese mind. 3-6 Wochen (Entwurf, Fallberichte)",
-  "note": "Extrapulmonale Legionellose (septische Arthritis, Prothese, Wunden) nach Wasser-/Erdkontakt, v. a. unter Immunsuppression; L. micdadei, L. longbeachae (Blumenerde/Kompost). Kultur nur auf BCYE-Agar – bei Verdacht Labor informieren. Kein Beta-Laktam, intrazellulär wirksame Substanzen (Fluorchinolone, Azithromycin).",
+  "dur": "Pneumonie 7-14 Tage; extrapulmonal/Gelenk/Prothese 6-12 Wochen in Fallberichten (Ciprofloxacin 500 mg 2x/d 6 Wochen bei L.-anisa-Arthritis; Levofloxacin + Rifampicin 12 Wochen bei L.-bozemanii-Arthritis unter Immunsuppression)",
+  "note": "Extrapulmonale Legionellose (septische Arthritis, Prothese, Wunden) nach Wasser-/Erdkontakt, v. a. unter Immunsuppression; L. micdadei, L. longbeachae (Blumenerde/Kompost). Kultur nur auf BCYE-Agar – bei Verdacht Labor informieren. Kein Beta-Laktam, intrazellulär wirksame Substanzen (Fluorchinolone, Azithromycin). Prothesengelenkinfektion durch L. micdadei als Einzelfall beschrieben (Fernández-Cruz 2011); Diagnose oft nur per 16S-rRNA-PCR, Kultur steril. Evidenz: Fallberichte.",
   "pi": "",
   "pig": {
    "head": "Extrapulmonale Legionellose",
@@ -17241,7 +17241,7 @@
    "legionella micdadei"
   ],
   "lk": "gn",
-  "ev": "Entwurf",
+  "ev": "Fallbericht",
   "wu": "Labor informieren (BCYE-Agar/PCR); Wasser-/Erd-Exposition erfragen.",
   "mp": {
    "s": "bedingt",
@@ -17270,7 +17270,7 @@
   "a": [
    [
     "TMP/SMX",
-    "15-20 mg/kg/d (TMP-Anteil) i.v. in 3-4 Dosen – nach Antibiogramm"
+    "hochdosiert i.v. in 3-4 Dosen, nach Antibiogramm – Dosis mit Infektiologie/Mikrobiologie festlegen (15-20 mg/kg/d ist die PJP-Dosis, für B. gladioli nicht belegt)"
    ]
   ],
   "o": [
@@ -17281,7 +17281,7 @@
   ],
   "olabel": "Resistenz häufig (Colistin intrinsisch resistent) – Antibiogramm obligat",
   "dur": "Individuell; Fremdmaterial 12 Wochen (Entwurf, Fallberichte)",
-  "note": "Selten, v. a. Mukoviszidose/Immunsuppression, kontaminierte Lösungen; Burkholderia gladioli: Carbapenem/Ceftazidim/TMP-SMX nach Testung (Colistin- und Aminoglykosid-Resistenz häufig). Evidenz: Fallberichte; Therapie in Analogie zu B.-cepacia-Komplex (bereits eigener Eintrag).",
+  "note": "Selten, v. a. Mukoviszidose/Immunsuppression, kontaminierte Lösungen; Burkholderia gladioli: Carbapenem/Ceftazidim/TMP-SMX nach Testung (Colistin- und Aminoglykosid-Resistenz häufig). Evidenz: Fallberichte; Therapie in Analogie zu B.-cepacia-Komplex (bereits eigener Eintrag). IDSA 2024 deckt Burkholderia nicht ab (nur S. maltophilia, CRAB, DTR-P. aeruginosa, AmpC, ESBL, CRE); Dosen daher nicht leitlinienbasiert.",
   "pi": "",
   "pig": {
    "head": "Burkholderia gladioli/Pandoraea",
@@ -18987,7 +18987,7 @@
   ],
   "olabel": "nach Antibiogramm",
   "dur": "Weichteil 7-14 Tage, Knochen/Gelenk 4-6 Wochen + Débridement (Entwurf)",
-  "note": "Salzwasser-/Meeresfrüchte-Exposition, Wundinfektionen (Otitis externa, Zellulitis, selten Osteomyelitis/Arthritis); P. damselae kann nekrotisierende Fasziitis verursachen (V.-vulnificus-ähnlich). Fluorchinolone und Doxycyclin wirksam; Débridement.",
+  "note": "Salzwasser-/Meeresfrüchte-Exposition, Wundinfektionen (Otitis externa, Zellulitis, selten Osteomyelitis/Arthritis); P. damselae kann nekrotisierende Fasziitis verursachen (V.-vulnificus-ähnlich). Fluorchinolone und Doxycyclin wirksam; Débridement. MSD-Manual: Ciprofloxacin oder Doxycyclin, bei Wundinfektion Antibiotika plus oft Débridement; für V. vulnificus Ceftriaxon plus Tetrazyklin oder Fluorchinolon (Review 2023). Ceftriaxon-Dosis (hier 2 g 1x/d) nicht an der Quelle geprüft.",
   "pi": "",
   "pig": {
    "head": "Marine Vibrionen",
