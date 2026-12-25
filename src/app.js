@@ -290,8 +290,10 @@ function filtSummary(){var p=[];
   if(FILT.dair)p.push({moeglich:'möglich',dtt:'DTT',wechsel:'Wechsel'}[FILT.dair]);
   if(FILT.rif)p.push('Rifampicin');if(FILT.pif)p.push('PIF');if(FILT.wu)p.push('Abklärung');if(FILT.mp)p.push('Meldepflicht');
   return p.join(' · ');}
-function dirSeg(a){return '<div class="dseg" role="tablist"><button data-d="erreger" class="'+(a==='erreger'?'on':'')+'" role="tab" aria-selected="'+(a==='erreger')+'">Erreger</button><button data-d="klassen" class="'+(a==='klassen'?'on':'')+'" role="tab" aria-selected="'+(a==='klassen')+'">Wirkstoffklassen</button></div>';}
-document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;if(b.dataset.d==='klassen')classes();else{FOPEN=false;browse();}window.scrollTo(0,0);});
+function dirSeg(a){function bt(k,t){return '<button data-d="'+k+'" class="'+(a===k?'on':'')+'" role="tab" aria-selected="'+(a===k)+'">'+t+'</button>';}
+  return '<div class="dseg" role="tablist">'+bt('erreger','Erreger')+bt('ab','Antibiotika')+bt('af','Antimykotika')+'</div>';}
+document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;
+  if(b.dataset.d==='erreger'){FOPEN=false;browse();}else{CLSSEC=b.dataset.d;CLSQ='';CLSEXP=null;classes();}window.scrollTo(0,0);});
 var COLL={};
 function browse(){LAST=browse;go('#/filter');
   var anyFilt=FILT.g||FILT.pji||FILT.dair||FILT.rif||FILT.pif||FILT.wu||FILT.mp;
@@ -372,7 +374,7 @@ function classes(){LAST=classes;setActiveTab('Klassen');go('#/klassen');
     main='<div class="kl-t">Suche: '+esc(q)+'</div>'+(results.length?results.map(function(r){return card(r.d,r.cls);}).join(''):'<div class="cls-empty">Keine Substanz gefunden.</div>');}
   else{main='<div class="kl-t">'+esc(arr[sel][0])+' <span>'+arr[sel][1].length+'</span></div>'+arr[sel][1].map(function(d){return card(d,'');}).join('');}
   var bar=CLSCMP.length?'<div class="kl-bar"><span>'+CLSCMP.length+' im Vergleich</span><button class="kl-bar-x" id="cmpClr">Leeren</button><button class="fdone" id="cmpGo"'+(CLSCMP.length<2?' disabled':'')+'>Vergleichen</button></div>':'';
-  document.getElementById('view').innerHTML=dirSeg('klassen')+'<input class="cls-search" id="clsq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Substanz oder Klasse suchen …" value="'+esc(CLSQ)+'">'
+  document.getElementById('view').innerHTML=dirSeg(CLSSEC)+'<input class="cls-search" id="clsq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Substanz oder Klasse suchen …" value="'+esc(CLSQ)+'">'
     +'<div class="kl">'+side+'<div class="kl-main">'+main+'</div></div>'+bar;
   var inp=document.getElementById('clsq');
   inp.addEventListener('input',function(){CLSQ=inp.value;var pos=inp.selectionStart;classes();var el=document.getElementById('clsq');if(el){el.focus();el.selectionStart=el.selectionEnd=pos;}});
@@ -424,7 +426,7 @@ clr.addEventListener('click',function(){q.value='';clr.hidden=true;cur=[];ac.cla
 function setActiveTab(n){['Suche','Filter','Klassen','Tools','Info','Einstellungen'].forEach(function(x){var t=document.getElementById('tab'+x);if(t)t.classList.toggle('on',x===n||(x==='Filter'&&n==='Klassen'));});
   var sb=document.querySelector('.searchbox'),ks=document.getElementById('ksec');
   if(sb)sb.hidden=(n==='Klassen'||n==='Tools'||n==='Info'||n==='Einstellungen');
-  if(ks)ks.hidden=(n!=='Klassen');
+  if(ks)ks.hidden=true;
 }
 document.querySelectorAll('#ksec .stab').forEach(function(b){b.addEventListener('click',function(){
   CLSSEC=b.dataset.s;CLSQ='';CLSEXP=null;
