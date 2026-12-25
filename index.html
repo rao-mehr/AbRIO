@@ -355,11 +355,11 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 .set-btn span{color:var(--tx2)}
 .set-btn:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
 /* ---------- KLASSEN (neu) ---------- */
-.kl{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;padding:0 12px 0 calc(10px + env(safe-area-inset-left))}
+.kl{display:grid;grid-template-columns:124px minmax(0,1fr);gap:10px;padding:0 12px 0 calc(10px + env(safe-area-inset-left))}
 .kl-side{position:sticky;top:calc(env(safe-area-inset-top) + 100px);align-self:start;max-height:calc(100vh - 200px);overflow-y:auto;padding-bottom:12px;-webkit-overflow-scrolling:touch}
 .kl-g{font:700 9.5px var(--mono);letter-spacing:.4px;text-transform:uppercase;color:var(--tx2);margin:12px 4px 4px}
 .kl-g:first-child{margin-top:2px}
-.kl-c{display:block;width:100%;overflow-wrap:anywhere;hyphens:auto;text-align:left;background:none;border:0;border-radius:8px;padding:7px 8px;font:500 12.5px var(--sans);color:var(--tx);line-height:1.2;cursor:pointer;min-height:34px}
+.kl-c{display:block;width:100%;overflow-wrap:break-word;hyphens:manual;text-align:left;background:none;border:0;border-radius:8px;padding:7px 8px;font:500 13px var(--sans);color:var(--tx);line-height:1.2;cursor:pointer;min-height:34px}
 .kl-c.on{background:var(--teal);color:var(--on-tx);font-weight:600}
 .kl-c:not(.on):active{background:var(--fill)}
 .kl-c:focus-visible,.kc-cmp:focus-visible,.kc-hits:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
@@ -459,6 +459,13 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .lgh{min-height:44px}
 .cmpBtn:focus-visible,.fopen:focus-visible,.dseg button:focus-visible,.lgh:focus-visible,.qsrc summary:focus-visible,.stab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 .iconBtn{position:relative}.iconBtn::after{content:'';position:absolute;inset:-5px}
+
+.kl-c{min-height:44px}
+.empty{padding-top:24px}
+.syn-row{display:flex;flex-wrap:wrap;gap:8px}
+.synchip{min-height:44px;padding:0 16px;border:1px solid var(--qa-bd);border-radius:999px;background:var(--card);color:var(--teal);font:600 14.5px var(--sans);cursor:pointer}
+.synchip:active{background:var(--fill)}
+.synchip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -1571,7 +1578,7 @@ function home(){LAST=home;setActiveTab('Suche');go('#/');var _q=document.getElem
   var SIT_L=[['empirik','Erreger unbekannt','Empirische Therapie'],['prophylaxe','OP-Prophylaxe','Substanz, Dosis, Dauer'],['allergie','Beta-Laktam-Allergie','Was darf ich geben?'],['dosierung','Niere / Dialyse / Adipositas','Dosis anpassen'],['switch','Oraler Switch','Checkliste'],['strategie','DAIR oder Wechsel?','PJI-Strategie']];
   var SIT='<div class="recent sit"><div class="recent-h">Situation</div><div class="sit-grid">'+SIT_L.filter(function(s){return TOOLS.some(function(t){return t.id===s[0];});}).map(function(s){return '<button class="sitchip" data-tool="'+s[0]+'"><b>'+esc(s[1])+'</b><span>'+esc(s[2])+'</span></button>';}).join('')+'</div></div>';
   var SYN_L=[['pji','PJI'],['fri','FRI'],['sa','Septische Arthritis'],['si','Spondylodiszitis'],['dfo','Diabetischer Fuß']];
-  var SYN='<div class="recent"><div class="recent-h">Syndrom → Empirie</div><div class="recent-chips">'+SYN_L.map(function(x){return '<button class="rchip synchip" data-syn="'+x[0]+'">'+esc(x[1])+'</button>';}).join('')+'</div></div>';
+  var SYN='<div class="recent"><div class="recent-h">Syndrom → Empirie</div><div class="syn-row">'+SYN_L.map(function(x){return '<button class="synchip" data-syn="'+x[0]+'">'+esc(x[1])+'</button>';}).join('')+'</div></div>';
   var fv=sect('Favoriten',favs);
   if(!favs.length)fv='';
   document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+SYN+fv+rc+sect('Häufige PJI-Erreger',top);
