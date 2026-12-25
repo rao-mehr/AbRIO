@@ -69,3 +69,13 @@ Quellen: IDSA 2024 AMR-Guidance (AmpC, CRAB), Kohorte Hongkong 2022 und Fallseri
 - **Vibrio alginolyticus:** Quellenhinweis ergänzt, Ceftriaxon-Dosis als ungeprüft markiert.
 - **Burkholderia gladioli:** TMP/SMX-Dosis 15-20 mg/kg ist PJP-Dosis, nicht belegt; IDSA 2024 deckt Burkholderia nicht ab.
 Nicht geprüft in diesem Block: Edwardsiella/Plesiomonas, seltene Enterobacterales, Pseudomonas stutzeri/mendocina/oryzihabitans, Alcaligenes/Delftia.
+
+## Quellenprüfung Block 2: Gram-positive und Rest (v2026.12.25.18)
+Quellen: Review Aktinomykose (Valour 2014), Fallberichte Lawsonella (Leberabszess 2020, Gefäßprothese 2021), Arcanobacterium (JID 1990, IDCases 2023), Edwardsiella-Serien (EID 2019, 2022), Fallbericht Bacillus pumilus/Paenibacillus (2023), Review C. acnes.
+- **Schaalia:** Dauer 6-12 Monate bestätigt, Verkürzung bei Resektion nur Review-Hinweis. Label Fallserien.
+- **Lawsonella:** Dauer jetzt aus Fallberichten (4 Wochen; 6 Wochen + Suppression); Label Fallbericht.
+- **Arcanobacterium:** Penicillin-Toleranz (38/40 Isolate), Resistenz gegen Makrolid/Clindamycin im Einzelisolat; invasiv 4-6 Wochen. Label Fallbericht.
+- **Edwardsiella/Plesiomonas:** Klinik (hepatobiliär, Letalität) ergänzt; Regime nicht an Quelle geprüft; Plesiomonas nicht geprüft.
+- **Bacillus spp.:** Fallberichte Linezolid/Doxycyclin ergänzt; Dauer weiter Entwurf.
+- **C. granulosum:** C.-acnes-Review (3-6 Monate) als Beleg der Extrapolation.
+Nicht geprüft: E. faecium (VRE-frei), Seltene Aktinobakterien, Streptococcus iniae, Pseudomonas stutzeri/mendocina/oryzihabitans, Alcaligenes/Delftia, seltene Enterobacterales, Corynebacterium diphtheriae/ulcerans (UKHSA-Bezug unverändert).
