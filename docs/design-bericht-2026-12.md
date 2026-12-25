@@ -14,7 +14,7 @@ Klare, ruhige Oberfläche mit eindeutiger Hierarchie; die Erregerkarte („Auf e
 | Zwei Umschalter in der Klassenansicht | 🟡 | ein dreiteiliger Umschalter | erledigt (#38) |
 | Syndrom-Schnellzugriffe als Listenzeilen | 🟡 | Pillen | erledigt (#43) |
 | Klassen-Seitenleiste: Silbentrennung mitten im Wort | 🟡 | breiter, ohne Trennung | erledigt (#43) |
-| Überschrift „Keim suchen.“ doppelt zur Suchzeile | 🟢 | Text kürzen oder entfernen | offen |
+| Überschrift „Keim suchen.“ doppelt zur Suchzeile | 🟢 | Überschrift entfernt | erledigt (v42) |
 
 ### Visuelle Hierarchie
 - **Zuerst im Blick:** Überschrift „Keim suchen.“ – richtig, weil Suche die Hauptaufgabe ist.
@@ -46,5 +46,5 @@ Klare, ruhige Oberfläche mit eindeutiger Hierarchie; die Erregerkarte („Auf e
 
 ### Priorisierte Empfehlungen
 1. VoiceOver-Test der Startseite, Erregerkarte und des Vergleichs (am iPhone, ca. 10 Minuten).
-2. Überschrift und Suchzeile auf der Startseite zusammenführen.
-3. `role=tab` durch einfache Schaltgruppe (`aria-pressed`) ersetzen, wenn kein Tabpanel existiert.
+2. ~~Überschrift und Suchzeile auf der Startseite zusammenführen~~ – erledigt (v42).
+3. ~~`role=tab` durch Schaltgruppe (`aria-pressed`) ersetzen~~ – erledigt (v42).

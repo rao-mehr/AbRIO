@@ -292,8 +292,8 @@ function filtSummary(){var p=[];
   if(FILT.dair)p.push({moeglich:'möglich',dtt:'DTT',wechsel:'Wechsel'}[FILT.dair]);
   if(FILT.rif)p.push('Rifampicin');if(FILT.pif)p.push('PIF');if(FILT.wu)p.push('Abklärung');if(FILT.mp)p.push('Meldepflicht');
   return p.join(' · ');}
-function dirSeg(a){function bt(k,t){return '<button data-d="'+k+'" class="'+(a===k?'on':'')+'" role="tab" aria-selected="'+(a===k)+'">'+t+'</button>';}
-  return '<div class="dseg" role="tablist">'+bt('erreger','Erreger')+bt('ab','Antibiotika')+bt('af','Antimykotika')+'</div>';}
+function dirSeg(a){function bt(k,t){return '<button data-d="'+k+'" class="'+(a===k?'on':'')+'" aria-pressed="'+(a===k)+'">'+t+'</button>';}
+  return '<div class="dseg" role="group" aria-label="Verzeichnis-Ansicht">'+bt('erreger','Erreger')+bt('ab','Antibiotika')+bt('af','Antimykotika')+'</div>';}
 document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;
   if(b.dataset.d==='erreger'){FOPEN=false;browse();}else{CLSSEC=b.dataset.d;CLSQ='';CLSEXP=null;classes();}window.scrollTo(0,0);});
 var COLL={};
@@ -433,7 +433,7 @@ function home(){LAST=home;setActiveTab('Suche');go('#/');var _q=document.getElem
   var SYN='<div class="recent"><div class="recent-h">Syndrom → Empirie</div><div class="syn-row">'+SYN_L.map(function(x){return '<button class="synchip" data-syn="'+x[0]+'">'+esc(x[1])+'</button>';}).join('')+'</div></div>';
   var fv=sect('Favoriten',favs);
   if(!favs.length)fv='';
-  document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+SYN+fv+rc+sect('Häufige PJI-Erreger',top);
+  document.getElementById('view').innerHTML='<div class="empty">Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+SYN+fv+rc+sect('Häufige PJI-Erreger',top);
   document.querySelectorAll('.rchip:not(.synchip)').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
   document.querySelectorAll('.synchip').forEach(function(b){b.addEventListener('click',function(){EM.sit=b.dataset.syn;EM.v='';EM.f={};tool('empirik');});});
   document.querySelectorAll('.sitchip').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);});});}
