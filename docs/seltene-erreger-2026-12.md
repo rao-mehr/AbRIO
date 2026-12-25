@@ -138,3 +138,11 @@ Quellen: IDSA Guidance Treatment of Antimicrobial-Resistant Gram-Negative Infect
 - **E. cloacae (AmpC-E):** Aussagen zu Cefepim, Ceftriaxon-Vermeidung und Pip/Tazo bestätigt; Schwellenwert klargestellt (CLSI ≤8 µg/mL vs. EUCAST ≤4 mg/L).
 - **S. maltophilia:** Cefiderocol-Monotherapie als bevorzugt bestätigt; Evidenzlage (präklinisch) vermerkt.
 - Nicht nachprüfbar: Dosen der Guidance-Tabelle 1; Staphylokokken-/Streptokokken-Dosen stammen aus PIF und Buch (Kap. 11.13), nicht aus der Literatursuche.
+
+## Aufstellung der „nicht belegt“-Stellen (v2026.12.25.41)
+Alle 21 Markierungen in acht Einträgen einzeln durchgesehen (PubMed, Consensus, Websuche; eRef nicht erreichbar):
+- **Standarddosen** (Ceftriaxon 2 g, Ciprofloxacin 400 mg alle 8-12 h bzw. 500-750 mg p.o., Meropenem 1 g alle 8 h, TMP/SMX 160/800 mg alle 12 h, Doxycyclin 100 mg alle 12 h; Edwardsiella, Burkholderia, Aktinobakterien): Dosis entspricht der Fachinformation; erregerspezifisch bleibt die Evidenz offen → Text jetzt „Standarddosis laut Fachinformation, erregerspezifisch nicht belegt“ (statt „Dosis nicht belegt“).
+- **Daptomycin 6-8 mg/kg (Aktinobakterien) und Cephalosporin-Dosis bei V. alginolyticus:** weiterhin „Dosis nicht belegt“ (keine Quelle gefunden).
+- **Exserohilum:** Kainer 2012 (NEJM) und Übersicht 2013 belegen Voriconazol 6 mg/kg alle 12 h plus liposomales Amphotericin B; L-AmB-Dosis und Dauer bleiben ohne Quelle.
+- **Nicht auflösbar durch Literatursuche:** M. mucogenicum Dauer, Prototheca-Echinocandin, Ehrlichiose-Rifampicin, Exserohilum-Dauer – die Literatur enthält dazu nichts; die Hinweise bleiben bewusst stehen.
+- Die Anzeige auf der Erregerkarte heißt jetzt „n× nicht erregerspezifisch belegt“.
