@@ -493,7 +493,7 @@ details.fold .col .drug{padding-left:0;padding-right:0}
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.41 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.42 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -797,8 +797,8 @@ function filtSummary(){var p=[];
   if(FILT.dair)p.push({moeglich:'möglich',dtt:'DTT',wechsel:'Wechsel'}[FILT.dair]);
   if(FILT.rif)p.push('Rifampicin');if(FILT.pif)p.push('PIF');if(FILT.wu)p.push('Abklärung');if(FILT.mp)p.push('Meldepflicht');
   return p.join(' · ');}
-function dirSeg(a){function bt(k,t){return '<button data-d="'+k+'" class="'+(a===k?'on':'')+'" role="tab" aria-selected="'+(a===k)+'">'+t+'</button>';}
-  return '<div class="dseg" role="tablist">'+bt('erreger','Erreger')+bt('ab','Antibiotika')+bt('af','Antimykotika')+'</div>';}
+function dirSeg(a){function bt(k,t){return '<button data-d="'+k+'" class="'+(a===k?'on':'')+'" aria-pressed="'+(a===k)+'">'+t+'</button>';}
+  return '<div class="dseg" role="group" aria-label="Verzeichnis-Ansicht">'+bt('erreger','Erreger')+bt('ab','Antibiotika')+bt('af','Antimykotika')+'</div>';}
 document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.dseg button');if(!b||b.classList.contains('on'))return;
   if(b.dataset.d==='erreger'){FOPEN=false;browse();}else{CLSSEC=b.dataset.d;CLSQ='';CLSEXP=null;classes();}window.scrollTo(0,0);});
 var COLL={};
@@ -892,7 +892,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.41</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.42</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1482,7 +1482,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn" data-clr="fav">Favoriten löschen <span>'+FAV.length+'</span></button>'
     +'<button class="set-btn" data-clr="rec">Verlauf löschen <span>'+RECENT.length+'</span></button>'
     +'<button class="set-btn" data-clr="all">Alle Einstellungen zurücksetzen</button></div>'
-    +'<div class="tl-foot">Version 2026.12.25.41 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.42 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1585,7 +1585,7 @@ function home(){LAST=home;setActiveTab('Suche');go('#/');var _q=document.getElem
   var SYN='<div class="recent"><div class="recent-h">Syndrom → Empirie</div><div class="syn-row">'+SYN_L.map(function(x){return '<button class="synchip" data-syn="'+x[0]+'">'+esc(x[1])+'</button>';}).join('')+'</div></div>';
   var fv=sect('Favoriten',favs);
   if(!favs.length)fv='';
-  document.getElementById('view').innerHTML='<div class="empty"><div class="big">Keim suchen.</div>Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+SYN+fv+rc+sect('Häufige PJI-Erreger',top);
+  document.getElementById('view').innerHTML='<div class="empty">Tippfehler, Kürzel und alte Namen sind egal — <b>mrsa</b>, <b>propionibacterium</b>, <b>pseudomonas</b> oder <b>staph epi</b> führen alle ans Ziel.</div>'+SIT+SYN+fv+rc+sect('Häufige PJI-Erreger',top);
   document.querySelectorAll('.rchip:not(.synchip)').forEach(function(b){b.addEventListener('click',function(){detail(DB[+b.dataset.i],SET.syn);});});
   document.querySelectorAll('.synchip').forEach(function(b){b.addEventListener('click',function(){EM.sit=b.dataset.syn;EM.v='';EM.f={};tool('empirik');});});
   document.querySelectorAll('.sitchip').forEach(function(b){b.addEventListener('click',function(){tool(b.dataset.tool);});});}
@@ -1639,7 +1639,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.41';
+var APP_VERSION='2026.12.25.42';
 (function(){
   function checkUpdate(){
     if(!navigator.onLine||location.protocol==='file:')return;
