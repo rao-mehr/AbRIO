@@ -3,7 +3,7 @@
  --mono:'SF Mono',ui-monospace,Menlo,monospace;
 }
 :root[data-theme="light"]{
- --bg:#F2F2F7; --surf:rgba(242,242,247,.82); --card:#FFFFFF; --card2:#FFFFFF;
+ --bg:#F2F2F7; --surf:rgba(242,242,247,.94); --card:#FFFFFF; --card2:#FFFFFF;
  --bd:rgba(60,60,67,.16); --bd2:rgba(60,60,67,.11);
  --tx:#1C1C1E; --tx2:rgba(60,60,67,.8); --tx3:rgba(60,60,67,.3); --head:#000000;
  --bad-tx:#D70015; --mid-tx:#A35200; --ok-tx:#146C2E; --off-tx:#636366; --teal-tx:#08695E;
@@ -19,7 +19,7 @@
  --cardshadow:none;
 }
 :root[data-theme="dark"]{
- --bg:#000000; --surf:rgba(20,20,22,.80); --card:#1C1C1E; --card2:#2C2C2E;
+ --bg:#000000; --surf:rgba(20,20,22,.95); --card:#1C1C1E; --card2:#2C2C2E;
  --bd:rgba(84,84,88,.6); --bd2:rgba(84,84,88,.34);
  --tx:#FFFFFF; --tx2:rgba(235,235,245,.6); --tx3:rgba(235,235,245,.3); --head:#FFFFFF;
  --bad-tx:#FF453A; --mid-tx:#FF9F0A; --ok-tx:#30D158; --off-tx:#8E8E93; --teal-tx:#2DD4BF;
@@ -175,7 +175,7 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 .drug{display:block;padding:11px 16px;position:relative}
 .drug+.drug:before{content:'';position:absolute;top:0;left:16px;right:0;height:.5px;background:var(--bd2)}
 .dn{display:block;font:600 15px var(--sans);letter-spacing:-.2px;line-height:1.3}
-.dd{display:block;font:400 12px/1.45 var(--mono);color:var(--tx2);text-align:left;margin-top:3px}
+.dd{display:block;font:400 13px/1.45 var(--sans);font-variant-numeric:tabular-nums;color:var(--tx2);text-align:left;margin-top:3px}
 .olab{padding:9px 16px;font:400 12px var(--sans);color:var(--warn);background:var(--card);line-height:1.4;border-top:.5px solid var(--bd2)}
 .par{color:inherit;opacity:.72;font-weight:400}
 .tag{font:700 8.5px var(--sans);letter-spacing:.3px;padding:2px 5px;border-radius:5px;margin-left:6px;vertical-align:1px;background:var(--fill2);color:var(--tx2)}
@@ -481,3 +481,8 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .sheet-b{overflow-y:auto;padding:8px 16px 0;-webkit-overflow-scrolling:touch}
 html.sheet-open,html.sheet-open body{overflow:hidden}
 .sheet-b .cmp-head{position:sticky;top:0;background:var(--bg);z-index:2;padding:8px 0}
+
+:root[data-theme="dark"] .stab.on{background:var(--card2);box-shadow:0 0 0 1px var(--bd2)}
+.cmpBtn{min-height:36px;position:relative}
+.cmpBtn::after{content:'';position:absolute;inset:-4px}
+header{transition:background .2s,padding .2s}
