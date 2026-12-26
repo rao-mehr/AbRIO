@@ -556,7 +556,7 @@ header.searching .clr{right:99px}
 .qcancel{position:absolute;right:0;top:50%;min-height:44px;padding:0 4px;border:0;background:none;color:var(--teal);font:500 16px var(--sans);cursor:pointer;opacity:0;pointer-events:none;transform:translate(24px,-50%);transition:opacity .2s ease,transform .28s cubic-bezier(.2,.8,.2,1)}
 header.searching .qcancel{opacity:1;pointer-events:auto;transform:translate(0,-50%)}
 .qcancel:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:6px}
-.li,.rchip,.col .drug{transform:skewY(var(--tilt,0deg));transform-origin:50% 50%}
+
 .pgb{position:relative;overflow:hidden;justify-content:flex-start;transition:border-radius .3s ease,height .3s ease,margin .3s ease}
 .pgb-f{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--teal);opacity:.22;pointer-events:none;transition:width .12s linear,opacity .3s}
 .pgb-l{position:relative;color:var(--teal);font:400 15px var(--sans)}
@@ -569,12 +569,15 @@ header.searching .qcancel{opacity:1;pointer-events:auto;transform:translate(0,-5
 @keyframes vin2{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:none}}
 header .brand{transition:font-size .2s ease,opacity .2s ease,max-height .2s ease,margin .2s ease}
 header .hd{transition:padding .2s ease}
-.li,.rchip,.col .drug{transform:none}
-.li{transform:skewY(var(--tilt,0deg))}
 
 html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .stab,.dseg button,.synchip,.cmpBtn,.rchip,.fopen,.li,.lgh{transition:none}
 .stab:active,.dseg button:active{opacity:.7}
+
+.li{content-visibility:auto;contain-intrinsic-size:auto 46px}
+:root[data-dens=kompakt] .li{contain-intrinsic-size:auto 34px}
+header,.tabbar,.qa-sticky{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.lst,.acc,.recent-chips{contain:layout style}
 </style>
 </head>
 <body>
@@ -598,7 +601,7 @@ html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.55 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.57 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -1008,7 +1011,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.55</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.57</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1601,7 +1604,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn hold" data-clr="fav" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Favoriten löschen · halten <span>'+FAV.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="rec" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Verlauf löschen · halten <span>'+RECENT.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="all" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Alle Einstellungen zurücksetzen · halten</span></button></div><div class="set-h" id="holdHint" style="padding:6px 16px 0">Zum Bestätigen die Schaltfläche etwa eine Sekunde gedrückt halten (Leertaste oder Eingabe bei Tastatur).</div>'
-    +'<div class="tl-foot">Version 2026.12.25.55 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.57 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1668,15 +1671,17 @@ function glideInit(){
   cx.addEventListener('click',function(){q.value='';q.dispatchEvent(new Event('input',{bubbles:true}));q.blur();hd.classList.remove('searching');cx.tabIndex=-1;});
 })();
 
-/* 9) Velocity tilt: Zeilen kippen leicht mit der Scrollgeschwindigkeit */
+/* 9) Velocity tilt: nur wenige Karten kippen leicht mit der Scrollgeschwindigkeit (nicht die langen Listen: zu teuer) */
 (function(){
-  var root=document.documentElement,tilt=0,lastY=window.pageYOffset||0,lastT=performance.now(),raf=0;
-  function decay(){tilt*=.86;if(Math.abs(tilt)<.03){tilt=0;root.style.setProperty('--tilt','0deg');raf=0;return;}root.style.setProperty('--tilt',tilt.toFixed(2)+'deg');raf=requestAnimationFrame(decay);}
+  var tilt=0,lastY=window.pageYOffset||0,lastT=performance.now(),raf=0,els=[];
+  function setT(v){var t=v===0?'':'skewY('+v.toFixed(2)+'deg)';for(var i=0;i<els.length;i++)els[i].style.transform=t;}
+  function decay(){tilt*=.84;if(Math.abs(tilt)<.04){tilt=0;setT(0);raf=0;els=[];return;}setT(tilt);raf=requestAnimationFrame(decay);}
   window.addEventListener('scroll',function(){
-    if(motionOff())return;var now=performance.now(),y=window.pageYOffset||0,dt=now-lastT;if(dt<10)return;
-    var v=(y-lastY)/dt;lastY=y;lastT=now;
-    var target=Math.max(-1,Math.min(1,v/2.6))*1.0;tilt+=(target-tilt)*.35;
-    root.style.setProperty('--tilt',tilt.toFixed(2)+'deg');if(!raf)raf=requestAnimationFrame(decay);
+    if(motionOff())return;var now=performance.now(),y=window.pageYOffset||0,dt=now-lastT;if(dt<12)return;
+    var v=(y-lastY)/dt;lastY=y;lastT=now;if(Math.abs(v)<.4&&!raf)return;
+    if(!raf)els=Array.prototype.slice.call(document.querySelectorAll('#view .sitchip,#view .synchip,#view .qa,#view .qsrc'));
+    if(!els.length)return;
+    var target=Math.max(-1,Math.min(1,v/2.6))*1.0;tilt+=(target-tilt)*.35;setT(tilt);if(!raf)raf=requestAnimationFrame(decay);
   },{passive:true});
 })();
 
@@ -1838,8 +1843,10 @@ function setTheme(t){THEME=t;GC=GCSETS[t];document.documentElement.dataset.theme
   document.querySelector('meta[name=theme-color]').setAttribute('content',t==='light'?'#F2F2F7':'#000000');LAST();}
 document.getElementById('setBtn').addEventListener('click',function(){settings();window.scrollTo(0,1);});
 if(MQD&&MQD.addEventListener)MQD.addEventListener('change',function(){if(SET.theme==='auto')setTheme(effTheme());});
-function hdrSync(){var hd=document.getElementById('hdr');if(hd)hd.classList.toggle('collapsed',(window.scrollY||window.pageYOffset||0)>34||!!document.querySelector('#view .navbar #cmpBtn'));}
-window.addEventListener('scroll',hdrSync,{passive:true});
+var HDRFORCE=false,HDRON=null,HDRT=0;
+function hdrApply(){var on=HDRFORCE||(window.pageYOffset||0)>34;if(on!==HDRON){var hd=document.getElementById('hdr');if(hd)hd.classList.toggle('collapsed',on);HDRON=on;}HDRT=0;}
+function hdrSync(){HDRFORCE=!!document.querySelector('#view .navbar #cmpBtn');hdrApply();}
+window.addEventListener('scroll',function(){if(!HDRT)HDRT=requestAnimationFrame(hdrApply);},{passive:true});
 (function(){var v=document.getElementById('view');if(v&&window.MutationObserver)new MutationObserver(hdrSync).observe(v,{childList:true});})();
 var dbIssues=validateDB(DB);if(dbIssues.length)showDataWarning(dbIssues);
 function route(){navAnim();ROUTING=true;try{var p=(location.hash||'#/').slice(2).split('/');
@@ -1861,7 +1868,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.55';
+var APP_VERSION='2026.12.25.57';
 function vnewer(a,b){var x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(var i=0;i<Math.max(x.length,y.length);i++){var d=(x[i]||0)-(y[i]||0);if(d)return d>0;}return false;}
 window.vnewer=vnewer;
 (function(){

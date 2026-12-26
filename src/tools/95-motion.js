@@ -35,15 +35,17 @@ function glideInit(){
   cx.addEventListener('click',function(){q.value='';q.dispatchEvent(new Event('input',{bubbles:true}));q.blur();hd.classList.remove('searching');cx.tabIndex=-1;});
 })();
 
-/* 9) Velocity tilt: Zeilen kippen leicht mit der Scrollgeschwindigkeit */
+/* 9) Velocity tilt: nur wenige Karten kippen leicht mit der Scrollgeschwindigkeit (nicht die langen Listen: zu teuer) */
 (function(){
-  var root=document.documentElement,tilt=0,lastY=window.pageYOffset||0,lastT=performance.now(),raf=0;
-  function decay(){tilt*=.86;if(Math.abs(tilt)<.03){tilt=0;root.style.setProperty('--tilt','0deg');raf=0;return;}root.style.setProperty('--tilt',tilt.toFixed(2)+'deg');raf=requestAnimationFrame(decay);}
+  var tilt=0,lastY=window.pageYOffset||0,lastT=performance.now(),raf=0,els=[];
+  function setT(v){var t=v===0?'':'skewY('+v.toFixed(2)+'deg)';for(var i=0;i<els.length;i++)els[i].style.transform=t;}
+  function decay(){tilt*=.84;if(Math.abs(tilt)<.04){tilt=0;setT(0);raf=0;els=[];return;}setT(tilt);raf=requestAnimationFrame(decay);}
   window.addEventListener('scroll',function(){
-    if(motionOff())return;var now=performance.now(),y=window.pageYOffset||0,dt=now-lastT;if(dt<10)return;
-    var v=(y-lastY)/dt;lastY=y;lastT=now;
-    var target=Math.max(-1,Math.min(1,v/2.6))*1.0;tilt+=(target-tilt)*.35;
-    root.style.setProperty('--tilt',tilt.toFixed(2)+'deg');if(!raf)raf=requestAnimationFrame(decay);
+    if(motionOff())return;var now=performance.now(),y=window.pageYOffset||0,dt=now-lastT;if(dt<12)return;
+    var v=(y-lastY)/dt;lastY=y;lastT=now;if(Math.abs(v)<.4&&!raf)return;
+    if(!raf)els=Array.prototype.slice.call(document.querySelectorAll('#view .sitchip,#view .synchip,#view .qa,#view .qsrc'));
+    if(!els.length)return;
+    var target=Math.max(-1,Math.min(1,v/2.6))*1.0;tilt+=(target-tilt)*.35;setT(tilt);if(!raf)raf=requestAnimationFrame(decay);
   },{passive:true});
 })();
 

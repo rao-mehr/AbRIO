@@ -547,7 +547,7 @@ header.searching .clr{right:99px}
 .qcancel{position:absolute;right:0;top:50%;min-height:44px;padding:0 4px;border:0;background:none;color:var(--teal);font:500 16px var(--sans);cursor:pointer;opacity:0;pointer-events:none;transform:translate(24px,-50%);transition:opacity .2s ease,transform .28s cubic-bezier(.2,.8,.2,1)}
 header.searching .qcancel{opacity:1;pointer-events:auto;transform:translate(0,-50%)}
 .qcancel:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:6px}
-.li,.rchip,.col .drug{transform:skewY(var(--tilt,0deg));transform-origin:50% 50%}
+
 .pgb{position:relative;overflow:hidden;justify-content:flex-start;transition:border-radius .3s ease,height .3s ease,margin .3s ease}
 .pgb-f{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--teal);opacity:.22;pointer-events:none;transition:width .12s linear,opacity .3s}
 .pgb-l{position:relative;color:var(--teal);font:400 15px var(--sans)}
@@ -560,9 +560,12 @@ header.searching .qcancel{opacity:1;pointer-events:auto;transform:translate(0,-5
 @keyframes vin2{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:none}}
 header .brand{transition:font-size .2s ease,opacity .2s ease,max-height .2s ease,margin .2s ease}
 header .hd{transition:padding .2s ease}
-.li,.rchip,.col .drug{transform:none}
-.li{transform:skewY(var(--tilt,0deg))}
 
 html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .stab,.dseg button,.synchip,.cmpBtn,.rchip,.fopen,.li,.lgh{transition:none}
 .stab:active,.dseg button:active{opacity:.7}
+
+.li{content-visibility:auto;contain-intrinsic-size:auto 46px}
+:root[data-dens=kompakt] .li{contain-intrinsic-size:auto 34px}
+header,.tabbar,.qa-sticky{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.lst,.acc,.recent-chips{contain:layout style}
