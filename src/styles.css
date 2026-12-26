@@ -513,3 +513,26 @@ details[open] .qsrc-b{animation:grow .22s ease-out both}
 .synchip:active,.cmpBtn:active,.rchip:active,.fopen:active,.sheet-x:active{transform:scale(.96)}
 .li{transition:background .15s ease}.li:active{background:var(--fill)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+html[data-anim=aus] *,html[data-anim=aus] *::before,html[data-anim=aus] *::after{animation:none!important;transition:none!important}
+.tg-r{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.tg-t{min-width:0;flex:1}
+.tg{flex:0 0 auto;position:relative;width:56px;height:34px;border:0;border-radius:999px;background:var(--fill2);cursor:pointer;padding:0;transition:background .25s ease;-webkit-tap-highlight-color:transparent}
+.tg.on{background:var(--teal)}
+.tg-k{position:absolute;top:3px;left:3px;width:28px;height:28px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .32s cubic-bezier(.3,1.5,.5,1),width .16s ease}
+.tg.on .tg-k{transform:translateX(22px)}
+.tg:active .tg-k{width:38px}
+.tg.on:active .tg-k{transform:translateX(12px)}
+.tg.sq .tg-k{animation:squash .4s cubic-bezier(.3,1.4,.5,1)}
+@keyframes squash{0%{scale:1 1}30%{scale:1.35 .8}60%{scale:.9 1.1}100%{scale:1 1}}
+.tg:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.set-btn.hold{position:relative;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:manipulation;-webkit-touch-callout:none;color:var(--bad-tx)}
+.hold-f{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--bad);opacity:.28;pointer-events:none}
+.hold-l{position:relative;display:flex;justify-content:space-between;width:100%}
+.set-btn.hold.holding{transform:scale(.985)}
+.set-btn.hold.done{color:var(--ok-tx)}.set-btn.hold.done .hold-f{background:var(--ok)}
+.set-btn.hold.nudge{animation:nudge .3s ease}
+@keyframes nudge{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.set-btn.hold{padding:13px 16px;text-align:left}
+.set-btn.hold .hold-l{color:var(--bad-tx);font:400 15px var(--sans)}
+.set-btn.hold.done .hold-l{color:var(--ok-tx)}
