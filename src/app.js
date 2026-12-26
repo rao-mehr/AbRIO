@@ -13,7 +13,7 @@ catch(dbErr){
 }
 var GCSETS={"light": {"Gram-positiv": "#8E3BB8", "Gram-negativ": "#0057B8", "Anaerobier": "#636366", "Atypisch": "#A35200", "Mykobakterien": "#D70015", "Pilze": "#C4003F", "Multiresistenz-Kategorien": "#B34700", "Kulturnegativ": "#00689A"}, "dark": {"Gram-positiv": "#D08BFF", "Gram-negativ": "#5CAEFF", "Anaerobier": "#98989D", "Atypisch": "#FF9F0A", "Mykobakterien": "#FF453A", "Pilze": "#FF375F", "Multiresistenz-Kategorien": "#FF9F0A", "Kulturnegativ": "#64D2FF"}};
 /* ---------- Einstellungen (localStorage, pro Gerät) ---------- */
-var SETDEF={theme:'auto',font:'1',start:'suche',syn:'PJI',vanco:'auc',ebjis:'orig',unit:'mgdl',dens:'komfort',anim:'an'};
+var SETDEF={theme:'auto',font:'1',start:'suche',syn:'PJI',vanco:'auc',ebjis:'orig',unit:'mgdl',dens:'komfort',anim:'an',skin:'standard'};
 var SET={};(function(){var s={};try{s=JSON.parse(localStorage.getItem('ari_settings')||'{}')||{};}catch(e){s={};}
   try{var old=localStorage.getItem('ari_theme');if(old&&!s.theme)s.theme=old==='dark'?'dark':'light';}catch(e){}
   for(var k in SETDEF)SET[k]=(s[k]!==undefined?s[k]:SETDEF[k]);})();
@@ -23,6 +23,8 @@ function effTheme(){return SET.theme==='auto'?(MQD&&MQD.matches?'dark':'light'):
 function applyFont(){document.documentElement.style.zoom=SET.font==='1'?'':SET.font;}
 function applyDens(){document.documentElement.dataset.dens=SET.dens==='kompakt'?'kompakt':'komfort';}
 applyDens();
+function applySkin(){document.documentElement.dataset.skin=SET.skin==='soft'?'soft':'standard';}
+applySkin();
 function applyAnim(){document.documentElement.dataset.anim=SET.anim==='aus'?'aus':'an';}
 applyAnim();
 var THEME=effTheme();
