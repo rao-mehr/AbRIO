@@ -16,6 +16,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
   h+='<div class="recent-h tl-gh">Ansicht</div><div class="acc setl">'+[['dens','kompakt','Kompakte Listen','Niedrigere Zeilen, mehr Einträge pro Bildschirm (unter 44 px).'],['anim','aus','Animationen aus','Schaltet alle Bewegungen der App ab.']].map(function(x){var on=SET[x[0]]===x[1];
     return '<div class="set-r tg-r"><div class="tg-t"><div class="set-t">'+x[2]+'</div><div class="set-h">'+x[3]+'</div></div><button class="tg'+(on?' on':'')+'" role="switch" aria-checked="'+on+'" aria-label="'+x[2]+'" data-tg="'+x[0]+'" data-on="'+x[1]+'"><span class="tg-k"></span></button></div>';}).join('')+'</div>';
   h+='<div class="recent-h tl-gh">Daten</div><div class="acc">'
+    +'<button class="set-btn pgb" id="updBtn"><span class="pgb-f"></span><span class="pgb-l">Auf Update prüfen</span></button>'
     +'<button class="set-btn hold" data-clr="fav" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Favoriten löschen · halten <span>'+FAV.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="rec" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Verlauf löschen · halten <span>'+RECENT.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="all" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Alle Einstellungen zurücksetzen · halten</span></button></div><div class="set-h" id="holdHint" style="padding:6px 16px 0">Zum Bestätigen die Schaltfläche etwa eine Sekunde gedrückt halten (Leertaste oder Eingabe bei Tastatur).</div>'
@@ -45,6 +46,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     b.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter'){if(T)stop(false);}});
     b.addEventListener('click',function(){if(b.classList.contains('done'))return;b.classList.remove('nudge');void b.offsetWidth;b.classList.add('nudge');});
   });
+  bindUpd(document.getElementById('updBtn'));
   var ti=document.getElementById('toInfo2');if(ti)ti.addEventListener('click',info);
 }
 LG.ren.unit=SET.unit;

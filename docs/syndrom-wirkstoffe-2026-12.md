@@ -83,3 +83,11 @@ Befunde aus Hell- und Dunkelmodus-Screenshots (390 px):
 - **Toggle squash:** Schalter in den Einstellungen („Kompakte Listen“, „Animationen aus“); der Knopf dehnt sich beim Drücken und federt gequetscht in Position (`role=switch`, `aria-checked`).
 - **Hold to confirm:** „Favoriten löschen“, „Verlauf löschen“, „Alle Einstellungen zurücksetzen“ erst nach ca. 1,1 s Halten (roter Füllbalken, Abbruch beim Loslassen, kurzer Tipp wackelt nur, leichte Vibration beim Auslösen; Leertaste/Eingabe bei Tastatur).
 - Neue Einstellung „Animationen aus“ schaltet alle Bewegungen ab; zusätzlich greift „Bewegung reduzieren“ des Geräts.
+
+## Animationen 4, 6, 8, 9 aus dem Video (v2026.12.25.53)
+- **Tab pill glide (4):** Das Auswahlfeld der Tabs (PJI/FRI/SA/SI, Verzeichnis-Umschalter, Einstellungs-Segmente) gleitet federnd zur neuen Position, auch über das Neuzeichnen der Seite hinweg.
+- **Button to progress (6):** „Auf Update prüfen“ (Einstellungen → Daten) wird zum Fortschrittsbalken, danach „Aktuell“ oder „Version … verfügbar – tippen zum Aktualisieren“; offline: Hinweis.
+- **Search expand (8):** Suche erhält Fokusrahmen, Titel klappt weg, die Zeile verkürzt sich und „Abbrechen“ gleitet ein.
+- **Velocity tilt (9):** Listenzeilen kippen bis ±1,7° je nach Scrollgeschwindigkeit und richten sich wieder auf.
+- **Nicht umgesetzt:** 3 (Magnetic button) und 7 (Origin-aware menu) nicht gewünscht; 5 (Skeleton handoff) bewusst weggelassen – Daten liegen lokal vor, ein Skelett würde nur künstlich verzögern.
+- **Fehler gefunden und behoben:** Die automatische Update-Erkennung verglich Versionsnummern als Text („…25.9“ größer als „…25.10“) und hätte solche Updates übersehen → numerischer Vergleich.
