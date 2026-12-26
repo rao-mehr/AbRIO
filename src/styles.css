@@ -536,3 +536,27 @@ html[data-anim=aus] *,html[data-anim=aus] *::before,html[data-anim=aus] *::after
 .set-btn.hold{padding:13px 16px;text-align:left}
 .set-btn.hold .hold-l{color:var(--bad-tx);font:400 15px var(--sans)}
 .set-btn.hold.done .hold-l{color:var(--ok-tx)}
+
+.gl{position:relative}
+.gl .pill{position:absolute;top:2px;bottom:2px;border-radius:7px;background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12),0 1px 1px rgba(0,0,0,.04);z-index:0;pointer-events:none}
+:root[data-theme="dark"] .gl .pill{background:var(--card2);box-shadow:0 0 0 1px var(--bd2)}
+.gl .stab,.gl button{position:relative;z-index:1}
+.gl .stab.on,.dseg.gl button.on{background:transparent;box-shadow:none}
+header.searching .brand{font-size:0;opacity:0;max-height:0;margin:0}
+header.searching .hd{padding-top:4px;padding-bottom:0}
+#q{transition:width .28s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease}
+header.searching #q{width:calc(100% - 92px);box-shadow:0 0 0 2px var(--teal)}
+header.searching .clr{right:99px}
+.clr{transition:right .28s cubic-bezier(.2,.8,.2,1)}
+.qcancel{position:absolute;right:0;top:50%;min-height:44px;padding:0 4px;border:0;background:none;color:var(--teal);font:500 16px var(--sans);cursor:pointer;opacity:0;pointer-events:none;transform:translate(24px,-50%);transition:opacity .2s ease,transform .28s cubic-bezier(.2,.8,.2,1)}
+header.searching .qcancel{opacity:1;pointer-events:auto;transform:translate(0,-50%)}
+.qcancel:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:6px}
+.li,.rchip,.col .drug{transform:skewY(var(--tilt,0deg));transform-origin:50% 50%}
+.pgb{position:relative;overflow:hidden;justify-content:flex-start;transition:border-radius .3s ease,height .3s ease,margin .3s ease}
+.pgb-f{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--teal);opacity:.22;pointer-events:none;transition:width .12s linear,opacity .3s}
+.pgb-l{position:relative;color:var(--teal);font:400 15px var(--sans)}
+.pgb.busy{min-height:12px;height:12px;padding:0;margin:16px 16px;width:calc(100% - 32px);border-radius:999px;background:var(--fill);border-top:0}
+.pgb.busy .pgb-f{opacity:1}
+.pgb.ok .pgb-l,.pgb.new .pgb-l{font-weight:500}
+.pgb.ok .pgb-f{opacity:.18}.pgb.new .pgb-f{opacity:.28}
+.pgb.err .pgb-l{color:var(--bad-tx)}.pgb.err .pgb-f{background:var(--bad);opacity:.2}
