@@ -486,3 +486,53 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .cmpBtn{min-height:36px;position:relative}
 .cmpBtn::after{content:'';position:absolute;inset:-4px}
 header{transition:background .2s,padding .2s}
+
+@keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes sdown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes sup{from{transform:translateY(100%)}to{transform:none}}
+@keyframes sdn{from{transform:none}to{transform:translateY(100%)}}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+@keyframes fout{from{opacity:1}to{opacity:0}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@keyframes grow{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+#view.nav-in>*{animation:vin .26s cubic-bezier(.2,.8,.2,1) both}
+#view.nav-in>*:nth-child(2){animation-delay:.04s}#view.nav-in>*:nth-child(3){animation-delay:.08s}#view.nav-in>*:nth-child(4){animation-delay:.12s}#view.nav-in>*:nth-child(n+5){animation-delay:.16s}
+.nav-in .li:nth-child(-n+12),.nav-in .synchip,.nav-in .rchip:nth-child(-n+8){animation:rise .32s cubic-bezier(.2,.8,.2,1) both}
+.nav-in .li:nth-child(2){animation-delay:.03s}.nav-in .li:nth-child(3){animation-delay:.06s}.nav-in .li:nth-child(4){animation-delay:.09s}.nav-in .li:nth-child(5){animation-delay:.12s}.nav-in .li:nth-child(6){animation-delay:.15s}.nav-in .li:nth-child(7){animation-delay:.18s}.nav-in .li:nth-child(n+8){animation-delay:.21s}
+.nav-in .synchip:nth-child(2){animation-delay:.05s}.nav-in .synchip:nth-child(3){animation-delay:.1s}.nav-in .synchip:nth-child(4){animation-delay:.15s}.nav-in .synchip:nth-child(5){animation-delay:.2s}
+.qa-sticky:not([hidden]){animation:sdown .2s ease-out both}
+.kl-bar{animation:sup .24s cubic-bezier(.2,.8,.2,1) both}
+.sheet-bd{animation:fin .2s ease-out both}.sheet-p{animation:sup .28s cubic-bezier(.2,.8,.2,1) both}
+.sheet.out .sheet-bd{animation:fout .19s ease-in both}.sheet.out .sheet-p{animation:sdn .19s ease-in both}
+details[open] .qsrc-b{animation:grow .22s ease-out both}
+.favBtn.pop svg{animation:pop .38s cubic-bezier(.3,1.6,.5,1)}
+.lgh::after{transition:transform .2s ease}
+.dseg button,.stab{transition:background .18s ease,color .18s ease,box-shadow .18s ease}
+.synchip,.cmpBtn,.rchip,.fopen,.sheet-x{transition:transform .12s ease,background .15s ease}
+.synchip:active,.cmpBtn:active,.rchip:active,.fopen:active,.sheet-x:active{transform:scale(.96)}
+.li{transition:background .15s ease}.li:active{background:var(--fill)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+html[data-anim=aus] *,html[data-anim=aus] *::before,html[data-anim=aus] *::after{animation:none!important;transition:none!important}
+.tg-r{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.tg-t{min-width:0;flex:1}
+.tg{flex:0 0 auto;position:relative;width:56px;height:34px;border:0;border-radius:999px;background:var(--fill2);cursor:pointer;padding:0;transition:background .25s ease;-webkit-tap-highlight-color:transparent}
+.tg.on{background:var(--teal)}
+.tg-k{position:absolute;top:3px;left:3px;width:28px;height:28px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .32s cubic-bezier(.3,1.5,.5,1),width .16s ease}
+.tg.on .tg-k{transform:translateX(22px)}
+.tg:active .tg-k{width:38px}
+.tg.on:active .tg-k{transform:translateX(12px)}
+.tg.sq .tg-k{animation:squash .4s cubic-bezier(.3,1.4,.5,1)}
+@keyframes squash{0%{scale:1 1}30%{scale:1.35 .8}60%{scale:.9 1.1}100%{scale:1 1}}
+.tg:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.set-btn.hold{position:relative;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:manipulation;-webkit-touch-callout:none;color:var(--bad-tx)}
+.hold-f{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--bad);opacity:.28;pointer-events:none}
+.hold-l{position:relative;display:flex;justify-content:space-between;width:100%}
+.set-btn.hold.holding{transform:scale(.985)}
+.set-btn.hold.done{color:var(--ok-tx)}.set-btn.hold.done .hold-f{background:var(--ok)}
+.set-btn.hold.nudge{animation:nudge .3s ease}
+@keyframes nudge{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.set-btn.hold{padding:13px 16px;text-align:left}
+.set-btn.hold .hold-l{color:var(--bad-tx);font:400 15px var(--sans)}
+.set-btn.hold.done .hold-l{color:var(--ok-tx)}

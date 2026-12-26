@@ -495,6 +495,56 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
 .cmpBtn{min-height:36px;position:relative}
 .cmpBtn::after{content:'';position:absolute;inset:-4px}
 header{transition:background .2s,padding .2s}
+
+@keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes sdown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes sup{from{transform:translateY(100%)}to{transform:none}}
+@keyframes sdn{from{transform:none}to{transform:translateY(100%)}}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+@keyframes fout{from{opacity:1}to{opacity:0}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@keyframes grow{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+#view.nav-in>*{animation:vin .26s cubic-bezier(.2,.8,.2,1) both}
+#view.nav-in>*:nth-child(2){animation-delay:.04s}#view.nav-in>*:nth-child(3){animation-delay:.08s}#view.nav-in>*:nth-child(4){animation-delay:.12s}#view.nav-in>*:nth-child(n+5){animation-delay:.16s}
+.nav-in .li:nth-child(-n+12),.nav-in .synchip,.nav-in .rchip:nth-child(-n+8){animation:rise .32s cubic-bezier(.2,.8,.2,1) both}
+.nav-in .li:nth-child(2){animation-delay:.03s}.nav-in .li:nth-child(3){animation-delay:.06s}.nav-in .li:nth-child(4){animation-delay:.09s}.nav-in .li:nth-child(5){animation-delay:.12s}.nav-in .li:nth-child(6){animation-delay:.15s}.nav-in .li:nth-child(7){animation-delay:.18s}.nav-in .li:nth-child(n+8){animation-delay:.21s}
+.nav-in .synchip:nth-child(2){animation-delay:.05s}.nav-in .synchip:nth-child(3){animation-delay:.1s}.nav-in .synchip:nth-child(4){animation-delay:.15s}.nav-in .synchip:nth-child(5){animation-delay:.2s}
+.qa-sticky:not([hidden]){animation:sdown .2s ease-out both}
+.kl-bar{animation:sup .24s cubic-bezier(.2,.8,.2,1) both}
+.sheet-bd{animation:fin .2s ease-out both}.sheet-p{animation:sup .28s cubic-bezier(.2,.8,.2,1) both}
+.sheet.out .sheet-bd{animation:fout .19s ease-in both}.sheet.out .sheet-p{animation:sdn .19s ease-in both}
+details[open] .qsrc-b{animation:grow .22s ease-out both}
+.favBtn.pop svg{animation:pop .38s cubic-bezier(.3,1.6,.5,1)}
+.lgh::after{transition:transform .2s ease}
+.dseg button,.stab{transition:background .18s ease,color .18s ease,box-shadow .18s ease}
+.synchip,.cmpBtn,.rchip,.fopen,.sheet-x{transition:transform .12s ease,background .15s ease}
+.synchip:active,.cmpBtn:active,.rchip:active,.fopen:active,.sheet-x:active{transform:scale(.96)}
+.li{transition:background .15s ease}.li:active{background:var(--fill)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+html[data-anim=aus] *,html[data-anim=aus] *::before,html[data-anim=aus] *::after{animation:none!important;transition:none!important}
+.tg-r{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.tg-t{min-width:0;flex:1}
+.tg{flex:0 0 auto;position:relative;width:56px;height:34px;border:0;border-radius:999px;background:var(--fill2);cursor:pointer;padding:0;transition:background .25s ease;-webkit-tap-highlight-color:transparent}
+.tg.on{background:var(--teal)}
+.tg-k{position:absolute;top:3px;left:3px;width:28px;height:28px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .32s cubic-bezier(.3,1.5,.5,1),width .16s ease}
+.tg.on .tg-k{transform:translateX(22px)}
+.tg:active .tg-k{width:38px}
+.tg.on:active .tg-k{transform:translateX(12px)}
+.tg.sq .tg-k{animation:squash .4s cubic-bezier(.3,1.4,.5,1)}
+@keyframes squash{0%{scale:1 1}30%{scale:1.35 .8}60%{scale:.9 1.1}100%{scale:1 1}}
+.tg:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.set-btn.hold{position:relative;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:manipulation;-webkit-touch-callout:none;color:var(--bad-tx)}
+.hold-f{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--bad);opacity:.28;pointer-events:none}
+.hold-l{position:relative;display:flex;justify-content:space-between;width:100%}
+.set-btn.hold.holding{transform:scale(.985)}
+.set-btn.hold.done{color:var(--ok-tx)}.set-btn.hold.done .hold-f{background:var(--ok)}
+.set-btn.hold.nudge{animation:nudge .3s ease}
+@keyframes nudge{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.set-btn.hold{padding:13px 16px;text-align:left}
+.set-btn.hold .hold-l{color:var(--bad-tx);font:400 15px var(--sans)}
+.set-btn.hold.done .hold-l{color:var(--ok-tx)}
 </style>
 </head>
 <body>
@@ -518,7 +568,7 @@ header{transition:background .2s,padding .2s}
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.47 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.51 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -543,7 +593,7 @@ catch(dbErr){
 }
 var GCSETS={"light": {"Gram-positiv": "#8E3BB8", "Gram-negativ": "#0057B8", "Anaerobier": "#636366", "Atypisch": "#A35200", "Mykobakterien": "#D70015", "Pilze": "#C4003F", "Multiresistenz-Kategorien": "#B34700", "Kulturnegativ": "#00689A"}, "dark": {"Gram-positiv": "#D08BFF", "Gram-negativ": "#5CAEFF", "Anaerobier": "#98989D", "Atypisch": "#FF9F0A", "Mykobakterien": "#FF453A", "Pilze": "#FF375F", "Multiresistenz-Kategorien": "#FF9F0A", "Kulturnegativ": "#64D2FF"}};
 /* ---------- Einstellungen (localStorage, pro Gerät) ---------- */
-var SETDEF={theme:'auto',font:'1',start:'suche',syn:'PJI',vanco:'auc',ebjis:'orig',unit:'mgdl',dens:'komfort'};
+var SETDEF={theme:'auto',font:'1',start:'suche',syn:'PJI',vanco:'auc',ebjis:'orig',unit:'mgdl',dens:'komfort',anim:'an'};
 var SET={};(function(){var s={};try{s=JSON.parse(localStorage.getItem('ari_settings')||'{}')||{};}catch(e){s={};}
   try{var old=localStorage.getItem('ari_theme');if(old&&!s.theme)s.theme=old==='dark'?'dark':'light';}catch(e){}
   for(var k in SETDEF)SET[k]=(s[k]!==undefined?s[k]:SETDEF[k]);})();
@@ -553,6 +603,8 @@ function effTheme(){return SET.theme==='auto'?(MQD&&MQD.matches?'dark':'light'):
 function applyFont(){document.documentElement.style.zoom=SET.font==='1'?'':SET.font;}
 function applyDens(){document.documentElement.dataset.dens=SET.dens==='kompakt'?'kompakt':'komfort';}
 applyDens();
+function applyAnim(){document.documentElement.dataset.anim=SET.anim==='aus'?'aus':'an';}
+applyAnim();
 var THEME=effTheme();
 var GC=GCSETS[THEME];
 var GORDER=['Gram-positiv','Gram-negativ','Anaerobier','Atypisch','Mykobakterien','Pilze','Multiresistenz-Kategorien','Kulturnegativ'];
@@ -572,7 +624,8 @@ var FAV=[];try{FAV=JSON.parse(localStorage.getItem('ari_fav')||'[]');}catch(e){F
 function isFav(nm){return FAV.indexOf(nm)>-1;}
 function toggleFav(nm){if(isFav(nm))FAV=FAV.filter(function(x){return x!==nm;});else FAV.unshift(nm);try{localStorage.setItem('ari_fav',JSON.stringify(FAV));}catch(e){}}
 var ROUTING=false,NAVDEPTH=0;
-function go(hash,replace){if(ROUTING)return;if(location.hash===hash)return;
+function navAnim(){var v=document.getElementById('view');if(!v)return;v.classList.add('nav-in');clearTimeout(navAnim.t);navAnim.t=setTimeout(function(){v.classList.remove('nav-in');},520);}
+function go(hash,replace){if(ROUTING)return;if(location.hash===hash)return;navAnim();
   try{if(replace||!location.hash){history.replaceState(null,'',hash);}else{history.pushState(null,'',hash);NAVDEPTH++;}}catch(e){}}
 function goBack(){if(NAVDEPTH>0){history.back();}else{home();}}
 function pushRecent(nm){try{RECENT=RECENT.filter(function(x){return x!==nm;});RECENT.unshift(nm);RECENT=RECENT.slice(0,6);localStorage.setItem('ari_recent',JSON.stringify(RECENT));}catch(e){}}
@@ -803,7 +856,7 @@ function detail(e,syn){closeSheet(false);CSYN=syn||'PJI';LAST=function(){detail(
       if(gone){var hd=document.getElementById('hdr');_st.style.top=(hd?Math.round(hd.getBoundingClientRect().bottom):0)+'px';}_st.hidden=!gone;},{threshold:0});QAO.observe(_qa);}
   var cb=document.getElementById('cmpBtn');if(cb)cb.addEventListener('click',function(){var k=ECMP.indexOf(e.n);if(k>-1)ECMP.splice(k,1);else{if(ECMP.length>=3)ECMP.shift();ECMP.push(e.n);}detail(e,CSYN);});
   var ecg=document.getElementById('ecGo');if(ecg)ecg.addEventListener('click',openSheet);var ecc=document.getElementById('ecClr');if(ecc)ecc.addEventListener('click',function(){ECMP=[];detail(e,CSYN);});
-  var fb=document.getElementById('favBtn');if(fb)fb.addEventListener('click',function(){toggleFav(e.n);var on=isFav(e.n);fb.setAttribute('aria-pressed',on);fb.setAttribute('aria-label',on?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen');});
+  var fb=document.getElementById('favBtn');if(fb)fb.addEventListener('click',function(){toggleFav(e.n);var on=isFav(e.n);fb.classList.remove('pop');void fb.offsetWidth;fb.classList.add('pop');fb.setAttribute('aria-pressed',on);fb.setAttribute('aria-label',on?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen');});
   v.querySelectorAll('.stab').forEach(function(b){b.addEventListener('click',function(){detail(e,b.dataset.syn);});});
   window.scrollTo({top:0,behavior:'smooth'});}
 var GSHORT={'Gram-positiv':'Gram+','Gram-negativ':'Gram−','Anaerobier':'Anaerob','Atypisch':'Atypisch','Mykobakterien':'Myko','Pilze':'Pilze','Multiresistenz-Kategorien':'MRGN','Kulturnegativ':'Kultur−'};
@@ -925,7 +978,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.47</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.51</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1500,7 +1553,6 @@ regTool({id:'resistenz',grp:'th',t:'Resistenzlage',s:'Österreich und lokal',c:'
 var SETOPT=[
   {k:'theme',t:'Darstellung',o:[['auto','Automatisch'],['light','Hell'],['dark','Dunkel']],h:'Automatisch folgt der Einstellung des Geräts.'},
   {k:'font',t:'Schriftgröße',o:[['1','Normal'],['1.1','Groß'],['1.2','Sehr groß']]},
-  {k:'dens',t:'Listendichte',o:[['komfort','Komfortabel'],['kompakt','Kompakt']],h:'Kompakt: niedrigere Zeilen, mehr Einträge pro Bildschirm (Zeilen unter 44 px).'},
   {k:'start',t:'Startseite',o:[['suche','Suche'],['tools','Tools']]},
   {k:'syn',t:'Standard-Syndrom beim Öffnen eines Erregers',o:[['PJI','PJI'],['FRI','FRI'],['SA','SA'],['SI','SI']]},
   {k:'vanco',t:'Vancomycin-Monitoring',o:[['auc','AUC 400–600'],['tal','Talspiegel 15–20']],h:'AUC: IDSA/ASHP 2020. Talspiegel: so in den PRO-IMPLANT Pocket Guides.'},
@@ -1512,21 +1564,38 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
   h+='<div class="acc setl">'+SETOPT.map(function(x){
     return '<div class="set-r"><div class="set-t">'+x.t+'</div>'+(x.h?'<div class="set-h">'+x.h+'</div>':'')
       +'<div class="syn set-seg">'+x.o.map(function(o){var on=String(SET[x.k])===o[0];return '<button class="stab'+(on?' on':'')+'" data-set="'+x.k+'" data-v="'+o[0]+'" aria-pressed="'+on+'">'+o[1]+'</button>';}).join('')+'</div></div>';}).join('')+'</div>';
+  h+='<div class="recent-h tl-gh">Ansicht</div><div class="acc setl">'+[['dens','kompakt','Kompakte Listen','Niedrigere Zeilen, mehr Einträge pro Bildschirm (unter 44 px).'],['anim','aus','Animationen aus','Schaltet alle Bewegungen der App ab.']].map(function(x){var on=SET[x[0]]===x[1];
+    return '<div class="set-r tg-r"><div class="tg-t"><div class="set-t">'+x[2]+'</div><div class="set-h">'+x[3]+'</div></div><button class="tg'+(on?' on':'')+'" role="switch" aria-checked="'+on+'" aria-label="'+x[2]+'" data-tg="'+x[0]+'" data-on="'+x[1]+'"><span class="tg-k"></span></button></div>';}).join('')+'</div>';
   h+='<div class="recent-h tl-gh">Daten</div><div class="acc">'
-    +'<button class="set-btn" data-clr="fav">Favoriten löschen <span>'+FAV.length+'</span></button>'
-    +'<button class="set-btn" data-clr="rec">Verlauf löschen <span>'+RECENT.length+'</span></button>'
-    +'<button class="set-btn" data-clr="all">Alle Einstellungen zurücksetzen</button></div>'
-    +'<div class="tl-foot">Version 2026.12.25.47 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<button class="set-btn hold" data-clr="fav" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Favoriten löschen · halten <span>'+FAV.length+'</span></span></button>'
+    +'<button class="set-btn hold" data-clr="rec" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Verlauf löschen · halten <span>'+RECENT.length+'</span></span></button>'
+    +'<button class="set-btn hold" data-clr="all" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Alle Einstellungen zurücksetzen · halten</span></button></div><div class="set-h" id="holdHint" style="padding:6px 16px 0">Zum Bestätigen die Schaltfläche etwa eine Sekunde gedrückt halten (Leertaste oder Eingabe bei Tastatur).</div>'
+    +'<div class="tl-foot">Version 2026.12.25.51 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
     if(k==='theme')setTheme(effTheme());if(k==='font')applyFont();if(k==='dens')applyDens();if(k==='unit'){LG.ren.unit=SET.unit;LG.ren.scr='';}
     settings();});});
-  v.querySelectorAll('[data-clr]').forEach(function(b){b.addEventListener('click',function(){var c=b.dataset.clr;
-    if(c==='fav'){FAV=[];try{localStorage.setItem('ari_fav','[]');}catch(e){}}
-    else if(c==='rec'){RECENT=[];try{localStorage.setItem('ari_recent','[]');}catch(e){}}
-    else{for(var k in SETDEF)SET[k]=SETDEF[k];saveSet();applyFont();applyDens();setTheme(effTheme());LG.ren.unit=SET.unit;}
-    b.textContent='Erledigt';setTimeout(settings,600);});});
+  v.querySelectorAll('[data-tg]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.tg,on=b.dataset.on,off=SETDEF[k];
+    SET[k]=(SET[k]===on)?off:on;saveSet();if(k==='dens')applyDens();if(k==='anim')applyAnim();
+    var isOn=SET[k]===on;b.classList.toggle('on',isOn);b.setAttribute('aria-checked',isOn);b.classList.remove('sq');void b.offsetWidth;b.classList.add('sq');});});
+  v.querySelectorAll('[data-clr]').forEach(function(b){var T=null,R=null,t0=0,HOLD=1100,lab=b.querySelector('.hold-l'),fill=b.querySelector('.hold-f');
+    function run(){var c=b.dataset.clr;
+      if(c==='fav'){FAV=[];try{localStorage.setItem('ari_fav','[]');}catch(e){}}
+      else if(c==='rec'){RECENT=[];try{localStorage.setItem('ari_recent','[]');}catch(e){}}
+      else{for(var k in SETDEF)SET[k]=SETDEF[k];saveSet();applyFont();applyDens();applyAnim();setTheme(effTheme());LG.ren.unit=SET.unit;}
+      if(navigator.vibrate)try{navigator.vibrate(18);}catch(e){}
+      lab.textContent='Erledigt';b.classList.add('done');setTimeout(settings,650);}
+    function tick(){var p=Math.min(1,(performance.now()-t0)/HOLD);fill.style.width=(p*100)+'%';if(p>=1){stop(true);run();}else R=requestAnimationFrame(tick);}
+    function start(){if(T||b.classList.contains('done'))return;t0=performance.now();T=1;b.classList.add('holding');R=requestAnimationFrame(tick);}
+    function stop(ok){if(R)cancelAnimationFrame(R);R=null;T=null;b.classList.remove('holding');if(!ok){fill.style.width='0%';}}
+    b.addEventListener('pointerdown',function(e){if(e.button>0)return;try{b.setPointerCapture(e.pointerId);}catch(x){}start();});
+    ['pointerup','pointercancel','pointerleave'].forEach(function(n){b.addEventListener(n,function(){if(T)stop(false);});});
+    b.addEventListener('contextmenu',function(e){e.preventDefault();});
+    b.addEventListener('keydown',function(e){if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();start();}});
+    b.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter'){if(T)stop(false);}});
+    b.addEventListener('click',function(){if(b.classList.contains('done'))return;b.classList.remove('nudge');void b.offsetWidth;b.classList.add('nudge');});
+  });
   var ti=document.getElementById('toInfo2');if(ti)ti.addEventListener('click',info);
 }
 LG.ren.unit=SET.unit;
@@ -1588,7 +1657,7 @@ function cmpHtml(items){
   R.forEach(function(r){h+='<div class="cmp-k">'+r[0]+'</div><div class="cmp-row" style="'+cols+'">'+items.map(function(e){return '<span>'+r[1](e)+'</span>';}).join('')+'</div>';});
   return h+'</div><div class="dstand" style="margin:14px 16px 30px">Dosen und Evidenz je Erreger siehe Detailseite (Quelle &amp; Evidenz).</div>';}
 function cmpItems(){return ECMP.map(function(nm){return DB.filter(function(x){return x.n===nm;})[0];}).filter(Boolean);}
-function closeSheet(viaBack){var sh=document.getElementById('cmpSheet');if(sh)sh.remove();document.documentElement.classList.remove('sheet-open');
+function closeSheet(viaBack){var sh=document.getElementById('cmpSheet');document.documentElement.classList.remove('sheet-open');if(sh){if(viaBack===false){sh.remove();}else{sh.classList.add('out');setTimeout(function(){sh.remove();},190);}}
   if(viaBack!==false&&location.hash==='#/vergleich'&&NAVDEPTH>0)history.back();}
 function openSheet(){var items=cmpItems();if(items.length<2)return;go('#/vergleich');
   closeSheet(false);
@@ -1668,7 +1737,7 @@ function hdrSync(){var hd=document.getElementById('hdr');if(hd)hd.classList.togg
 window.addEventListener('scroll',hdrSync,{passive:true});
 (function(){var v=document.getElementById('view');if(v&&window.MutationObserver)new MutationObserver(hdrSync).observe(v,{childList:true});})();
 var dbIssues=validateDB(DB);if(dbIssues.length)showDataWarning(dbIssues);
-function route(){ROUTING=true;try{var p=(location.hash||'#/').slice(2).split('/');
+function route(){navAnim();ROUTING=true;try{var p=(location.hash||'#/').slice(2).split('/');
     if(p[0]==='e'&&p[1]){var nm=decodeURIComponent(p[1]);var e=DB.filter(function(x){return x.n===nm;})[0];if(e){detail(e,p[2]||'PJI');window.scrollTo(0,0);}else home();}
     else if(p[0]==='vergleich'){if(ECMP.length>1)compareE();else home();}else if(p[0]==='filter')browse();else if(p[0]==='klassen'){if(p[1]==='vergleich'&&CLSCMP.length>1)compare();else classes();}else if(p[0]==='tools'||p[0]==='logik'){if(p[1])tool(p[1]);else tools();}else if(p[0]==='info')info();else if(p[0]==='einstellungen')settings();else home();
   }finally{ROUTING=false;}}
@@ -1687,7 +1756,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.47';
+var APP_VERSION='2026.12.25.51';
 (function(){
   function checkUpdate(){
     if(!navigator.onLine||location.protocol==='file:')return;
