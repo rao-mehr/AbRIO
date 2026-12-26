@@ -106,3 +106,18 @@ Rückmeldung: Klicks wirkten verzögert. Der Seitenwechsel-Übergang (0,18 s) un
 - Tab-Auswahl gleitet nur noch 0,14 s ohne Überschwingen; Tabs und Pillen ohne Übergangsverzögerung, kurzes Abdunkeln beim Drücken.
 - `touch-action: manipulation` vermeidet die Doppeltipp-Wartezeit auf dem iPhone.
 - Beibehalten (blockieren nichts): Schalter-Squash, Halten-zum-Bestätigen, Sheet, Kernblock-Leiste, Such-Erweiterung.
+
+## Soft-Design (v2026.12.25.56)
+Anregung: Instagram-Beitrag mit weich-plastischer („neumorpher“) Oberfläche. Übernommen wurde nur der Stilgedanke (Schatten statt Linien, vertiefte Eingabefelder, erhabene Kacheln und Pillen), mit der eigenen Palette der App (Teal statt Orange) und eigenem Layout; nichts vom Original nachgebaut.
+- Schalter „Soft-Design“ unter Einstellungen → Ansicht (Standard: aus).
+- Kontrast: Texte und Akzentfarben unverändert (≥ 4,5:1); Ränder und Flächen unterscheiden sich weniger stark → bekannte Schwäche des Stils, deshalb optional.
+- Erhaben: Kacheln, Gruppenlisten, Kernblock, Pillen, Symbolknöpfe, schwebende Tab-Leiste. Vertieft: Suchfeld, Segment-Umschalter, Schalter-Spur.
+
+## Ruckeln beseitigt (v2026.12.25.57)
+Messung (Bildabstand beim Scrollen, CPU 6-fach gedrosselt): Verzeichnis Ø 65,5 ms, 95 %-Wert 133 ms; Erregerkarte Ø 21,3 ms.
+Ursachen: Kippbewegung per Variable am Dokument (jede Zeile neu berechnet, ca. 14 ms), Weichzeichner hinter Kopf-/Tab-Leiste, alle 237 Zeilen immer gezeichnet, Kopf-Umschaltung bei jedem Scroll-Ereignis.
+- Zeilen außerhalb des Bildschirms werden nicht gezeichnet (`content-visibility`).
+- Kippbewegung nur noch auf wenigen Karten (Situationskacheln, Pillen, Kernblock), per direktem Stil, nicht auf Listen.
+- Weichzeichner hinter Kopf und Tab-Leiste entfernt (Flächen sind ohnehin zu 94-96 % deckend).
+- Kopf-Umschaltung nur beim Überschreiten der Schwelle, einmal pro Bild.
+Ergebnis: Verzeichnis Ø 19,3 ms (vorher 65,5), Erregerkarte Ø 16,7 ms (60 Bilder/s), auch mit Soft-Design.
