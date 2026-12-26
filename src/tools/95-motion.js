@@ -16,7 +16,7 @@ function glideInit(){
     if(old&&Date.now()-old.t<1800&&(old.l!==nl||old.w!==nw)&&!motionOff()){
       pill.style.left=old.l+'px';pill.style.width=old.w+'px';pill.style.transition='none';
       void pill.offsetWidth;
-      pill.style.transition='left .3s cubic-bezier(.3,1.25,.5,1),width .3s cubic-bezier(.3,1.25,.5,1)';
+      pill.style.transition='left .14s ease-out,width .14s ease-out';
       pill.style.left=nl+'px';pill.style.width=nw+'px';
     }
     PILL[key]={l:nl,w:nw,t:Date.now()};

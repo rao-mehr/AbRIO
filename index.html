@@ -505,7 +505,7 @@ header{transition:background .2s,padding .2s}
 @keyframes fout{from{opacity:1}to{opacity:0}}
 @keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
 @keyframes grow{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
-#view.nav-in>*{animation:vin2 .18s ease-out both}
+#view.nav-in>*{animation:none}
 .qa-sticky:not([hidden]){animation:sdown .2s ease-out both}
 .kl-bar{animation:sup .24s cubic-bezier(.2,.8,.2,1) both}
 .sheet-bd{animation:fin .2s ease-out both}.sheet-p{animation:sup .28s cubic-bezier(.2,.8,.2,1) both}
@@ -571,6 +571,10 @@ header .brand{transition:font-size .2s ease,opacity .2s ease,max-height .2s ease
 header .hd{transition:padding .2s ease}
 .li,.rchip,.col .drug{transform:none}
 .li{transform:skewY(var(--tilt,0deg))}
+
+html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.stab,.dseg button,.synchip,.cmpBtn,.rchip,.fopen,.li,.lgh{transition:none}
+.stab:active,.dseg button:active{opacity:.7}
 </style>
 </head>
 <body>
@@ -594,7 +598,7 @@ header .hd{transition:padding .2s ease}
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.54 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.55 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -1004,7 +1008,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.54</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.55</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1597,7 +1601,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn hold" data-clr="fav" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Favoriten löschen · halten <span>'+FAV.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="rec" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Verlauf löschen · halten <span>'+RECENT.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="all" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Alle Einstellungen zurücksetzen · halten</span></button></div><div class="set-h" id="holdHint" style="padding:6px 16px 0">Zum Bestätigen die Schaltfläche etwa eine Sekunde gedrückt halten (Leertaste oder Eingabe bei Tastatur).</div>'
-    +'<div class="tl-foot">Version 2026.12.25.54 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.55 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1645,7 +1649,7 @@ function glideInit(){
     if(old&&Date.now()-old.t<1800&&(old.l!==nl||old.w!==nw)&&!motionOff()){
       pill.style.left=old.l+'px';pill.style.width=old.w+'px';pill.style.transition='none';
       void pill.offsetWidth;
-      pill.style.transition='left .3s cubic-bezier(.3,1.25,.5,1),width .3s cubic-bezier(.3,1.25,.5,1)';
+      pill.style.transition='left .14s ease-out,width .14s ease-out';
       pill.style.left=nl+'px';pill.style.width=nw+'px';
     }
     PILL[key]={l:nl,w:nw,t:Date.now()};
@@ -1857,7 +1861,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.54';
+var APP_VERSION='2026.12.25.55';
 function vnewer(a,b){var x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(var i=0;i<Math.max(x.length,y.length);i++){var d=(x[i]||0)-(y[i]||0);if(d)return d>0;}return false;}
 window.vnewer=vnewer;
 (function(){

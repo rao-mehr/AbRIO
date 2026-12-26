@@ -496,7 +496,7 @@ header{transition:background .2s,padding .2s}
 @keyframes fout{from{opacity:1}to{opacity:0}}
 @keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
 @keyframes grow{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
-#view.nav-in>*{animation:vin2 .18s ease-out both}
+#view.nav-in>*{animation:none}
 .qa-sticky:not([hidden]){animation:sdown .2s ease-out both}
 .kl-bar{animation:sup .24s cubic-bezier(.2,.8,.2,1) both}
 .sheet-bd{animation:fin .2s ease-out both}.sheet-p{animation:sup .28s cubic-bezier(.2,.8,.2,1) both}
@@ -562,3 +562,7 @@ header .brand{transition:font-size .2s ease,opacity .2s ease,max-height .2s ease
 header .hd{transition:padding .2s ease}
 .li,.rchip,.col .drug{transform:none}
 .li{transform:skewY(var(--tilt,0deg))}
+
+html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.stab,.dseg button,.synchip,.cmpBtn,.rchip,.fopen,.li,.lgh{transition:none}
+.stab:active,.dseg button:active{opacity:.7}
