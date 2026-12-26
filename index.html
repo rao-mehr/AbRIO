@@ -575,6 +575,29 @@ header .hd{transition:padding .2s ease}
 html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .stab,.dseg button,.synchip,.cmpBtn,.rchip,.fopen,.li,.lgh{transition:none}
 .stab:active,.dseg button:active{opacity:.7}
+
+/* ---------- Soft-Design (neumorph), eigene Palette, Kontrast der Texte unverändert ---------- */
+html[data-skin=soft]{--sr:6px 6px 14px rgba(150,165,158,.55),-6px -6px 14px rgba(255,255,255,.9);--sr-s:3px 3px 8px rgba(150,165,158,.5),-3px -3px 8px rgba(255,255,255,.85);--si:inset 3px 3px 7px rgba(150,165,158,.5),inset -3px -3px 7px rgba(255,255,255,.85)}
+html[data-skin=soft][data-theme=light]{--bg:#E6EBE8;--surf:rgba(230,235,232,.95);--card:#E6EBE8;--card2:#E6EBE8;--fill:#E6EBE8;--fill2:#DCE2DE;--tabbar:rgba(230,235,232,.96);--qa-bg:#DAE8E3;--qa-bd:transparent;--bd2:rgba(60,60,67,.08)}
+html[data-skin=soft][data-theme=dark]{--bg:#1B1F21;--surf:rgba(27,31,33,.95);--card:#1B1F21;--card2:#232829;--fill:#1B1F21;--fill2:#262B2D;--tabbar:rgba(27,31,33,.96);--qa-bg:#1D2B29;--qa-bd:transparent;--bd2:rgba(255,255,255,.07);--sr:6px 6px 14px rgba(0,0,0,.55),-5px -5px 12px rgba(255,255,255,.045);--sr-s:3px 3px 8px rgba(0,0,0,.5),-3px -3px 8px rgba(255,255,255,.04);--si:inset 3px 3px 7px rgba(0,0,0,.55),inset -3px -3px 7px rgba(255,255,255,.04)}
+html[data-skin=soft] .sitchip,html[data-skin=soft] .acc,html[data-skin=soft] .lst,html[data-skin=soft] .recent-chips,html[data-skin=soft] .qa,html[data-skin=soft] .qsrc,html[data-skin=soft] .synchip,html[data-skin=soft] .cmpBtn,html[data-skin=soft] .fopen{border:0;box-shadow:var(--sr)}
+html[data-skin=soft] .sitchip,html[data-skin=soft] .acc,html[data-skin=soft] .lst,html[data-skin=soft] .recent-chips,html[data-skin=soft] .qa,html[data-skin=soft] .qsrc{border-radius:20px}
+html[data-skin=soft] .iconBtn{background:var(--bg);box-shadow:var(--sr-s)}
+html[data-skin=soft] .iconBtn:active,html[data-skin=soft] .synchip:active,html[data-skin=soft] .sitchip:active,html[data-skin=soft] .cmpBtn:active{box-shadow:var(--si);opacity:1}
+html[data-skin=soft] #q,html[data-skin=soft] .syn,html[data-skin=soft] .dseg{background:var(--bg);box-shadow:var(--si)}
+html[data-skin=soft] #q{border-radius:16px}
+html[data-skin=soft] .syn,html[data-skin=soft] .dseg{border-radius:16px}
+html[data-skin=soft] .gl .pill{background:var(--bg);box-shadow:var(--sr-s);border-radius:13px}
+html[data-skin=soft] .tg{background:var(--bg);box-shadow:var(--si)}
+html[data-skin=soft] .tg.on{background:var(--teal)}
+html[data-skin=soft] .tg-k{background:var(--bg);box-shadow:var(--sr-s)}
+html[data-skin=soft][data-theme=dark] .tg-k{background:#2a3032}
+html[data-skin=soft] .tabbar{left:14px;right:14px;bottom:calc(10px + env(safe-area-inset-bottom));border-radius:28px;border:0;box-shadow:var(--sr);padding-bottom:0}
+html[data-skin=soft] .li,html[data-skin=soft] .set-btn{background:transparent}
+html[data-skin=soft] .sheet-p{background:var(--bg);box-shadow:0 -6px 24px rgba(0,0,0,.18)}
+html[data-skin=soft] .qa-sticky{background:var(--bg);box-shadow:0 4px 12px rgba(150,165,158,.35);border-bottom:0}
+html[data-skin=soft] header{border-bottom:0}
+html[data-skin=soft] .badge,html[data-skin=soft] .chip{box-shadow:none}
 </style>
 </head>
 <body>
@@ -598,7 +621,7 @@ html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.55 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.56 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -623,7 +646,7 @@ catch(dbErr){
 }
 var GCSETS={"light": {"Gram-positiv": "#8E3BB8", "Gram-negativ": "#0057B8", "Anaerobier": "#636366", "Atypisch": "#A35200", "Mykobakterien": "#D70015", "Pilze": "#C4003F", "Multiresistenz-Kategorien": "#B34700", "Kulturnegativ": "#00689A"}, "dark": {"Gram-positiv": "#D08BFF", "Gram-negativ": "#5CAEFF", "Anaerobier": "#98989D", "Atypisch": "#FF9F0A", "Mykobakterien": "#FF453A", "Pilze": "#FF375F", "Multiresistenz-Kategorien": "#FF9F0A", "Kulturnegativ": "#64D2FF"}};
 /* ---------- Einstellungen (localStorage, pro Gerät) ---------- */
-var SETDEF={theme:'auto',font:'1',start:'suche',syn:'PJI',vanco:'auc',ebjis:'orig',unit:'mgdl',dens:'komfort',anim:'an'};
+var SETDEF={theme:'auto',font:'1',start:'suche',syn:'PJI',vanco:'auc',ebjis:'orig',unit:'mgdl',dens:'komfort',anim:'an',skin:'standard'};
 var SET={};(function(){var s={};try{s=JSON.parse(localStorage.getItem('ari_settings')||'{}')||{};}catch(e){s={};}
   try{var old=localStorage.getItem('ari_theme');if(old&&!s.theme)s.theme=old==='dark'?'dark':'light';}catch(e){}
   for(var k in SETDEF)SET[k]=(s[k]!==undefined?s[k]:SETDEF[k]);})();
@@ -633,6 +656,8 @@ function effTheme(){return SET.theme==='auto'?(MQD&&MQD.matches?'dark':'light'):
 function applyFont(){document.documentElement.style.zoom=SET.font==='1'?'':SET.font;}
 function applyDens(){document.documentElement.dataset.dens=SET.dens==='kompakt'?'kompakt':'komfort';}
 applyDens();
+function applySkin(){document.documentElement.dataset.skin=SET.skin==='soft'?'soft':'standard';}
+applySkin();
 function applyAnim(){document.documentElement.dataset.anim=SET.anim==='aus'?'aus':'an';}
 applyAnim();
 var THEME=effTheme();
@@ -1008,7 +1033,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.55</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.56</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1594,27 +1619,27 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
   h+='<div class="acc setl">'+SETOPT.map(function(x){
     return '<div class="set-r"><div class="set-t">'+x.t+'</div>'+(x.h?'<div class="set-h">'+x.h+'</div>':'')
       +'<div class="syn set-seg">'+x.o.map(function(o){var on=String(SET[x.k])===o[0];return '<button class="stab'+(on?' on':'')+'" data-set="'+x.k+'" data-v="'+o[0]+'" aria-pressed="'+on+'">'+o[1]+'</button>';}).join('')+'</div></div>';}).join('')+'</div>';
-  h+='<div class="recent-h tl-gh">Ansicht</div><div class="acc setl">'+[['dens','kompakt','Kompakte Listen','Niedrigere Zeilen, mehr Einträge pro Bildschirm (unter 44 px).'],['anim','aus','Animationen aus','Schaltet alle Bewegungen der App ab.']].map(function(x){var on=SET[x[0]]===x[1];
+  h+='<div class="recent-h tl-gh">Ansicht</div><div class="acc setl">'+[['dens','kompakt','Kompakte Listen','Niedrigere Zeilen, mehr Einträge pro Bildschirm (unter 44 px).'],['skin','soft','Soft-Design','Weiche, plastische Oberfläche mit Schatten statt Linien (Kontrast der Ränder geringer).'],['anim','aus','Animationen aus','Schaltet alle Bewegungen der App ab.']].map(function(x){var on=SET[x[0]]===x[1];
     return '<div class="set-r tg-r"><div class="tg-t"><div class="set-t">'+x[2]+'</div><div class="set-h">'+x[3]+'</div></div><button class="tg'+(on?' on':'')+'" role="switch" aria-checked="'+on+'" aria-label="'+x[2]+'" data-tg="'+x[0]+'" data-on="'+x[1]+'"><span class="tg-k"></span></button></div>';}).join('')+'</div>';
   h+='<div class="recent-h tl-gh">Daten</div><div class="acc">'
     +'<button class="set-btn pgb" id="updBtn"><span class="pgb-f"></span><span class="pgb-l">Auf Update prüfen</span></button>'
     +'<button class="set-btn hold" data-clr="fav" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Favoriten löschen · halten <span>'+FAV.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="rec" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Verlauf löschen · halten <span>'+RECENT.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="all" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Alle Einstellungen zurücksetzen · halten</span></button></div><div class="set-h" id="holdHint" style="padding:6px 16px 0">Zum Bestätigen die Schaltfläche etwa eine Sekunde gedrückt halten (Leertaste oder Eingabe bei Tastatur).</div>'
-    +'<div class="tl-foot">Version 2026.12.25.55 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.56 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
     if(k==='theme')setTheme(effTheme());if(k==='font')applyFont();if(k==='dens')applyDens();if(k==='unit'){LG.ren.unit=SET.unit;LG.ren.scr='';}
     settings();});});
   v.querySelectorAll('[data-tg]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.tg,on=b.dataset.on,off=SETDEF[k];
-    SET[k]=(SET[k]===on)?off:on;saveSet();if(k==='dens')applyDens();if(k==='anim')applyAnim();
+    SET[k]=(SET[k]===on)?off:on;saveSet();if(k==='dens')applyDens();if(k==='anim')applyAnim();if(k==='skin')applySkin();
     var isOn=SET[k]===on;b.classList.toggle('on',isOn);b.setAttribute('aria-checked',isOn);b.classList.remove('sq');void b.offsetWidth;b.classList.add('sq');});});
   v.querySelectorAll('[data-clr]').forEach(function(b){var T=null,R=null,t0=0,HOLD=1100,lab=b.querySelector('.hold-l'),fill=b.querySelector('.hold-f');
     function run(){var c=b.dataset.clr;
       if(c==='fav'){FAV=[];try{localStorage.setItem('ari_fav','[]');}catch(e){}}
       else if(c==='rec'){RECENT=[];try{localStorage.setItem('ari_recent','[]');}catch(e){}}
-      else{for(var k in SETDEF)SET[k]=SETDEF[k];saveSet();applyFont();applyDens();applyAnim();setTheme(effTheme());LG.ren.unit=SET.unit;}
+      else{for(var k in SETDEF)SET[k]=SETDEF[k];saveSet();applyFont();applyDens();applyAnim();applySkin();setTheme(effTheme());LG.ren.unit=SET.unit;}
       if(navigator.vibrate)try{navigator.vibrate(18);}catch(e){}
       lab.textContent='Erledigt';b.classList.add('done');setTimeout(settings,650);}
     function tick(){var p=Math.min(1,(performance.now()-t0)/HOLD);fill.style.width=(p*100)+'%';if(p>=1){stop(true);run();}else R=requestAnimationFrame(tick);}
@@ -1861,7 +1886,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.55';
+var APP_VERSION='2026.12.25.56';
 function vnewer(a,b){var x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(var i=0;i<Math.max(x.length,y.length);i++){var d=(x[i]||0)-(y[i]||0);if(d)return d>0;}return false;}
 window.vnewer=vnewer;
 (function(){
