@@ -61,3 +61,11 @@ Ergebnis der Design-Kritik (Handy, 390 px):
 1. **Kernblock fixiert:** Beim Scrollen unter „Auf einen Blick“ erscheint eine Leiste mit 1. Wahl, Oral und Rifampicin (eine Zeile, abgeschnitten bei langen Namen); verschwindet beim Zurückscrollen.
 2. **Vergleich als Bottom-Sheet:** „Vergleichen“ öffnet über der Erregerkarte ein Sheet (Schließen-Schaltfläche, Esc, Zurück-Taste, Klick auf den Hintergrund); die Seite `#/vergleich` bleibt für Direktlinks erhalten.
 3. **Listendichte:** Einstellung „Komfortabel/Kompakt“; kompakt macht einzeilige Listenzeilen 34 statt 46 px hoch (bewusst unter 44 px, in den Einstellungen so beschrieben).
+
+## Ästhetik-Politur (v2026.12.25.47)
+Befunde aus Hell- und Dunkelmodus-Screenshots (390 px):
+- Kopfbereich: „AbRIO“-Titel und Suchzeile belegten auf Detailseiten ein Viertel des Bildschirms → Titel auf Detailseiten eingeklappt (Suchzeile bleibt).
+- Kopfleiste war so durchsichtig, dass Text darunter durchschien → Deckkraft hell 94 %, dunkel 95 %.
+- Dunkelmodus: aktiver Tab (PJI/FRI/SA/SI) kaum erkennbar → helleres Feld mit feinem Rand.
+- Dosisangaben in Monospace → Proportionalschrift mit gleich breiten Ziffern (13 px).
+- „+ Vergleich“ 44 → 36 px sichtbare Höhe (Trefferfläche weiter 44 px), bündig zum Stern.

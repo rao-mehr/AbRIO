@@ -12,7 +12,7 @@
  --mono:'SF Mono',ui-monospace,Menlo,monospace;
 }
 :root[data-theme="light"]{
- --bg:#F2F2F7; --surf:rgba(242,242,247,.82); --card:#FFFFFF; --card2:#FFFFFF;
+ --bg:#F2F2F7; --surf:rgba(242,242,247,.94); --card:#FFFFFF; --card2:#FFFFFF;
  --bd:rgba(60,60,67,.16); --bd2:rgba(60,60,67,.11);
  --tx:#1C1C1E; --tx2:rgba(60,60,67,.8); --tx3:rgba(60,60,67,.3); --head:#000000;
  --bad-tx:#D70015; --mid-tx:#A35200; --ok-tx:#146C2E; --off-tx:#636366; --teal-tx:#08695E;
@@ -28,7 +28,7 @@
  --cardshadow:none;
 }
 :root[data-theme="dark"]{
- --bg:#000000; --surf:rgba(20,20,22,.80); --card:#1C1C1E; --card2:#2C2C2E;
+ --bg:#000000; --surf:rgba(20,20,22,.95); --card:#1C1C1E; --card2:#2C2C2E;
  --bd:rgba(84,84,88,.6); --bd2:rgba(84,84,88,.34);
  --tx:#FFFFFF; --tx2:rgba(235,235,245,.6); --tx3:rgba(235,235,245,.3); --head:#FFFFFF;
  --bad-tx:#FF453A; --mid-tx:#FF9F0A; --ok-tx:#30D158; --off-tx:#8E8E93; --teal-tx:#2DD4BF;
@@ -184,7 +184,7 @@ header.collapsed .hd{padding-top:4px;padding-bottom:0}
 .drug{display:block;padding:11px 16px;position:relative}
 .drug+.drug:before{content:'';position:absolute;top:0;left:16px;right:0;height:.5px;background:var(--bd2)}
 .dn{display:block;font:600 15px var(--sans);letter-spacing:-.2px;line-height:1.3}
-.dd{display:block;font:400 12px/1.45 var(--mono);color:var(--tx2);text-align:left;margin-top:3px}
+.dd{display:block;font:400 13px/1.45 var(--sans);font-variant-numeric:tabular-nums;color:var(--tx2);text-align:left;margin-top:3px}
 .olab{padding:9px 16px;font:400 12px var(--sans);color:var(--warn);background:var(--card);line-height:1.4;border-top:.5px solid var(--bd2)}
 .par{color:inherit;opacity:.72;font-weight:400}
 .tag{font:700 8.5px var(--sans);letter-spacing:.3px;padding:2px 5px;border-radius:5px;margin-left:6px;vertical-align:1px;background:var(--fill2);color:var(--tx2)}
@@ -490,6 +490,11 @@ details.fold .col .drug{padding-left:0;padding-right:0}
 .sheet-b{overflow-y:auto;padding:8px 16px 0;-webkit-overflow-scrolling:touch}
 html.sheet-open,html.sheet-open body{overflow:hidden}
 .sheet-b .cmp-head{position:sticky;top:0;background:var(--bg);z-index:2;padding:8px 0}
+
+:root[data-theme="dark"] .stab.on{background:var(--card2);box-shadow:0 0 0 1px var(--bd2)}
+.cmpBtn{min-height:36px;position:relative}
+.cmpBtn::after{content:'';position:absolute;inset:-4px}
+header{transition:background .2s,padding .2s}
 </style>
 </head>
 <body>
@@ -513,7 +518,7 @@ html.sheet-open,html.sheet-open body{overflow:hidden}
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.46 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.47 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -920,7 +925,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.46</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.47</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1511,7 +1516,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn" data-clr="fav">Favoriten löschen <span>'+FAV.length+'</span></button>'
     +'<button class="set-btn" data-clr="rec">Verlauf löschen <span>'+RECENT.length+'</span></button>'
     +'<button class="set-btn" data-clr="all">Alle Einstellungen zurücksetzen</button></div>'
-    +'<div class="tl-foot">Version 2026.12.25.46 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.47 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1659,7 +1664,9 @@ function setTheme(t){THEME=t;GC=GCSETS[t];document.documentElement.dataset.theme
   document.querySelector('meta[name=theme-color]').setAttribute('content',t==='light'?'#F2F2F7':'#000000');LAST();}
 document.getElementById('setBtn').addEventListener('click',function(){settings();window.scrollTo(0,1);});
 if(MQD&&MQD.addEventListener)MQD.addEventListener('change',function(){if(SET.theme==='auto')setTheme(effTheme());});
-window.addEventListener('scroll',function(){var hd=document.getElementById('hdr');if(hd)hd.classList.toggle('collapsed',(window.scrollY||window.pageYOffset||0)>34);},{passive:true});
+function hdrSync(){var hd=document.getElementById('hdr');if(hd)hd.classList.toggle('collapsed',(window.scrollY||window.pageYOffset||0)>34||!!document.querySelector('#view .navbar #cmpBtn'));}
+window.addEventListener('scroll',hdrSync,{passive:true});
+(function(){var v=document.getElementById('view');if(v&&window.MutationObserver)new MutationObserver(hdrSync).observe(v,{childList:true});})();
 var dbIssues=validateDB(DB);if(dbIssues.length)showDataWarning(dbIssues);
 function route(){ROUTING=true;try{var p=(location.hash||'#/').slice(2).split('/');
     if(p[0]==='e'&&p[1]){var nm=decodeURIComponent(p[1]);var e=DB.filter(function(x){return x.n===nm;})[0];if(e){detail(e,p[2]||'PJI');window.scrollTo(0,0);}else home();}
@@ -1680,7 +1687,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.46';
+var APP_VERSION='2026.12.25.47';
 (function(){
   function checkUpdate(){
     if(!navigator.onLine||location.protocol==='file:')return;
