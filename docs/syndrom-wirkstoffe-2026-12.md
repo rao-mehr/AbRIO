@@ -91,3 +91,11 @@ Befunde aus Hell- und Dunkelmodus-Screenshots (390 px):
 - **Velocity tilt (9):** Listenzeilen kippen bis ±1,7° je nach Scrollgeschwindigkeit und richten sich wieder auf.
 - **Nicht umgesetzt:** 3 (Magnetic button) und 7 (Origin-aware menu) nicht gewünscht; 5 (Skeleton handoff) bewusst weggelassen – Daten liegen lokal vor, ein Skelett würde nur künstlich verzögern.
 - **Fehler gefunden und behoben:** Die automatische Update-Erkennung verglich Versionsnummern als Text („…25.9“ größer als „…25.10“) und hätte solche Updates übersehen → numerischer Vergleich.
+
+## Flackern beseitigt (v2026.12.25.54)
+Messung (Frame für Frame): Der Seitenwechsel startete mit 0 % Deckkraft, also zwei leeren Bildern pro Wechsel, danach Einblenden – das wirkte wie Flackern. Außerdem wurden Container und Listenzeilen doppelt und gestaffelt animiert.
+- Seitenwechsel startet jetzt bei 45 % Deckkraft (kein leeres Bild), 0,18 s, ohne Staffelung der Unterelemente.
+- Gestaffeltes Einblenden der Listenzeilen und Syndrom-Pillen entfernt.
+- Velocity tilt abgeschwächt (max. 1,0° statt 1,7°) und nur noch auf Listenzeilen.
+- Kopfbereich klappt weich statt sprunghaft ein.
+- Demo als Video statt GIF (GIFs flackern durch Farbpalette und Rasterung).

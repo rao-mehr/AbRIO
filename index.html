@@ -505,11 +505,7 @@ header{transition:background .2s,padding .2s}
 @keyframes fout{from{opacity:1}to{opacity:0}}
 @keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
 @keyframes grow{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
-#view.nav-in>*{animation:vin .26s cubic-bezier(.2,.8,.2,1) both}
-#view.nav-in>*:nth-child(2){animation-delay:.04s}#view.nav-in>*:nth-child(3){animation-delay:.08s}#view.nav-in>*:nth-child(4){animation-delay:.12s}#view.nav-in>*:nth-child(n+5){animation-delay:.16s}
-.nav-in .li:nth-child(-n+12),.nav-in .synchip,.nav-in .rchip:nth-child(-n+8){animation:rise .32s cubic-bezier(.2,.8,.2,1) both}
-.nav-in .li:nth-child(2){animation-delay:.03s}.nav-in .li:nth-child(3){animation-delay:.06s}.nav-in .li:nth-child(4){animation-delay:.09s}.nav-in .li:nth-child(5){animation-delay:.12s}.nav-in .li:nth-child(6){animation-delay:.15s}.nav-in .li:nth-child(7){animation-delay:.18s}.nav-in .li:nth-child(n+8){animation-delay:.21s}
-.nav-in .synchip:nth-child(2){animation-delay:.05s}.nav-in .synchip:nth-child(3){animation-delay:.1s}.nav-in .synchip:nth-child(4){animation-delay:.15s}.nav-in .synchip:nth-child(5){animation-delay:.2s}
+#view.nav-in>*{animation:vin2 .18s ease-out both}
 .qa-sticky:not([hidden]){animation:sdown .2s ease-out both}
 .kl-bar{animation:sup .24s cubic-bezier(.2,.8,.2,1) both}
 .sheet-bd{animation:fin .2s ease-out both}.sheet-p{animation:sup .28s cubic-bezier(.2,.8,.2,1) both}
@@ -569,6 +565,12 @@ header.searching .qcancel{opacity:1;pointer-events:auto;transform:translate(0,-5
 .pgb.ok .pgb-l,.pgb.new .pgb-l{font-weight:500}
 .pgb.ok .pgb-f{opacity:.18}.pgb.new .pgb-f{opacity:.28}
 .pgb.err .pgb-l{color:var(--bad-tx)}.pgb.err .pgb-f{background:var(--bad);opacity:.2}
+
+@keyframes vin2{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:none}}
+header .brand{transition:font-size .2s ease,opacity .2s ease,max-height .2s ease,margin .2s ease}
+header .hd{transition:padding .2s ease}
+.li,.rchip,.col .drug{transform:none}
+.li{transform:skewY(var(--tilt,0deg))}
 </style>
 </head>
 <body>
@@ -592,7 +594,7 @@ header.searching .qcancel{opacity:1;pointer-events:auto;transform:translate(0,-5
   </div>
 </header>
 <div class="wrap"><main id="view"></main>
-<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.53 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
+<footer class="dstand" id="dstand">Datenstand 12/2026 · Version 2026.12.25.54 · Nachschlagewerk für Fachpersonal, ohne Gewähr</footer>
 </div>
 <nav class="tabbar">
   <button class="tab on" id="tabSuche" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Suche</span></button>
@@ -1002,7 +1004,7 @@ function tool(id){var t=TOOLS.filter(function(x){return x.id===id;})[0];if(!t){t
   v.addEventListener('input',function(ev){var t=ev.target;if(!CURTOOL||!CURTOOL.oninput||!t.classList||!t.classList.contains('dxin'))return;CURTOOL.oninput(t);});
 })();
 function info(){LAST=info;CURTOOL=null;setActiveTab('Info');go('#/info');
-  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.53</div></div>'
+  var h='<div class="pg-h"><div class="pg-t">Info</div><div class="pg-s">Version 2026.12.25.54</div></div>'
    +'<div class="infocard"><div class="modal-logo">Antibiotika Referenz Index – Orthopädie (AbRIO)</div>'
    +'<p class="modal-copy">© 2026 Dr. Raouf Mehrabi — Alle Rechte vorbehalten.</p>'
    +'<p>Konzept, Idee, Aufbau und Inhalt dieser Anwendung sind geistiges Eigentum von Dr. Raouf Mehrabi. Die App und die ihr zugrunde liegende Idee dürfen ohne ausdrückliche schriftliche Genehmigung des Inhabers nicht kopiert, vervielfältigt, weitergegeben, veröffentlicht oder kommerziell genutzt werden.</p>'
@@ -1595,7 +1597,7 @@ function settings(){LAST=settings;CURTOOL=null;setActiveTab('Einstellungen');go(
     +'<button class="set-btn hold" data-clr="fav" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Favoriten löschen · halten <span>'+FAV.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="rec" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Verlauf löschen · halten <span>'+RECENT.length+'</span></span></button>'
     +'<button class="set-btn hold" data-clr="all" aria-describedby="holdHint"><span class="hold-f"></span><span class="hold-l">Alle Einstellungen zurücksetzen · halten</span></button></div><div class="set-h" id="holdHint" style="padding:6px 16px 0">Zum Bestätigen die Schaltfläche etwa eine Sekunde gedrückt halten (Leertaste oder Eingabe bei Tastatur).</div>'
-    +'<div class="tl-foot">Version 2026.12.25.53 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
+    +'<div class="tl-foot">Version 2026.12.25.54 · Copyright, Datengrundlage und Evidenz unter <button class="lnk" id="toInfo2">Info</button>.</div>';
   var v=document.getElementById('view');v.innerHTML=h;window.scrollTo(0,0);
   v.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){
     var k=b.dataset.set;SET[k]=b.dataset.v;saveSet();
@@ -1669,7 +1671,7 @@ function glideInit(){
   window.addEventListener('scroll',function(){
     if(motionOff())return;var now=performance.now(),y=window.pageYOffset||0,dt=now-lastT;if(dt<10)return;
     var v=(y-lastY)/dt;lastY=y;lastT=now;
-    var target=Math.max(-1,Math.min(1,v/2.6))*1.7;tilt+=(target-tilt)*.45;
+    var target=Math.max(-1,Math.min(1,v/2.6))*1.0;tilt+=(target-tilt)*.35;
     root.style.setProperty('--tilt',tilt.toFixed(2)+'deg');if(!raf)raf=requestAnimationFrame(decay);
   },{passive:true});
 })();
@@ -1855,7 +1857,7 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script>
-var APP_VERSION='2026.12.25.53';
+var APP_VERSION='2026.12.25.54';
 function vnewer(a,b){var x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(var i=0;i<Math.max(x.length,y.length);i++){var d=(x[i]||0)-(y[i]||0);if(d)return d>0;}return false;}
 window.vnewer=vnewer;
 (function(){

@@ -42,7 +42,7 @@ function glideInit(){
   window.addEventListener('scroll',function(){
     if(motionOff())return;var now=performance.now(),y=window.pageYOffset||0,dt=now-lastT;if(dt<10)return;
     var v=(y-lastY)/dt;lastY=y;lastT=now;
-    var target=Math.max(-1,Math.min(1,v/2.6))*1.7;tilt+=(target-tilt)*.45;
+    var target=Math.max(-1,Math.min(1,v/2.6))*1.0;tilt+=(target-tilt)*.35;
     root.style.setProperty('--tilt',tilt.toFixed(2)+'deg');if(!raf)raf=requestAnimationFrame(decay);
   },{passive:true});
 })();
