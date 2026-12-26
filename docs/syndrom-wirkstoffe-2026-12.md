@@ -99,3 +99,10 @@ Messung (Frame für Frame): Der Seitenwechsel startete mit 0 % Deckkraft, also z
 - Velocity tilt abgeschwächt (max. 1,0° statt 1,7°) und nur noch auf Listenzeilen.
 - Kopfbereich klappt weich statt sprunghaft ein.
 - Demo als Video statt GIF (GIFs flackern durch Farbpalette und Rasterung).
+
+## Sofortige Reaktion (v2026.12.25.55)
+Rückmeldung: Klicks wirkten verzögert. Der Seitenwechsel-Übergang (0,18 s) und das federnde Gleiten der Tab-Auswahl (0,3 s) ließen Inhalte später erscheinen, als sie tatsächlich da waren.
+- Seitenwechsel ohne Übergang: Inhalt ist im ersten Bild nach dem Tippen da (Deckkraft 100 % ab Frame 1).
+- Tab-Auswahl gleitet nur noch 0,14 s ohne Überschwingen; Tabs und Pillen ohne Übergangsverzögerung, kurzes Abdunkeln beim Drücken.
+- `touch-action: manipulation` vermeidet die Doppeltipp-Wartezeit auf dem iPhone.
+- Beibehalten (blockieren nichts): Schalter-Squash, Halten-zum-Bestätigen, Sheet, Kernblock-Leiste, Such-Erweiterung.
