@@ -42,7 +42,8 @@ var FAV=[];try{FAV=JSON.parse(localStorage.getItem('ari_fav')||'[]');}catch(e){F
 function isFav(nm){return FAV.indexOf(nm)>-1;}
 function toggleFav(nm){if(isFav(nm))FAV=FAV.filter(function(x){return x!==nm;});else FAV.unshift(nm);try{localStorage.setItem('ari_fav',JSON.stringify(FAV));}catch(e){}}
 var ROUTING=false,NAVDEPTH=0;
-function go(hash,replace){if(ROUTING)return;if(location.hash===hash)return;
+function navAnim(){var v=document.getElementById('view');if(!v)return;v.classList.add('nav-in');clearTimeout(navAnim.t);navAnim.t=setTimeout(function(){v.classList.remove('nav-in');},520);}
+function go(hash,replace){if(ROUTING)return;if(location.hash===hash)return;navAnim();
   try{if(replace||!location.hash){history.replaceState(null,'',hash);}else{history.pushState(null,'',hash);NAVDEPTH++;}}catch(e){}}
 function goBack(){if(NAVDEPTH>0){history.back();}else{home();}}
 function pushRecent(nm){try{RECENT=RECENT.filter(function(x){return x!==nm;});RECENT.unshift(nm);RECENT=RECENT.slice(0,6);localStorage.setItem('ari_recent',JSON.stringify(RECENT));}catch(e){}}
@@ -273,7 +274,7 @@ function detail(e,syn){closeSheet(false);CSYN=syn||'PJI';LAST=function(){detail(
       if(gone){var hd=document.getElementById('hdr');_st.style.top=(hd?Math.round(hd.getBoundingClientRect().bottom):0)+'px';}_st.hidden=!gone;},{threshold:0});QAO.observe(_qa);}
   var cb=document.getElementById('cmpBtn');if(cb)cb.addEventListener('click',function(){var k=ECMP.indexOf(e.n);if(k>-1)ECMP.splice(k,1);else{if(ECMP.length>=3)ECMP.shift();ECMP.push(e.n);}detail(e,CSYN);});
   var ecg=document.getElementById('ecGo');if(ecg)ecg.addEventListener('click',openSheet);var ecc=document.getElementById('ecClr');if(ecc)ecc.addEventListener('click',function(){ECMP=[];detail(e,CSYN);});
-  var fb=document.getElementById('favBtn');if(fb)fb.addEventListener('click',function(){toggleFav(e.n);var on=isFav(e.n);fb.setAttribute('aria-pressed',on);fb.setAttribute('aria-label',on?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen');});
+  var fb=document.getElementById('favBtn');if(fb)fb.addEventListener('click',function(){toggleFav(e.n);var on=isFav(e.n);fb.classList.remove('pop');void fb.offsetWidth;fb.classList.add('pop');fb.setAttribute('aria-pressed',on);fb.setAttribute('aria-label',on?'Aus Favoriten entfernen':'Zu Favoriten hinzufügen');});
   v.querySelectorAll('.stab').forEach(function(b){b.addEventListener('click',function(){detail(e,b.dataset.syn);});});
   window.scrollTo({top:0,behavior:'smooth'});}
 var GSHORT={'Gram-positiv':'Gram+','Gram-negativ':'Gram−','Anaerobier':'Anaerob','Atypisch':'Atypisch','Mykobakterien':'Myko','Pilze':'Pilze','Multiresistenz-Kategorien':'MRGN','Kulturnegativ':'Kultur−'};
@@ -410,7 +411,7 @@ function cmpHtml(items){
   R.forEach(function(r){h+='<div class="cmp-k">'+r[0]+'</div><div class="cmp-row" style="'+cols+'">'+items.map(function(e){return '<span>'+r[1](e)+'</span>';}).join('')+'</div>';});
   return h+'</div><div class="dstand" style="margin:14px 16px 30px">Dosen und Evidenz je Erreger siehe Detailseite (Quelle &amp; Evidenz).</div>';}
 function cmpItems(){return ECMP.map(function(nm){return DB.filter(function(x){return x.n===nm;})[0];}).filter(Boolean);}
-function closeSheet(viaBack){var sh=document.getElementById('cmpSheet');if(sh)sh.remove();document.documentElement.classList.remove('sheet-open');
+function closeSheet(viaBack){var sh=document.getElementById('cmpSheet');document.documentElement.classList.remove('sheet-open');if(sh){if(viaBack===false){sh.remove();}else{sh.classList.add('out');setTimeout(function(){sh.remove();},190);}}
   if(viaBack!==false&&location.hash==='#/vergleich'&&NAVDEPTH>0)history.back();}
 function openSheet(){var items=cmpItems();if(items.length<2)return;go('#/vergleich');
   closeSheet(false);
@@ -490,7 +491,7 @@ function hdrSync(){var hd=document.getElementById('hdr');if(hd)hd.classList.togg
 window.addEventListener('scroll',hdrSync,{passive:true});
 (function(){var v=document.getElementById('view');if(v&&window.MutationObserver)new MutationObserver(hdrSync).observe(v,{childList:true});})();
 var dbIssues=validateDB(DB);if(dbIssues.length)showDataWarning(dbIssues);
-function route(){ROUTING=true;try{var p=(location.hash||'#/').slice(2).split('/');
+function route(){navAnim();ROUTING=true;try{var p=(location.hash||'#/').slice(2).split('/');
     if(p[0]==='e'&&p[1]){var nm=decodeURIComponent(p[1]);var e=DB.filter(function(x){return x.n===nm;})[0];if(e){detail(e,p[2]||'PJI');window.scrollTo(0,0);}else home();}
     else if(p[0]==='vergleich'){if(ECMP.length>1)compareE();else home();}else if(p[0]==='filter')browse();else if(p[0]==='klassen'){if(p[1]==='vergleich'&&CLSCMP.length>1)compare();else classes();}else if(p[0]==='tools'||p[0]==='logik'){if(p[1])tool(p[1]);else tools();}else if(p[0]==='info')info();else if(p[0]==='einstellungen')settings();else home();
   }finally{ROUTING=false;}}

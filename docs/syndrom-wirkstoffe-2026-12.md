@@ -69,3 +69,12 @@ Befunde aus Hell- und Dunkelmodus-Screenshots (390 px):
 - Dunkelmodus: aktiver Tab (PJI/FRI/SA/SI) kaum erkennbar → helleres Feld mit feinem Rand.
 - Dosisangaben in Monospace → Proportionalschrift mit gleich breiten Ziffern (13 px).
 - „+ Vergleich“ 44 → 36 px sichtbare Höhe (Trefferfläche weiter 44 px), bündig zum Stern.
+
+## Animationen (v2026.12.25.49)
+- Seitenwechsel: Inhalt blendet mit leichtem Aufstieg ein (nur bei Navigation, nicht bei jedem Neuaufbau – keine Flackereffekte in Einstellungen/Tools).
+- Listen und Syndrom-Pillen: gestaffeltes Einblenden der ersten Einträge.
+- Vergleich-Sheet: gleitet von unten herein und hinaus, Hintergrund blendet ein/aus.
+- Kernblock-Leiste: gleitet von oben ein; Vergleichsleiste gleitet von unten ein.
+- Stern: kurzer Pop beim Setzen/Entfernen; Gruppenpfeil dreht weich; „Quelle & Evidenz“ klappt mit Einblenden auf.
+- Druckeffekt auf Pillen, Schaltflächen und Listenzeilen.
+- Alle Animationen entfallen bei aktivierter Einstellung „Bewegung reduzieren“ des Geräts.
